@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Verbstellung без зубрёжки: глагол на втором месте, рамка Satzklammer, придаточные с weil и dass. Гайд Stellas с анимациями, озвучкой и 10 заданиями.">
+<meta property="og:title" content="Место глагола в немецком предложении">
+<meta property="og:description" content="Verbstellung без зубрёжки: глагол на втором месте, рамка Satzklammer, придаточные с weil и dass. Гайд Stellas с анимациями, озвучкой и 10 заданиями.">
+<meta name="theme-color" content="#EDEDEB">
+<link rel="icon" href="../media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<link rel="preload" href="../assets/fonts/intertight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter Tight';font-style:normal;font-weight:300 800;font-display:swap;src:url(../assets/fonts/intertight-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:300 800;font-display:swap;src:url(../assets/fonts/intertight-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<script defer src="../assets/gsap-bundle.min.js"></script>
+
+<title>Место глагола в немецком предложении</title>
+<style>
+:root{
+  --bg:#EDEDEB; --card:#fff; --ink:#15171C; --ink2:#53575F; --mute:#9A9DA4; --line:#E1E1DE; --soft:#F5F5F3;
+  --navy:#1D2130; --navy2:#272C3E; --navy3:#353B50;
+  --or:#FF5A1F; --or-d:#E8470E; --or-l:#FFE8DE;
+  --s:#3563F0; --s-l:#E5ECFF; --k:#7B46EE; --k-l:#EFE7FF; --cs:#FFD84A;
+  --ok:#14A05B; --no:#E5383B;
+  --R:28px; --r:20px; --gut:16px; --max:1240px;
+}
+@media(min-width:834px){:root{--R:40px;--r:24px;--gut:32px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 'Inter Tight',system-ui,-apple-system,sans-serif;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;font-feature-settings:"ss01"}
+@media(min-width:834px){body{font-size:18px}}
+main{overflow-x:clip;position:relative}
+img,video,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+[lang=de]{hyphens:manual;-webkit-hyphens:manual}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut);position:relative}
+section{padding:56px 0;position:relative}
+@media(min-width:834px){section{padding:88px 0}}
+.ic{width:1em;height:1em;flex:none;display:inline-block;vertical-align:middle}
+p{margin:0 0 14px}
+
+/* ---------- type: two-tone headlines like the reference ---------- */
+h1,h2,h3{margin:0;text-transform:none;font-weight:800;letter-spacing:-.04em;line-height:1}
+.h1{font-size:clamp(40px,6.6vw,86px);letter-spacing:-.055em;line-height:.94}
+.h2{font-size:clamp(34px,7.4vw,72px);letter-spacing:-.05em;line-height:.98;margin-bottom:22px}
+.h3{font-size:clamp(22px,3.4vw,30px);letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}
+.g{color:#B3B5BA;display:block}
+.dark .g,.orp .g{color:rgba(255,255,255,.5)}
+.lead{font-size:clamp(18px,2.2vw,22px);line-height:1.4;color:var(--ink2);max-width:760px;font-weight:500}
+.dark .lead{color:rgba(255,255,255,.72)}
+.hi{color:var(--or);font-weight:800;white-space:nowrap}
+.orp .hi{color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.small{font-size:15px;color:var(--ink2)}
+.dark .small{color:rgba(255,255,255,.65)}
+.sub{max-width:760px}
+.sub>p{color:var(--ink2)}
+.dark .sub>p{color:rgba(255,255,255,.75)}
+
+/* ---------- pills & buttons ---------- */
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 18px;border-radius:999px;background:#fff;color:var(--ink2);font-size:15px;font-weight:500;line-height:1;border:1.5px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.pill:hover{background:var(--ink);color:#fff}
+.pill.on{background:var(--ink);color:#fff}
+.pill.ol{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+.pill.ol:hover,.pill.ol.on{background:#fff;color:var(--navy);border-color:#fff}
+.pill.gr{background:var(--soft)}
+.pill.gr:hover,.pill.gr.on{background:var(--ink);color:#fff}
+.pill .ic{font-size:18px}
+.badge{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 10px;border-radius:999px;background:var(--navy3);color:#fff;font-size:14px;font-weight:600;line-height:1}
+.badge .ic{font-size:18px;color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 10px 0 28px;border-radius:999px;background:var(--or);color:#fff;font-weight:700;font-size:17px;line-height:1;transition:background .2s,translate .2s;white-space:nowrap}
+.btn .bi{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--or);display:grid;place-items:center;transition:rotate .25s}
+.btn .bi .ic{font-size:20px}
+.btn:hover{background:var(--or-d);translate:0 -2px}
+.btn:hover .bi{rotate:-45deg}
+.btn.wh{background:#fff;color:var(--ink)}
+.btn.wh .bi{background:var(--or);color:#fff}
+.btn.wh:hover{background:var(--ink);color:#fff}
+.btn.dk{background:var(--navy);color:#fff}
+.btn.dk .bi{background:var(--or);color:#fff}
+.btn.dk:hover{background:#000}
+.btn.sm{min-height:44px;font-size:15px;padding:0 20px}
+.btn.plain{padding:0 28px}
+.ulink{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;transition:color .2s}
+.ulink:hover{color:var(--or)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.obadge{width:52px;height:52px;border-radius:16px;background:var(--or);color:#fff;display:grid;place-items:center;flex:none}
+.obadge .ic{font-size:26px}
+.obadge.dk{background:var(--navy)}
+.obadge.sm{width:40px;height:40px;border-radius:12px}
+.obadge.sm .ic{font-size:20px}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border-radius:var(--r);padding:22px;position:relative;transition:translate .25s,background .25s}
+@media(min-width:834px){.card{padding:28px}}
+a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
+.dark{background:var(--navy);color:#fff;border-radius:var(--R);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M56 0H0v56' fill='none' stroke='%23ffffff' stroke-opacity='.06'/%3E%3C/svg%3E")}
+.dark .card{background:var(--navy2);color:#fff}
+.box{border-radius:var(--R);padding:28px 20px}
+@media(min-width:834px){.box{padding:56px}}
+.white{background:#fff;border-radius:var(--R)}
+.orp{background:var(--or);color:#fff;border-radius:var(--R)}
+.ghost{position:absolute;font-weight:800;letter-spacing:-.06em;line-height:.8;color:rgba(255,255,255,.07);pointer-events:none;user-select:none}
+
+/* ---------- top bar + progress ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(237,237,235,.94);border-bottom:1px solid var(--line)}
+@supports(backdrop-filter:blur(2px)){.top{background:rgba(237,237,235,.82);backdrop-filter:blur(14px)}}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;font-size:19px;transition:color .2s}
+.logo:hover{color:var(--or)}
+.logo img{border-radius:10px}
+.sp{flex:1}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--or);transform-origin:0 50%;transform:scaleX(0)}
+.toc{position:relative}
+.toc summary{list-style:none;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+.toc .menu{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border-radius:20px;padding:8px;width:min(320px,88vw);display:grid;border:1px solid var(--line)}
+.toc .menu a{padding:10px 12px;border-radius:12px;display:flex;gap:12px;align-items:center;font-size:15px;font-weight:500;transition:background .2s,color .2s}
+.toc .menu a:hover{background:var(--soft);color:var(--or)}
+.toc .menu a.cur .num{background:var(--or);color:#fff}
+.num{width:28px;height:28px;border-radius:50%;background:var(--soft);display:inline-grid;place-items:center;font-size:13px;font-weight:700;flex:none;line-height:1}
+@media(max-width:560px){.toc{position:static}.toc .menu{position:absolute;left:var(--gut);right:var(--gut);width:auto;top:calc(100% + 6px)}.toc .lbl,.logo .dt{display:none}.toc summary{width:44px;padding:0}.top .btn.sm{padding:0 16px;font-size:14px}}
+
+/* ---------- role colours: one system for the whole page ---------- */
+.t{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:600;font-size:17px;line-height:1;white-space:nowrap;position:relative}
+.t.v{background:var(--or);border-color:var(--or);color:#fff}
+.t.v2{background:#fff;border-color:var(--or);color:var(--or)}
+.t.s{background:var(--s-l);border-color:var(--s-l);color:var(--s)}
+.t.k{background:var(--k-l);border-color:var(--k-l);color:var(--k)}
+.t.p{background:transparent;border-color:transparent;padding:0 2px;min-width:0}
+.t.box1{border-style:dashed}
+.dark .t{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.dark .t.v{background:var(--or);border-color:var(--or)}
+.dark .t.v2{border-color:var(--or);color:#FF8A5E}
+.dark .t.s{background:var(--s);border-color:var(--s)}
+.dark .t.k{background:var(--k);border-color:var(--k)}
+.dark .t.p{border-color:transparent}
+.v-t{color:var(--or);font-weight:700}
+.s-t{color:var(--s);font-weight:700}
+.k-t{color:var(--k);font-weight:700}
+.dark .v-t{color:#FF8A5E}.dark .s-t{color:#8FA9FF}.dark .k-t{color:#B99BFF}
+.cs{background:var(--cs);color:var(--ink);border-radius:4px;padding:0 1px}
+.sent{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:relative}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:18px;height:18px;border-radius:6px;display:inline-block}
+.dark .legend{color:rgba(255,255,255,.7)}
+
+/* ---------- speech ---------- */
+.say{width:40px;height:40px;border-radius:50%;background:var(--soft);color:var(--ink);display:inline-grid;place-items:center;flex:none;vertical-align:middle;transition:background .2s,color .2s}
+.say .ic{font-size:19px}
+.say:hover{background:var(--or);color:#fff}
+.say.talk{background:var(--or);color:#fff}
+.dark .say{background:rgba(255,255,255,.1);color:#fff}
+.dark .say:hover,.dark .say.talk{background:var(--or)}
+.nosay .say{display:none}
+.ex{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
+.ex:first-child{border-top:0}
+.ex .tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ex .d{font-weight:600;font-size:18px}
+.ex .r{color:var(--ink2);font-size:15px}
+.dark .ex{border-color:rgba(255,255,255,.1)}
+.dark .ex .r{color:rgba(255,255,255,.6)}
+
+/* ---------- hero ---------- */
+.hero{padding-top:28px}
+.hgrid{display:grid;gap:16px}
+@media(min-width:1024px){.hgrid{grid-template-columns:1.05fr .95fr;align-items:stretch}}
+.hcopy{padding:8px 0}
+.hcopy .lead{margin:22px 0 0}
+.hpills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.stage{padding:24px 18px 22px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+@media(min-width:834px){.stage{padding:36px}}
+.slots{display:flex;flex-wrap:wrap;gap:10px 8px;margin:26px 0 18px}
+.slot{display:flex;flex-direction:column;align-items:center;gap:8px}
+.slot .sn{font-size:13px;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:.02em}
+.slot.two .sn{color:var(--or)}
+.stage .ru{color:rgba(255,255,255,.7);font-size:16px;min-height:24px}
+.stage .shuffle{margin-top:14px}
+.stage .ghost{font-size:200px;right:-14px;bottom:-30px}
+.stage .t{font-size:clamp(17px,2vw,24px);min-height:clamp(42px,4.4vw,60px);padding:0 clamp(13px,1.5vw,22px)}
+.stage .slots{margin:clamp(22px,5vw,64px) 0 16px}
+.counters.c3{grid-template-columns:1fr}
+@media(min-width:600px){.counters.c3{grid-template-columns:repeat(3,1fr)}}
+.bento{display:grid;gap:16px;margin-top:16px;grid-template-columns:1fr 1fr}
+@media(min-width:834px){.bento{grid-template-columns:repeat(4,1fr)}}
+.bento .card{min-height:170px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.bento .big{font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:.9}
+.bento .orp{padding:22px}
+.bento .orp small,.bento .card small{font-size:15px;line-height:1.3;display:block;margin-top:10px}
+.bento .card small{color:var(--ink2)}
+.bento .dark small{color:rgba(255,255,255,.7)}
+.bento .dark{padding:22px;position:relative}
+.bento .dark .ghost{font-size:84px;right:-6px;bottom:-12px}
+.circ{width:46px;height:46px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;transition:rotate .25s}
+.circ .ic{font-size:22px}
+a.card:hover .circ{rotate:-45deg}
+@media(max-width:833px){.bento .card{min-height:150px;padding:18px}.bento .big{font-size:52px}}
+
+/* ---------- story ---------- */
+.stories{display:grid;gap:16px;margin-top:28px}
+@media(min-width:834px){.stories{grid-template-columns:repeat(3,1fr)}}
+.story{display:flex;flex-direction:column;gap:12px}
+.story .num{background:var(--or);color:#fff;width:34px;height:34px;font-size:15px}
+.story p{margin:0}
+.story .dlg{background:var(--soft);border-radius:16px;padding:14px 16px;font-size:16px}
+.story .dlg b{font-weight:700}
+
+/* ---------- section head ---------- */
+.shead{display:grid;gap:10px;margin-bottom:28px}
+@media(min-width:1024px){.shead{grid-template-columns:1.1fr .9fr;align-items:end;gap:40px}.shead .lead{margin-bottom:22px}}
+
+/* ---------- V2 demo ---------- */
+.v2demo .sent{min-height:56px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.slotrow{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.slotrow .slot .sn{color:var(--mute)}
+.slotrow .slot.two .sn{color:var(--or)}
+.v2demo .ru{color:var(--ink2);margin-top:14px}
+.why{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:16px;padding:14px 16px;font-size:16px;margin-top:16px}
+.why .ic{font-size:22px;color:var(--or);margin-top:1px}
+.dark .why{background:var(--navy2)}
+
+/* RU vs DE */
+.vs{display:grid;gap:16px}
+@media(min-width:900px){.vs{grid-template-columns:1fr 1fr}}
+.vs .card{display:flex;flex-direction:column;gap:14px}
+.vs .lab{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.vs .tag{margin-left:auto;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
+.tag.ok{background:#E3F6EB;color:var(--ok)}
+.tag.no{background:#FDE7E7;color:var(--no)}
+.rvar{display:flex;flex-direction:column;gap:6px}
+.rvar span{padding:10px 14px;border-radius:14px;background:var(--soft);font-weight:500;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rvar span.bad{background:#FDE7E7;color:var(--no);text-decoration:line-through;text-decoration-thickness:2px}
+.rvar span.good{background:#E3F6EB;color:#0E7A44}
+.rvar span .ic{font-size:18px;flex:none}
+
+/* ---------- Satzklammer ---------- */
+.klammer{padding:26px 18px 22px;overflow:hidden}
+@media(min-width:834px){.klammer{padding:44px}}
+.klammer .sent{padding-top:46px;min-height:100px}
+.kbr{position:absolute;height:22px;border:2.5px solid var(--or);border-bottom:0;border-radius:10px 10px 0 0;transform-origin:0 50%;pointer-events:none;top:6px;left:0;width:0;opacity:0}
+.kbr span{position:absolute;left:50%;top:-14px;translate:-50% 0;background:var(--or);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;line-height:1}
+.klammer .kru{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.75);margin-top:18px;min-height:40px}
+.klammer .kwhy{color:rgba(255,255,255,.6);font-size:15px;margin:6px 0 0}
+
+/* timeline */
+.tline{position:relative;margin:30px 4px 20px;height:4px;background:var(--line);border-radius:4px}
+.tline .dot{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--mute);translate:-50% -50%;transition:border-color .2s,background .2s}
+.tline .dot.on{border-color:var(--or);background:var(--or)}
+.tline .now{position:absolute;left:50%;top:-30px;translate:-50% 0;font-size:13px;font-weight:700;color:var(--ink2)}
+.tline .mark{position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:var(--or);translate:-50% -50%;left:0;display:none}
+.tseg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:700px){.tseg{grid-template-columns:repeat(4,1fr)}}
+.tseg button{border-radius:16px;background:var(--soft);padding:12px 14px;text-align:left;display:flex;flex-direction:column;gap:2px;transition:background .2s,color .2s}
+.tseg button b{font-size:16px}
+.tseg button small{font-size:13px;color:var(--ink2)}
+.tseg button:hover{background:var(--ink);color:#fff}
+.tseg button:hover small{color:rgba(255,255,255,.7)}
+.tseg button.on{background:var(--or);color:#fff}
+.tseg button.on small{color:rgba(255,255,255,.85)}
+.tres{margin-top:18px;display:grid;gap:12px}
+.tres .row2{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:15px;color:var(--ink2)}
+
+/* middle field */
+.mid .sent{min-height:56px}
+.midcount{font-weight:800;color:var(--or)}
+
+/* zu */
+.zu{display:flex;align-items:center;justify-content:center;gap:4px;font-size:clamp(34px,8vw,64px);font-weight:800;letter-spacing:-.04em;padding:24px 0 14px;flex-wrap:wrap}
+.zu span{display:inline-block}
+.zu .zz{color:#fff;background:var(--k);border-radius:14px;padding:0 10px}
+.zu .pr{color:var(--or)}
+.zu .eq{color:var(--mute);margin:0 10px;font-weight:500}
+
+/* flip cards */
+.fgrid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:600px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.fgrid{grid-template-columns:repeat(4,1fr)}}
+.fcard{perspective:900px;min-height:170px;cursor:pointer;display:block;text-align:left;width:100%}
+.fcard .in{position:relative;display:block;width:100%;height:100%;min-height:170px;transition:transform .55s cubic-bezier(.3,.7,.2,1.2);transform-style:preserve-3d}
+.fcard.on .in{transform:rotateY(180deg)}
+.fcard .fa,.fcard .fb{position:absolute;inset:0;border-radius:var(--r);padding:18px;display:flex;flex-direction:column;justify-content:space-between;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fcard .fa{background:#fff;transition:background .2s}
+.fcard:hover .fa{background:#FFF5F0}
+.fcard .fa b{font-size:19px;line-height:1.25}
+.fcard .fa small{color:var(--mute);font-size:14px;display:flex;align-items:center;gap:6px}
+.fcard .fb{background:var(--navy);color:#fff;transform:rotateY(180deg)}
+.fcard .fb b{font-size:19px;line-height:1.3}
+.fcard .fb .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.fcard .fb small{color:rgba(255,255,255,.6);font-size:14px}
+@media(prefers-reduced-motion:reduce){.fcard .in{transition:none}}
+
+/* Nebensatz */
+.neb .sent{min-height:56px}
+.neb .kseg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.neb .kseg button{min-height:44px;padding:0 18px;border-radius:999px;background:var(--k-l);color:var(--k);font-weight:700;transition:background .2s,color .2s}
+.neb .kseg button:hover,.neb .kseg button.on{background:var(--k);color:#fff}
+.neb .nexp{display:flex;gap:12px;align-items:flex-start;margin-top:16px}
+.place{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--or-l);color:var(--or-d);line-height:1}
+
+/* reveal table -> cards on phone */
+.rtab{display:grid;gap:12px}
+.rtab .rh{display:none}
+.rtab .rr{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:10px}
+.rtab .rr>div{display:flex;flex-direction:column;gap:4px}
+.rtab .rr .lb{font-size:13px;color:var(--mute);font-weight:600}
+.rtab .rr b.tt{font-size:19px}
+@media(min-width:900px){
+  .rtab{gap:0;background:#fff;border-radius:var(--R);padding:12px 28px}
+  .rtab .rh,.rtab .rr{display:grid;grid-template-columns:1.1fr 1.6fr 1.1fr 1.9fr;gap:20px;align-items:center}
+  .rtab .rh{padding:14px 0;font-size:14px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--line)}
+  .rtab .rr{border-radius:0;padding:20px 0;border-bottom:1px solid var(--line)}
+  .rtab .rr:last-child{border-bottom:0}
+  .rtab .rr .lb{display:none}
+}
+.cw{display:flex;flex-wrap:wrap;gap:6px}
+.cw span{background:var(--k-l);color:var(--k);font-weight:600;font-size:15px;padding:5px 10px;border-radius:999px}
+
+/* swap (Nebensatz first) */
+.swap .sent{min-height:56px}
+.swap .grp{display:inline-flex;flex-wrap:wrap;gap:8px;padding:8px;border-radius:999px;border:2px dashed transparent;transition:border-color .2s}
+.swap.first .grp.nb{border-color:var(--or)}
+
+/* mistakes */
+.mgrid{display:grid;gap:12px}
+@media(min-width:834px){.mgrid{grid-template-columns:1fr 1fr}}
+.mcard{text-align:left;display:flex;flex-direction:column;gap:12px;width:100%}
+.mcard .bad,.mcard .good{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:17px}
+.mcard .bad .ic{color:var(--no);font-size:22px}
+.mcard .good .ic{color:var(--ok);font-size:22px}
+.mcard .bad s{text-decoration-thickness:2px;text-decoration-color:var(--no)}
+.mcard .good,.mcard .why2{display:none}
+.mcard.on .good,.mcard.on .why2{display:flex}
+.mcard.on .hint{display:none}
+.mcard .why2{color:var(--ink2);font-size:15px}
+.mcard .hint{color:var(--mute);font-size:14px;display:flex;align-items:center;gap:8px}
+.mcard:hover{background:#FFF5F0}
+
+/* exceptions */
+.xgrid{display:grid;gap:16px}
+@media(min-width:900px){.xgrid{grid-template-columns:1fr 1fr}}
+.xgrid .card{display:flex;flex-direction:column;gap:14px}
+.xgrid .card.wide{grid-column:1/-1}
+
+/* summary: three questions */
+.q3{display:grid;gap:12px;counter-reset:q}
+@media(min-width:900px){.q3{grid-template-columns:repeat(3,1fr)}}
+.q3 .card{display:flex;flex-direction:column;gap:14px}
+.q3 .qq{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.q3 .ans{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--or)}
+.cheat{display:grid;gap:10px;margin-top:16px}
+@media(min-width:834px){.cheat{grid-template-columns:1fr 1fr}}
+.cheat .card{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.cheat .card .tx{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.cheat .card .tx b{font-size:17px}
+.cheat .card .tx span{font-size:14px;color:var(--ink2)}
+
+/* ---------- exercises ---------- */
+.mini{margin-top:20px}
+.qgrid{display:grid;gap:14px}
+@media(min-width:900px){.qgrid{grid-template-columns:1fr 1fr}}
+.qcard{display:flex;flex-direction:column;gap:14px}
+.qhead{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2);font-weight:600}
+.qhead .num{background:var(--navy);color:#fff}
+.qtype{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:var(--soft);padding:6px 12px;border-radius:999px;font-size:13px}
+.qtxt{font-size:19px;font-weight:600;line-height:1.35}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:46px;padding:10px 18px;border-radius:16px;background:var(--soft);font-weight:600;font-size:16px;text-align:left;line-height:1.25;border:2px solid transparent;transition:background .2s,border-color .2s,color .2s}
+.opt:hover{background:var(--ink);color:#fff}
+.opt.ok{background:#E3F6EB;border-color:var(--ok);color:#0B6B3B}
+.opt.no{background:#FDE7E7;border-color:var(--no);color:#B3191C}
+.opt.sel{border-color:var(--or);background:var(--or-l);color:var(--ink)}
+.opt.done{background:#E3F6EB;color:#0B6B3B;pointer-events:none}
+.qin{display:flex;gap:8px;flex-wrap:wrap}
+.qin input{flex:1;min-width:0;min-height:50px;border-radius:16px;border:2px solid var(--line);padding:0 16px;font:inherit;font-weight:600;background:#fff;transition:border-color .2s}
+.qin input:hover{border-color:var(--mute)}
+.qin input:focus{outline:none;border-color:var(--or)}
+.qin input.ok{border-color:var(--ok);background:#E3F6EB}
+.qin input.no{border-color:var(--no);background:#FDE7E7}
+.ordr{min-height:58px;border:2px dashed var(--line);border-radius:16px;padding:6px;display:flex;flex-wrap:wrap;gap:6px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qexp{display:none;background:var(--soft);border-radius:16px;padding:14px 16px;font-size:16px;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.qexp.show{display:block}
+.qexp .say{margin-left:6px;width:34px;height:34px}
+.okk{color:var(--ok)}.nok{color:var(--no)}
+.score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.score .bar{flex:1;min-width:180px;height:10px;border-radius:10px;background:#fff;overflow:hidden}
+.score .bar i{display:block;height:100%;width:0;background:var(--or);transition:width .5s}
+.score b{font-size:20px}
+
+/* ---------- AD ---------- */
+.adsec{padding-top:24px}
+.scene{display:grid;gap:18px}
+@media(min-width:1024px){.scene{grid-template-columns:1.2fr .8fr;align-items:center}}
+.bubble{background:#fff;color:var(--ink);border-radius:24px 24px 24px 6px;padding:18px 20px;font-size:19px;font-weight:600;line-height:1.45;min-height:120px}
+.bubble .w{opacity:.12;transition:opacity .25s}
+.bubble .w.on{opacity:1}
+.bubble .w.vv{color:var(--or)}
+.meter{display:flex;flex-direction:column;gap:10px}
+.meter .mt{display:flex;justify-content:space-between;font-weight:600;font-size:15px;color:rgba(255,255,255,.75)}
+.meter .mb{height:14px;border-radius:14px;background:var(--navy3);overflow:hidden}
+.meter .mb i{display:block;height:100%;width:100%;background:var(--or);transform-origin:0 50%}
+.meter .mv{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.counters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:900px){.counters{grid-template-columns:repeat(4,1fr)}}
+.counters .card{display:flex;flex-direction:column;gap:8px;min-height:150px;justify-content:space-between}
+.counters .cn{font-size:clamp(40px,6vw,60px);font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--or)}
+.counters .orp .cn{color:#fff}
+.counters small{font-size:15px;color:var(--ink2);line-height:1.3}
+.counters .orp small{color:rgba(255,255,255,.9)}
+.counters .orp{padding:22px;border-radius:var(--r)}
+.levels{display:flex;align-items:flex-end;gap:8px;height:220px;padding-top:10px}
+.levels .lv{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.levels .lv i{display:block;width:100%;border-radius:14px 14px 6px 6px;background:var(--navy3);transform-origin:50% 100%}
+.levels .lv:nth-child(-n+3) i{background:var(--or)}
+.levels .lv b{font-size:15px}
+.levels .lv small{font-size:12px;color:rgba(255,255,255,.55);text-align:center;line-height:1.2}
+.bshots{display:grid;gap:14px}
+@media(min-width:834px){.bshots{grid-template-columns:1fr 1fr}}
+@media(min-width:1180px){.bshots.three{grid-template-columns:repeat(3,1fr)}}
+.bw{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);transition:translate .25s;display:block}
+.bw:hover{translate:0 -4px}
+.bw .bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 12px;background:var(--soft);border-bottom:1px solid var(--line)}
+.bw .bar i{width:10px;height:10px;border-radius:50%;background:#D5D5D2}
+.bw .bar i:nth-child(1){background:#FF6159}.bw .bar i:nth-child(2){background:#FFBD2E}.bw .bar i:nth-child(3){background:#28C941}
+.bw .bar span{margin-left:10px;font-size:12px;color:var(--mute);font-weight:600}
+.bw img{display:block;width:100%;height:auto}
+.bw figcaption{padding:12px 16px 16px;font-size:15px;color:var(--ink2)}
+.bw figcaption b{color:var(--ink);display:block;font-size:16px;margin-bottom:2px}
+.dark .bw{border-color:var(--navy3)}
+figure{margin:0}
+.mock{display:block;width:100%;height:auto;border-radius:var(--r)}
+.feat{display:grid;gap:12px}
+@media(min-width:834px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat .card{display:flex;flex-direction:column;gap:12px}
+.feat .card b{font-size:19px;letter-spacing:-.02em;line-height:1.2}
+.feat .card p{margin:0;color:var(--ink2);font-size:15px}
+.dark .feat .card p{color:rgba(255,255,255,.7)}
+.review{display:grid;gap:16px;align-items:center}
+@media(min-width:900px){.review{grid-template-columns:.8fr 1.2fr}}
+.review img{border-radius:18px;display:block;width:100%;height:auto}
+.review .rq{font-size:clamp(22px,3vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.review .rq .ic{color:var(--or);font-size:34px;display:block;margin-bottom:12px}
+.price{display:grid;gap:16px}
+@media(min-width:1024px){.price{grid-template-columns:1.15fr .85fr;align-items:stretch}}
+.pbuild .sent{padding-top:46px;min-height:110px}
+.pseg{display:grid;gap:8px;margin-top:18px}
+@media(min-width:600px){.pseg{grid-template-columns:repeat(3,1fr)}}
+.pseg button{border-radius:18px;padding:14px 16px;background:var(--navy2);color:#fff;text-align:left;display:flex;flex-direction:column;gap:4px;border:2px solid transparent;transition:border-color .2s,background .2s}
+.pseg button:hover{border-color:rgba(255,255,255,.4)}
+.pseg button.on{border-color:var(--or);background:var(--navy3)}
+.pseg button b{font-size:18px}
+.pseg button small{color:rgba(255,255,255,.65);font-size:14px}
+.ptag{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:4px 0 10px}
+.ptag .pr{font-size:clamp(64px,10vw,104px);font-weight:800;letter-spacing:-.06em;line-height:.9}
+.ptag s{font-size:28px;font-weight:700;opacity:.6}
+.plist{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:10px}
+.plist li{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.35}
+.plist li .ic{font-size:22px;flex:none}
+.gift{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.16);border-radius:18px;padding:14px 16px;margin:14px 0 4px;font-weight:600}
+.bridge{display:grid;gap:14px;align-items:center}
+@media(min-width:900px){.bridge{grid-template-columns:1fr auto}}
+.bridge .bt{font-size:clamp(26px,4vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.letter{background:#FFFDF8;color:var(--ink);border-radius:20px;padding:20px;font-size:17px;line-height:1.6;border:1px solid #EFE7D6;position:relative}
+.letter .lh{font-size:14px;color:var(--mute);margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.letter .err{background:#FDE7E7;border-radius:6px;padding:1px 4px;box-shadow:inset 0 -2px 0 var(--no)}
+.letter .fixd{background:#E3F6EB;box-shadow:inset 0 -2px 0 var(--ok)}
+.letter .sent{display:inline;gap:0}
+.letter .w2{display:inline-block}
+.grade{display:flex;flex-direction:column;gap:10px}
+.grade .gv{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.etiles{display:grid;gap:12px}
+@media(min-width:834px){.etiles{grid-template-columns:repeat(3,1fr)}}
+.etiles .card{display:flex;flex-direction:column;gap:8px;min-height:190px}
+.etiles .cn{font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:.9;color:var(--or)}
+.etiles b{font-size:21px}
+.etiles small{font-size:15px;color:var(--ink2)}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.phone{width:min(280px,72vw);margin:0 auto;border-radius:44px;background:#0E1018;padding:12px;position:relative}
+.phone::before{content:"";position:absolute;top:22px;left:50%;translate:-50% 0;width:84px;height:22px;border-radius:20px;background:#0E1018;z-index:2}
+.phone video,.phone img{display:block;width:100%;height:auto;border-radius:34px;aspect-ratio:400/712;object-fit:cover;background:#222}
+.ex2{display:grid;gap:16px;align-items:center}
+@media(min-width:900px){.ex2{grid-template-columns:auto 1fr;gap:40px}}
+.mylist{display:grid;gap:8px;margin-top:10px}
+.mylist .it{display:flex;gap:12px;align-items:flex-start;background:var(--navy2);border-radius:16px;padding:12px 14px}
+.mylist .it .ic{color:var(--or);font-size:20px;margin-top:2px}
+.mylist .it b{display:block;font-size:16px}
+.mylist .it small{color:rgba(255,255,255,.65);font-size:14px}
+.mylist .empty{color:rgba(255,255,255,.65);font-size:15px}
+.buyrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+.tg{display:flex;gap:14px;align-items:center}
+.outro .card{display:flex;flex-direction:column;gap:12px}
+
+/* footer */
+.foot{padding:40px 0 60px;color:var(--mute);font-size:14px}
+.foot a{color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:var(--or)}
+
+/* fixes and phone sizes */
+.dark .counters small{color:rgba(255,255,255,.7)}
+.counters.c3 .card{min-height:0}
+.t .pt{opacity:.55;margin-left:1px}
+.t .cs{padding:0 1px;border-radius:3px}
+.t.gl-l{border-top-right-radius:0;border-bottom-right-radius:0;padding-right:3px}
+.t.gl-r{border-top-left-radius:0;border-bottom-left-radius:0;padding-left:3px;margin-left:-8px}
+.kbr.or{border-right:0;border-top-right-radius:0}
+.kbr.ol{border-left:0;border-top-left-radius:0}
+.kbr.ol span{display:none}
+.klammer .sent,.pbuild .sent{row-gap:44px}
+.meter .mb i{transition:transform .35s ease,background .3s}
+.letter .sent{display:inline-flex;flex-wrap:wrap;gap:0 .28em;vertical-align:baseline}
+.letter .w2{display:inline-block}
+.slot .t{min-width:44px}
+@media(max-width:600px){.t{font-size:15px;padding:0 11px;min-height:38px}.sent,.slots,.slotrow{gap:6px}.t.gl-r{margin-left:-6px}.slot .t{min-width:38px}}
+@media(max-width:380px){.btn{font-size:16px;padding-left:22px}}
+
+/* motion off */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-alarm-clock" viewBox="0 0 24 24" fill="none"><path d="M6.38 18.7L4 21M17.64 18.6699L20 20.9999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.38 18.7L4 21ZM17.64 18.6699L20 20.9999ZM20 13C20 17.4183 16.4183 21 12 21C7.58172 21 4 17.4183 4 13C4 8.58172 7.58172 5 12 5C16.4183 5 20 8.58172 20 13Z" fill="currentColor" fill-opacity=".28"/><path d="M5 4L2 7M22 7L19 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9V13L14 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none"><path d="M12 4V18" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/><path d="M5 13L12 20L19 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow-left-right" viewBox="0 0 24 24" fill="none"><path d="M8 3L4 7L8 11M4 7H20" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 21L20 17L16 13M20 17H12H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 19L19 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-book-bookmark" viewBox="0 0 24 24" fill="none"><path d="M6.5 2H19V22H6.5C5.11929 22 4 20.8807 4 19.5V4.5C4 3.11929 5.11929 2 6.5 2Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 17H6.5C5.11929 17 4 18.1193 4 19.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 2H16V10L13 7L10 10V2Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24" fill="none"><path d="M8 2V6ZM16 2V6ZM3 10H21ZM5 4H19C20.1046 4 21 4.89543 21 6V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V6C3 4.89543 3.89543 4 5 4Z" fill="currentColor"/><path d="M8 2V6M16 2V6M3 10H21M5 4H19C20.1046 4 21 4.89543 21 6V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V6C3 4.89543 3.89543 4 5 4Z" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chart-bar" viewBox="0 0 24 24" fill="none"><path d="M3 3V19C3 19.5304 3.21071 20.0391 3.58579 20.4142C3.96086 20.7893 4.46957 21 5 21H21" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 16H15M7 11H19M7 6H10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none"><path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-circle-alert" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" fill="currentColor"/><path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" fill="currentColor"/><path d="M9 12L11 14L15 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-circle-question-mark" viewBox="0 0 24 24" fill="none"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" fill="currentColor"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24" fill="none"><path d="M22.5 12C22.5 17.5228 18.0228 22 12.5 22C6.97715 22 2.5 17.5228 2.5 12C2.5 6.47715 6.97715 2 12.5 2C18.0228 2 22.5 6.47715 22.5 12Z" fill="currentColor"/><path d="M15.5 9C15.5 9 11.8431 12.6569 9.5 15M9.5 9C11.8431 11.3431 15.5 15 15.5 15" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-clipboard-list" viewBox="0 0 24 24" fill="none"><path d="M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8M9 2H15C15.5523 2 16 2.44772 16 3V5C16 5.55228 15.5523 6 15 6H9C8.44772 6 8 5.55228 8 5V3C8 2.44772 8.44772 2 9 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 11H16M12 16H16M8 11H8.01M8 16H8.01" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 6V12L16 14" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-columns-3" viewBox="0 0 24 24" fill="none"><path d="M9 3V21" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 3V21" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-corner-down-right" viewBox="0 0 24 24" fill="none"><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H19" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 20L17.5 17.5L20 15L17.5 12.5L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-ear" viewBox="0 0 24 24" fill="none"><path d="M6 8.5C6 6.77609 6.68482 5.12279 7.90381 3.90381C9.12279 2.68482 10.7761 2 12.5 2C14.2239 2 15.8772 2.68482 17.0962 3.90381C18.3152 5.12279 19 6.77609 19 8.5C19 14.5 13 14.5 13 18.5C13 18.9596 12.9095 19.4148 12.7336 19.8394C12.5577 20.264 12.2999 20.6499 11.9749 20.9749C11.6499 21.2999 11.264 21.5577 10.8394 21.7336C10.4148 21.9095 9.95963 22 9.5 22C9.04037 22 8.58525 21.9095 8.16061 21.7336C7.73597 21.5577 7.35013 21.2999 7.02513 20.9749C6.70012 20.6499 6.44231 20.264 6.26642 19.8394C6.09053 19.4148 6 18.9596 6 18.5" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8.5C15 7.83696 14.7366 7.20107 14.2678 6.73223C13.7989 6.26339 13.163 6 12.5 6C11.837 6 11.2011 6.26339 10.7322 6.73223C10.2634 7.20107 10 7.83696 10 8.5V9.5C10.5304 9.5 11.0391 9.71071 11.4142 10.0858C11.7893 10.4609 12 10.9696 12 11.5C12 12.0304 11.7893 12.5391 11.4142 12.9142C11.0391 13.2893 10.5304 13.5 10 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-euro" viewBox="0 0 24 24" fill="none"><path d="M19 6.00003C17.5771 4.70768 15.7222 3.99427 13.8 4.00003C12.7626 4.01308 11.7378 4.23037 10.7843 4.63949C9.83086 5.0486 8.9673 5.64153 8.24299 6.38442C7.51868 7.1273 6.94779 8.00559 6.56294 8.96913C6.17809 9.93266 5.98681 10.9626 6.00003 12C6.00003 16.4 9.50003 20 13.8 20C15.8 20 17.6 19.2 19 18" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-eye-closed" viewBox="0 0 24 24" fill="none"><path d="M15 18L14.278 14.75M2 8C2.74835 10.0508 4.10913 11.8219 5.8979 13.0733C7.68667 14.3247 9.81695 14.9959 12 14.9959C14.1831 14.9959 16.3133 14.3247 18.1021 13.0733C19.8909 11.8219 21.2516 10.0508 22 8M20 15L18.274 12.95M4 15L5.726 12.95M9 18L9.722 14.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24" fill="none"><path d="M2.06202 12.3483C1.97868 12.1238 1.97868 11.8768 2.06202 11.6523C2.87372 9.68422 4.25153 8.00141 6.02079 6.81726C7.79004 5.63312 9.87106 5.00098 12 5.00098C14.129 5.00098 16.21 5.63312 17.9792 6.81726C19.7485 8.00141 21.1263 9.68422 21.938 11.6523C22.0214 11.8768 22.0214 12.1238 21.938 12.3483C21.1263 14.3165 19.7485 15.9993 17.9792 17.1834C16.21 18.3676 14.129 18.9997 12 18.9997C9.87106 18.9997 7.79004 18.3676 6.02079 17.1834C4.25153 15.9993 2.87372 14.3165 2.06202 12.3483Z" fill="currentColor"/><path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-opacity=".2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24" fill="none"><path d="M14 2H6C5.46957 2 4.96086 2.21072 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8M14 2C14.3166 1.99949 14.6301 2.06161 14.9225 2.18277C15.215 2.30394 15.4806 2.48176 15.704 2.706L19.292 6.294C19.5168 6.51751 19.6952 6.78335 19.8167 7.07616C19.9382 7.36898 20.0005 7.68297 20 8M14 2V7C14 7.26522 14.1054 7.51957 14.2929 7.70711C14.4804 7.89464 14.7348 8 15 8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 2H6C5.46957 2 4.96086 2.21072 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8M14 2C14.3166 1.99949 14.6301 2.06161 14.9225 2.18277C15.215 2.30394 15.4806 2.48176 15.704 2.706L19.292 6.294C19.5168 6.51751 19.6952 6.78335 19.8167 7.07616C19.9382 7.36898 20.0005 7.68297 20 8M14 2V7C14 7.26522 14.1054 7.51957 14.2929 7.70711C14.4804 7.89464 14.7348 8 15 8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 17H8" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 13H12H8" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 9H8" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24" fill="none"><path d="M7 3V21ZM3 7.5H7ZM3 12H12H21M3 16.5H7ZM17 3V21ZM17 7.5H21ZM17 16.5H21ZM5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3Z" fill="currentColor"/><path d="M7 3V21M3 7.5H7M3 12H12H21M3 16.5H7M17 3V21M17 7.5H21M17 16.5H21M5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3Z" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24" fill="none"><path d="M4 22V4C4 3.84475 4.03614 3.69164 4.10557 3.55279C4.175 3.41393 4.2758 3.29315 4.4 3.2C5.43858 2.42107 6.70178 2 8 2C11 2 13 4 15.333 4C16.6663 4 17.6887 3.73333 18.4 3.2C18.5486 3.08857 18.7252 3.02072 18.9102 3.00404C19.0952 2.98736 19.2811 3.02252 19.4472 3.10557C19.6133 3.18863 19.753 3.31629 19.8507 3.47427C19.9483 3.63224 20 3.81429 20 4V14C20 14.1552 19.9639 14.3084 19.8944 14.4472C19.825 14.5861 19.7242 14.7069 19.6 14.8C18.5614 15.5789 17.2982 16 16 16C13 16 11 14 8 14C6.52412 14 5.10002 14.544 4 15.528" fill="currentColor" fill-opacity=".28"/><path d="M4 22V4C4 3.84475 4.03614 3.69164 4.10557 3.55279C4.175 3.41393 4.2758 3.29315 4.4 3.2C5.43858 2.42107 6.70178 2 8 2C11 2 13 4 15.333 4C16.6663 4 17.6887 3.73333 18.4 3.2C18.5486 3.08857 18.7252 3.02072 18.9102 3.00404C19.0952 2.98736 19.2811 3.02252 19.4472 3.10557C19.6133 3.18863 19.753 3.31629 19.8507 3.47427C19.9483 3.63224 20 3.81429 20 4V14C20 14.1552 19.9639 14.3084 19.8944 14.4472C19.825 14.5861 19.7242 14.7069 19.6 14.8C18.5614 15.5789 17.2982 16 16 16C13 16 11 14 8 14C6.52412 14 5.10002 14.544 4 15.528" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-folder-open" viewBox="0 0 24 24" fill="none"><path d="M6 14.0001L7.5 11.1001C7.66307 10.7762 7.91112 10.5028 8.21761 10.309C8.5241 10.1153 8.8775 10.0085 9.24 10.0001H20M20 10.0001C20.3055 9.99957 20.6071 10.069 20.8816 10.2032C21.1561 10.3373 21.3963 10.5326 21.5836 10.7739C21.7709 11.0153 21.9004 11.2964 21.9622 11.5956C22.024 11.8948 22.0164 12.2042 21.94 12.5001L20.4 18.5001C20.2886 18.9316 20.0362 19.3136 19.6829 19.5854C19.3296 19.8571 18.8957 20.0031 18.45 20.0001H4C3.46957 20.0001 2.96086 19.7894 2.58579 19.4143C2.21071 19.0392 2 18.5305 2 18.0001V5.0001C2 4.46967 2.21071 3.96096 2.58579 3.58589C2.96086 3.21082 3.46957 3.0001 4 3.0001H7.9C8.23449 2.99682 8.56445 3.07749 8.8597 3.23472C9.15495 3.39196 9.40604 3.62073 9.59 3.9001L10.4 5.1001C10.5821 5.37663 10.83 5.60362 11.1215 5.76071C11.413 5.91779 11.7389 6.00005 12.07 6.0001H18C18.5304 6.0001 19.0391 6.21082 19.4142 6.58589C19.7893 6.96096 20 7.46967 20 8.0001V10.0001Z" fill="currentColor"/><path d="M6 14.0001L7.5 11.1001C7.66307 10.7762 7.91112 10.5028 8.21761 10.309C8.5241 10.1153 8.8775 10.0085 9.24 10.0001H20M20 10.0001C20.3055 9.99957 20.6071 10.069 20.8816 10.2032C21.1561 10.3373 21.3963 10.5326 21.5836 10.7739C21.7709 11.0153 21.9004 11.2964 21.9622 11.5956C22.024 11.8948 22.0164 12.2042 21.94 12.5001L20.4 18.5001C20.2886 18.9316 20.0362 19.3136 19.6829 19.5854C19.3296 19.8571 18.8957 20.0031 18.45 20.0001H4C3.46957 20.0001 2.96086 19.7894 2.58579 19.4143C2.21071 19.0392 2 18.5305 2 18.0001V5.0001C2 4.46967 2.21071 3.96096 2.58579 3.58589C2.96086 3.21082 3.46957 3.0001 4 3.0001H7.9C8.23449 2.99682 8.56445 3.07749 8.8597 3.23472C9.15495 3.39196 9.40604 3.62073 9.59 3.9001L10.4 5.1001C10.5821 5.37663 10.83 5.60362 11.1215 5.76071C11.413 5.91779 11.7389 6.00005 12.07 6.0001H18C18.5304 6.0001 19.0391 6.21082 19.4142 6.58589C19.7893 6.96096 20 7.46967 20 8.0001V10.0001Z" stroke="currentColor" stroke-opacity=".38" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24" fill="none"><path d="M12 7.00049V21.0005ZM12 7.00049C11.6383 5.50989 11.0154 4.2355 10.2127 3.3436C9.41003 2.4517 8.46469 1.98363 7.5 2.00044C6.83696 2.00044 6.20107 2.26383 5.73223 2.73267C5.26339 3.20151 5 3.8374 5 4.50044C5 5.16348 5.26339 5.79936 5.73223 6.26821C6.20107 6.73705 6.83696 7.00044 7.5 7.00044M12 7.00049C12.3617 5.50989 12.9846 4.2355 13.7873 3.3436C14.59 2.4517 15.5353 1.98363 16.5 2.00044C17.163 2.00044 17.7989 2.26383 18.2678 2.73267C18.7366 3.20151 19 3.8374 19 4.50044C19 5.16348 18.7366 5.79936 18.2678 6.26821C17.7989 6.73705 17.163 7.00044 16.5 7.00044M20 11.0005V19.0005C20 19.5309 19.7893 20.0396 19.4142 20.4147C19.0391 20.7898 18.5304 21.0005 18 21.0005H6C5.46957 21.0005 4.96086 20.7898 4.58579 20.4147C4.21071 20.0396 4 19.5309 4 19.0005V11.0005M20 11.0005C20.5523 11.0005 21 10.5528 21 10.0005V8.00049C21 7.44821 20.5523 7.00049 20 7.00049H4C3.44772 7.00049 3 7.44821 3 8.00049V10.0005C3 10.5528 3.44772 11.0005 4 11.0005M20 11.0005H4Z" fill="currentColor" fill-opacity=".28"/><path d="M12 7.00049V21.0005M12 7.00049C11.6383 5.50989 11.0154 4.2355 10.2127 3.3436C9.41003 2.4517 8.46469 1.98363 7.5 2.00044C6.83696 2.00044 6.20107 2.26383 5.73223 2.73267C5.26339 3.20151 5 3.8374 5 4.50044C5 5.16348 5.26339 5.79936 5.73223 6.26821C6.20107 6.73705 6.83696 7.00044 7.5 7.00044M12 7.00049C12.3617 5.50989 12.9846 4.2355 13.7873 3.3436C14.59 2.4517 15.5353 1.98363 16.5 2.00044C17.163 2.00044 17.7989 2.26383 18.2678 2.73267C18.7366 3.20151 19 3.8374 19 4.50044C19 5.16348 18.7366 5.79936 18.2678 6.26821C17.7989 6.73705 17.163 7.00044 16.5 7.00044M20 11.0005V19.0005C20 19.5309 19.7893 20.0396 19.4142 20.4147C19.0391 20.7898 18.5304 21.0005 18 21.0005H6C5.46957 21.0005 4.96086 20.7898 4.58579 20.4147C4.21071 20.0396 4 19.5309 4 19.0005V11.0005M20 11.0005C20.5523 11.0005 21 10.5528 21 10.0005V8.00049C21 7.44821 20.5523 7.00049 20 7.00049H4C3.44772 7.00049 3 7.44821 3 8.00049V10.0005C3 10.5528 3.44772 11.0005 4 11.0005M20 11.0005H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-git-branch" viewBox="0 0 24 24" fill="none"><path d="M6 15V3ZM6 15C4.34315 15 3 16.3431 3 18C3 19.6569 4.34315 21 6 21C7.65685 21 9 19.6569 9 18C9 16.3431 7.65685 15 6 15Z" fill="currentColor" fill-opacity=".28"/><path d="M18 9C16.3431 9 15 7.65685 15 6C15 4.34315 16.3431 3 18 3C19.6569 3 21 4.34315 21 6C21 7.65685 19.6569 9 18 9Z" fill="currentColor" fill-opacity=".28"/><path d="M6 15C6 12.6131 6.94821 10.3239 8.63604 8.63604C9.92403 7.42403 13 5.2 15 6M6 15V3M6 15C4.34315 15 3 16.3431 3 18C3 19.6569 4.34315 21 6 21C7.65685 21 9 19.6569 9 18C9 16.3431 7.65685 15 6 15ZM15 6C15 7.65685 16.3431 9 18 9C19.6569 9 21 7.65685 21 6C21 4.34315 19.6569 3 18 3C16.3431 3 15 4.34315 15 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22M22 12C22 6.47715 17.5228 2 12 2M22 12H2M12 22C6.47715 22 2 17.5228 2 12M12 22C9.43223 19.3038 8 15.7233 8 12C8 8.27674 9.43223 4.69615 12 2M12 22C14.5678 19.3038 16 15.7233 16 12C16 8.27674 14.5678 4.69615 12 2M12 2C6.47715 2 2 6.47715 2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24" fill="none"><path d="M2 9.49955C2.00002 8.38675 2.33759 7.30013 2.96813 6.38321C3.59867 5.46629 4.49252 4.76221 5.53161 4.36395C6.5707 3.96569 7.70616 3.89199 8.78801 4.15259C9.86987 4.41319 10.8472 4.99583 11.591 5.82355C11.6434 5.87956 11.7067 5.92422 11.7771 5.95475C11.8474 5.98528 11.9233 6.00103 12 6.00103C12.0767 6.00103 12.1526 5.98528 12.2229 5.95475C12.2933 5.92422 12.3566 5.87956 12.409 5.82355C13.1504 4.99045 14.128 4.40292 15.2116 4.13915C16.2952 3.87538 17.4335 3.9479 18.4749 4.34703C19.5163 4.74617 20.4114 5.453 21.0411 6.37345C21.6708 7.2939 22.0053 8.38431 22 9.49955C22 11.7896 20.5 13.4996 19 14.9996L13.508 20.3126C13.3217 20.5266 13.0919 20.6985 12.834 20.8169C12.5762 20.9353 12.296 20.9974 12.0123 20.9992C11.7285 21.001 11.4476 20.9424 11.1883 20.8273C10.9289 20.7122 10.697 20.5432 10.508 20.3316L5 14.9996C3.5 13.4996 2 11.7996 2 9.49955Z" fill="currentColor"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24" fill="none"><path d="M3 12C3 13.78 3.52784 15.5201 4.51677 17.0001C5.50571 18.4802 6.91131 19.6337 8.55585 20.3149C10.2004 20.9961 12.01 21.1743 13.7558 20.8271C15.5016 20.4798 17.1053 19.6226 18.364 18.364C19.6226 17.1053 20.4798 15.5016 20.8271 13.7558C21.1743 12.01 20.9961 10.2004 20.3149 8.55585C19.6337 6.91131 18.4802 5.50571 17.0001 4.51677C15.5201 3.52784 13.78 3 12 3C9.48395 3.00947 7.06897 3.99122 5.26 5.74L3 8M3 3V8H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7V12L16 14" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24" fill="none"><path d="M15 21V13C15 12.7348 14.8946 12.4804 14.7071 12.2929C14.5196 12.1054 14.2652 12 14 12H10C9.73478 12 9.48043 12.1054 9.29289 12.2929C9.10536 12.4804 9 12.7348 9 13V21" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 9.9995C2.99993 9.70857 3.06333 9.42112 3.18579 9.15722C3.30824 8.89331 3.4868 8.6593 3.709 8.4715L10.709 2.4715C11.07 2.16641 11.5274 1.99902 12 1.99902C12.4726 1.99902 12.93 2.16641 13.291 2.4715L20.291 8.4715C20.5132 8.6593 20.6918 8.89331 20.8142 9.15722C20.9367 9.42112 21.0001 9.70857 21 9.9995V18.9995C21 19.5299 20.7893 20.0386 20.4142 20.4137C20.0391 20.7888 19.5304 20.9995 19 20.9995H5C4.46957 20.9995 3.96086 20.7888 3.58579 20.4137C3.21071 20.0386 3 19.5299 3 18.9995V9.9995Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-inbox" viewBox="0 0 24 24" fill="none"><path d="M22 12H16L14 15H10L8 12H2M2 12L5.45 5.11C5.61558 4.77679 5.87083 4.49637 6.18704 4.30028C6.50326 4.10419 6.86792 4.0002 7.24 4H16.76C17.1321 4.0002 17.4967 4.10419 17.813 4.30028C18.1292 4.49637 18.3844 4.77679 18.55 5.11L22 12V18C22 18.5304 21.7893 19.0391 21.4142 19.4142C21.0391 19.7893 20.5304 20 20 20H4C3.46957 20 2.96086 19.7893 2.58579 19.4142C2.21071 19.0391 2 18.5304 2 18V12Z" fill="currentColor" fill-opacity=".28"/><path d="M22 12H16L14 15H10L8 12H2M2 12V18C2 18.5304 2.21071 19.0391 2.58579 19.4142C2.96086 19.7893 3.46957 20 4 20H20C20.5304 20 21.0391 19.7893 21.4142 19.4142C21.7893 19.0391 22 18.5304 22 18V12L18.55 5.11C18.3844 4.77679 18.1292 4.49637 17.813 4.30028C17.4967 4.10419 17.1321 4.0002 16.76 4H7.24C6.86792 4.0002 6.50326 4.10419 6.18704 4.30028C5.87083 4.49637 5.61558 4.77679 5.45 5.11L2 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" fill="currentColor"/><path d="M12 16V12M12 8H12.01" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24" fill="none"><path d="M20.054 15.9871H3.94604ZM18 5C18.5305 5 19.0392 5.21071 19.4142 5.58579C19.7893 5.96086 20 6.46957 20 7V15.526C19.9999 15.8374 20.0725 16.1446 20.212 16.423L21.28 18.55C21.3571 18.703 21.3936 18.8732 21.386 19.0444C21.3784 19.2155 21.327 19.3818 21.2366 19.5274C21.1463 19.6729 21.0201 19.7928 20.8701 19.8756C20.7201 19.9584 20.5513 20.0012 20.38 20H3.62002C3.44871 20.0012 3.27997 19.9584 3.12997 19.8756C2.97997 19.7928 2.85374 19.6729 2.7634 19.5274C2.67305 19.3818 2.62162 19.2155 2.61402 19.0444C2.60643 18.8732 2.64293 18.703 2.72002 18.55L3.78802 16.423C3.92756 16.1446 4.00016 15.8374 4.00002 15.526V7C4.00002 6.46957 4.21073 5.96086 4.58581 5.58579C4.96088 5.21071 5.46959 5 6.00002 5H18Z" fill="currentColor" fill-opacity=".28"/><path d="M20.054 15.9871H3.94604M18 5C18.5305 5 19.0392 5.21071 19.4142 5.58579C19.7893 5.96086 20 6.46957 20 7V15.526C19.9999 15.8374 20.0725 16.1446 20.212 16.423L21.28 18.55C21.3571 18.703 21.3936 18.8732 21.386 19.0444C21.3784 19.2155 21.327 19.3818 21.2366 19.5274C21.1463 19.6729 21.0201 19.7928 20.8701 19.8756C20.7201 19.9584 20.5513 20.0012 20.38 20H3.62002C3.44871 20.0012 3.27997 19.9584 3.12997 19.8756C2.97997 19.7928 2.85374 19.6729 2.7634 19.5274C2.67305 19.3818 2.62162 19.2155 2.61402 19.0444C2.60643 18.8732 2.64293 18.703 2.72002 18.55L3.78802 16.423C3.92756 16.1446 4.00016 15.8374 4.00002 15.526V7C4.00002 6.46957 4.21073 5.96086 4.58581 5.58579C4.96088 5.21071 5.46959 5 6.00002 5H18Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-layers-2" viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_96_217)"><mask id="mask0_96_217" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><path d="M24 0H0V24H24V0Z" fill="white"/></mask><g mask="url(#mask0_96_217)"><path d="M13 13.7401C12.696 13.9156 12.3511 14.008 12 14.008C11.6489 14.008 11.304 13.9156 11 13.7401L2.49999 8.87014C2.34609 8.78292 2.21808 8.65644 2.12902 8.5036C2.03997 8.35076 1.99304 8.17704 1.99304 8.00014C1.99304 7.82325 2.03997 7.64952 2.12902 7.49668C2.21808 7.34384 2.34609 7.21736 2.49999 7.13014L11 2.26014C11.304 2.08461 11.6489 1.99219 12 1.99219C12.3511 1.99219 12.696 2.08461 13 2.26014L21.5 7.13014C21.6539 7.21736 21.7819 7.34384 21.871 7.49668C21.96 7.64952 22.0069 7.82325 22.0069 8.00014C22.0069 8.17704 21.96 8.35076 21.871 8.5036C21.7819 8.65644 21.6539 8.78292 21.5 8.87014L13 13.7401Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M21.5 13.1299C21.6539 13.2171 21.7819 13.3436 21.871 13.4965C21.96 13.6493 22.0069 13.823 22.0069 13.9999C22.0069 14.1768 21.96 14.3505 21.871 14.5034C21.7819 14.6562 21.6539 14.7827 21.5 14.8699L13 19.7399C12.696 19.9154 12.3511 20.0079 12 20.0079C11.6489 20.0079 11.304 19.9154 11 19.7399L2.49999 14.8699C2.34609 14.7827 2.21808 14.6562 2.12902 14.5034C2.03997 14.3505 1.99304 14.1768 1.99304 13.9999C1.99304 13.823 2.03997 13.6493 2.12902 13.4965C2.21808 13.3436 2.34609 13.2171 2.49999 13.1299" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_96_217"><rect width="24" height="24" fill="white"/></clipPath></defs></symbol>
+<symbol id="i-library" viewBox="0 0 24 24" fill="none"><rect x="1.5" y="3.5" width="4.5" height="17" rx="1.5" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2"/><path d="M2.75 7.25H4.75M2.75 16.75H4.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="8" y="3.5" width="4.5" height="17" rx="1.5" fill="currentColor" stroke="currentColor" stroke-opacity=".38" stroke-width="2"/><path d="M9.25 7.25H11.25M9.25 16.75H11.25" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/><g transform="rotate(-10 17.96 12)"><rect x="15.71" y="3.5" width="4.5" height="17" rx="1.5" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2"/><path d="M16.96 7.25H18.96M16.96 16.75H18.96" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g></symbol>
+<symbol id="i-link-2" viewBox="0 0 24 24" fill="none"><path d="M9 17H7C5.67392 17 4.40215 16.4732 3.46447 15.5355C2.52678 14.5979 2 13.3261 2 12C2 10.6739 2.52678 9.40215 3.46447 8.46447C4.40215 7.52678 5.67392 7 7 7H9M15 7H17C18.3261 7 19.5979 7.52678 20.5355 8.46447C21.4732 9.40215 22 10.6739 22 12C22 13.3261 21.4732 14.5979 20.5355 15.5355C19.5979 16.4732 18.3261 17 17 17H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12H16" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-lock-open" viewBox="0 0 24 24" fill="none"><path d="M7 10.9992V6.99918C6.99876 5.75923 7.45828 4.56305 8.28938 3.64285C9.12047 2.72265 10.2638 2.14408 11.4975 2.01947C12.7312 1.89485 13.9671 2.23308 14.9655 2.96849C15.9638 3.7039 16.6533 4.78403 16.9 5.99918" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 11H19C20.1046 11 21 11.8954 21 13V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V13C3 11.8954 3.89543 11 5 11Z" fill="currentColor"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none"><path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11M5 11H19C20.1046 11 21 11.8954 21 13V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V13C3 11.8954 3.89543 11 5 11Z" fill="currentColor" fill-opacity=".28"/><path d="M7 11V7C7 5.67392 7.52678 4.40215 8.46447 3.46447C9.40215 2.52678 10.6739 2 12 2C13.3261 2 14.5979 2.52678 15.5355 3.46447C16.4732 4.40215 17 5.67392 17 7V11M5 11H19C20.1046 11 21 11.8954 21 13V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V13C3 11.8954 3.89543 11 5 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none"><path d="M22 7L13.009 12.727C12.7039 12.9042 12.3573 12.9976 12.0045 12.9976C11.6517 12.9976 11.3051 12.9042 11 12.727L2 7M4 4H20C21.1046 4 22 4.89543 22 6V18C22 19.1046 21.1046 20 20 20H4C2.89543 20 2 19.1046 2 18V6C2 4.89543 2.89543 4 4 4Z" fill="currentColor"/><path d="M22 7L13.009 12.727C12.7039 12.9042 12.3573 12.9976 12.0045 12.9976C11.6517 12.9976 11.3051 12.9042 11 12.727L2 7M4 4H20C21.1046 4 22 4.89543 22 6V18C22 19.1046 21.1046 20 20 20H4C2.89543 20 2 19.1046 2 18V6C2 4.89543 2.89543 4 4 4Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24" fill="none"><path d="M4.04244 20.9365C3.76484 21.0752 3.45874 21.1474 3.14844 21.1474V6.1464C3.45874 6.1464 3.76484 6.07418 4.04244 5.93547L7.70144 4.10547C7.85404 4.02923 8.02354 3.99328 8.19394 4.00103C8.36434 4.00879 8.52984 4.06 8.67494 4.1498C8.81994 4.23959 8.93954 4.36498 9.02244 4.51405C9.10534 4.66312 9.14874 4.83091 9.14844 5.00147V17.7655C9.14834 17.9512 9.09654 18.1331 8.99894 18.291C8.90124 18.4489 8.76154 18.5765 8.59544 18.6595L4.04244 20.9365Z" fill="currentColor"/><path d="M9 3.23633C8.68967 3.23633 8.3836 3.30855 8.106 3.44727L3.553 5.72427C3.38692 5.80726 3.24722 5.93484 3.14956 6.09274C3.05189 6.25064 3.0001 6.4326 3 6.61827V19.3812C2.99958 19.5519 3.04284 19.7198 3.12565 19.869C3.20846 20.0182 3.32808 20.1437 3.47312 20.2336C3.61816 20.3235 3.78379 20.3748 3.95426 20.3826C4.12473 20.3904 4.29436 20.3545 4.447 20.2782L8.106 18.4482C8.3836 18.3095 8.68967 18.2373 9 18.2373C9.31033 18.2373 9.6164 18.3095 9.894 18.4482L14.106 20.5542C14.3836 20.6929 14.6897 20.7651 15 20.7651M9 3.23633C9.31033 3.23633 9.6164 3.30855 9.894 3.44727L14.106 5.55327C14.3836 5.69198 14.6897 5.7642 15 5.7642M9 3.23633V18.2363M15 20.7651C15.3103 20.7651 15.6164 20.6929 15.894 20.5542L20.447 18.2772C20.6131 18.1942 20.7528 18.0666 20.8505 17.9087C20.9481 17.7508 20.9999 17.5689 21 17.3832V4.61927C21.0003 4.44871 20.9569 4.28092 20.874 4.13185C20.7911 3.98278 20.6715 3.85739 20.5265 3.7676C20.3814 3.6778 20.2159 3.62659 20.0455 3.61883C19.8751 3.61108 19.7056 3.64703 19.553 3.72327L15.894 5.55327C15.6164 5.69198 15.3103 5.7642 15 5.7642M15 20.7651V5.7642" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.894 20.5536C15.6164 20.6923 15.3103 20.7645 15 20.7645V5.76359C15.3103 5.76359 15.6164 5.69137 15.894 5.55266L19.553 3.72266C19.7056 3.64642 19.8751 3.61047 20.0455 3.61822C20.2159 3.62598 20.3814 3.67719 20.5265 3.76699C20.6715 3.85678 20.7911 3.98217 20.874 4.13124C20.9569 4.28031 21.0003 4.4481 21 4.61866V17.3826C20.9999 17.5683 20.9481 17.7502 20.8505 17.9081C20.7528 18.066 20.6131 18.1936 20.447 18.2766L15.894 20.5536Z" fill="currentColor" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none"><path d="M4 5H20M4 19H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 12H20" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24" fill="none"><path d="M2.99206 16.3417C3.1391 16.7126 3.17183 17.119 3.08606 17.5087L2.02106 20.7987C1.98674 20.9655 1.99561 21.1384 2.04683 21.3008C2.09805 21.4633 2.18992 21.61 2.31372 21.727C2.43753 21.844 2.58917 21.9274 2.75426 21.9694C2.91935 22.0113 3.09242 22.0104 3.25706 21.9667L6.67006 20.9687C7.03777 20.8958 7.41859 20.9276 7.76906 21.0607C9.90444 22.0579 12.3234 22.2689 14.5992 21.6564C16.875 21.0439 18.8613 19.6474 20.2078 17.7131C21.5542 15.7788 22.1742 13.4311 21.9584 11.0842C21.7425 8.73738 20.7048 6.54216 19.0281 4.88588C17.3515 3.22961 15.1438 2.21873 12.7944 2.03159C10.4451 1.84444 8.10519 2.49307 6.1875 3.86303C4.26981 5.23298 2.89759 7.23623 2.31295 9.51933C1.72831 11.8024 1.96883 14.2187 2.99206 16.3417Z" fill="currentColor"/></symbol>
+<symbol id="i-message-square-text" viewBox="0 0 24 24" fill="none"><path d="M22 17C22 17.5304 21.7893 18.0391 21.4142 18.4142C21.0391 18.7893 20.5304 19 20 19H6.828C6.29761 19.0001 5.78899 19.2109 5.414 19.586L3.212 21.788C3.1127 21.8873 2.9862 21.9549 2.84849 21.9823C2.71077 22.0097 2.56803 21.9956 2.43831 21.9419C2.30858 21.8881 2.1977 21.7971 2.11969 21.6804C2.04167 21.5637 2.00002 21.4264 2 21.286V5C2 4.46957 2.21071 3.96086 2.58579 3.58579C2.96086 3.21071 3.46957 3 4 3H20C20.5304 3 21.0391 3.21071 21.4142 3.58579C21.7893 3.96086 22 4.46957 22 5V17Z" fill="currentColor"/><path d="M7 11H17M7 15H13M7 7H15" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24" fill="none"><path d="M12 19V22M12 19C10.1435 19 8.36301 18.2625 7.05025 16.9497C5.7375 15.637 5 13.8565 5 12V10M12 19C13.8565 19 15.637 18.2625 16.9497 16.9497C18.2625 15.637 19 13.8565 19 12V10" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5C15 3.34315 13.6569 2 12 2C10.3431 2 9 3.34315 9 5V12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-move" viewBox="0 0 24 24" fill="none"><path d="M12 2V22M9 5L12 2L15 5M15 19L12 22L9 19M19 9L22 12L19 15M22 12H2M5 9L2 12L5 15" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 5L12 2L9 5M9 19L12 22L15 19M19 15L22 12L19 9M5 15L2 12L5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-package" viewBox="0 0 24 24" fill="none"><path d="M12 22V12ZM12 12L3.29004 7ZM12 12L20.71 7ZM7.5 4.27002L16.5 9.42002ZM11 21.7299C11.304 21.9054 11.6489 21.9979 12 21.9979C12.3511 21.9979 12.696 21.9054 13 21.7299L20 17.7299C20.3037 17.5545 20.556 17.3024 20.7315 16.9987C20.9071 16.6951 20.9996 16.3506 21 15.9999V7.9999C20.9996 7.64918 20.9071 7.30471 20.7315 7.00106C20.556 6.69742 20.3037 6.44526 20 6.2699L13 2.2699C12.696 2.09437 12.3511 2.00195 12 2.00195C11.6489 2.00195 11.304 2.09437 11 2.2699L4 6.2699C3.69626 6.44526 3.44398 6.69742 3.26846 7.00106C3.09294 7.30471 3.00036 7.64918 3 7.9999V15.9999C3.00036 16.3506 3.09294 16.6951 3.26846 16.9987C3.44398 17.3024 3.69626 17.5545 4 17.7299L11 21.7299Z" fill="currentColor"/><path d="M12 22V12M12 12L3.29004 7M12 12L20.71 7M7.5 4.27002L16.5 9.42002M11 21.7299C11.304 21.9054 11.6489 21.9979 12 21.9979C12.3511 21.9979 12.696 21.9054 13 21.7299L20 17.7299C20.3037 17.5545 20.556 17.3024 20.7315 16.9987C20.9071 16.6951 20.9996 16.3506 21 15.9999V7.9999C20.9996 7.64918 20.9071 7.30471 20.7315 7.00106C20.556 6.69742 20.3037 6.44526 20 6.2699L13 2.2699C12.696 2.09437 12.3511 2.00195 12 2.00195C11.6489 2.00195 11.304 2.09437 11 2.2699L4 6.2699C3.69626 6.44526 3.44398 6.69742 3.26846 7.00106C3.09294 7.30471 3.00036 7.64918 3 7.9999V15.9999C3.00036 16.3506 3.09294 16.6951 3.26846 16.9987C3.44398 17.3024 3.69626 17.5545 4 17.7299L11 21.7299Z" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24" fill="none"><path d="M18 3H15C14.4477 3 14 3.44772 14 4V20C14 20.5523 14.4477 21 15 21H18C18.5523 21 19 20.5523 19 20V4C19 3.44772 18.5523 3 18 3Z" fill="currentColor" fill-opacity=".28"/><path d="M9 3H6C5.44772 3 5 3.44772 5 4V20C5 20.5523 5.44772 21 6 21H9C9.55228 21 10 20.5523 10 20V4C10 3.44772 9.55228 3 9 3Z" fill="currentColor"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24" fill="none"><path d="M14.3959 5.61705L17.1879 2.8244C17.7166 2.29583 18.4337 1.99893 19.1813 1.99902C19.9289 1.99912 20.6459 2.29619 21.1744 2.8249C21.703 3.35361 21.9999 4.07064 21.9998 4.81826C21.9997 5.56587 21.7026 6.28283 21.1739 6.8114L18.3823 9.60344M14.3959 5.61705L3.84193 16.1734C3.60975 16.4049 3.43805 16.6899 3.34193 17.0034L2.02093 21.3554C1.99509 21.4419 1.99314 21.5337 2.01529 21.6212C2.03743 21.7087 2.08285 21.7886 2.14673 21.8524C2.21061 21.9162 2.29055 21.9615 2.37809 21.9835C2.46563 22.0055 2.55749 22.0034 2.64393 21.9774L6.99693 20.6574C7.3101 20.5621 7.59511 20.3915 7.82693 20.1604L18.3823 9.60344M14.3959 5.61705L18.3823 9.60344" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21.9999 4.81924C21.9998 5.56685 21.7027 6.28381 21.174 6.81238L18.3824 9.60442L14.396 5.61803L17.188 2.82538C17.7167 2.29681 18.4338 1.99991 19.1814 2C19.929 2.0001 20.646 2.29717 21.1745 2.82588C21.7031 3.35459 22 4.07162 21.9999 4.81924Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24" fill="none"><path d="M5 4.99961C4.9999 4.6477 5.09265 4.30201 5.26888 3.99741C5.44512 3.69282 5.69861 3.44011 6.00375 3.26482C6.30889 3.08952 6.65488 2.99784 7.00679 2.99903C7.3587 3.00023 7.70406 3.09426 8.008 3.27162L20.005 10.2696C20.3078 10.4453 20.5591 10.6973 20.7339 11.0006C20.9088 11.3038 21.0009 11.6477 21.0012 11.9977C21.0015 12.3478 20.91 12.6918 20.7357 12.9953C20.5614 13.2989 20.3105 13.5514 20.008 13.7276L8.008 20.7276C7.70406 20.9049 7.3587 20.999 7.00679 21.0002C6.65488 21.0014 6.30889 20.9097 6.00375 20.7344C5.69861 20.5591 5.44512 20.3064 5.26888 20.0018C5.09265 19.6972 4.9999 19.3515 5 18.9996V4.99961Z" fill="currentColor"/></symbol>
+<symbol id="i-puzzle" viewBox="0 0 24 24" fill="none"><path d="M4 6H8V5C8 3.34315 9.34315 2 11 2C12.6569 2 14 3.34315 14 5V6H18V10H19C20.6569 10 22 11.3431 22 13C22 14.6569 20.6569 16 19 16H18V20H13.5V19C13.5 17.6193 12.3807 16.5 11 16.5C9.61929 16.5 8.5 17.6193 8.5 19V20H4V16H5.5C6.88071 16 8 14.8807 8 13.5C8 12.1193 6.88071 11 5.5 11H4V6Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24" fill="none"><path d="M17 2L21 6L17 10M21 6H7C5.93913 6 4.92172 6.42143 4.17157 7.17157C3.42143 7.92172 3 8.93913 3 10V11" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 22L3 18L7 14M3 18H17C18.0609 18 19.0783 17.5786 19.8284 16.8284C20.5786 16.0783 21 15.0609 21 14V13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24" fill="none"><path d="M3 12C3 13.78 3.52784 15.5201 4.51677 17.0001C5.50571 18.4802 6.91131 19.6337 8.55585 20.3149C10.2004 20.9961 12.01 21.1743 13.7558 20.8271C15.5016 20.4798 17.1053 19.6226 18.364 18.364C19.6226 17.1053 20.4798 15.5016 20.8271 13.7558C21.1743 12.01 20.9961 10.2004 20.3149 8.55585C19.6337 6.91131 18.4802 5.50571 17.0001 4.51677C15.5201 3.52784 13.78 3 12 3C9.48395 3.00947 7.06897 3.99122 5.26 5.74L3 8M3 3V8H8" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 8H3V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none"><path d="M20.9999 21.0002L16.6599 16.6602" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" fill="currentColor"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24" fill="none"><path d="M10.9136 13.0848C10.7225 12.894 10.4947 12.7439 10.2441 12.6436L2.31405 9.46357C2.21937 9.42557 2.13857 9.35953 2.08251 9.27429C2.02644 9.18906 1.9978 9.08871 2.00041 8.98673C2.00302 8.88474 2.03677 8.78599 2.09712 8.70374C2.15747 8.62148 2.24155 8.55966 2.33805 8.52657L11.838 5.27657L21.338 2.02657C21.4267 1.99456 21.5225 1.98845 21.6145 2.00896C21.7064 2.02946 21.7907 2.07573 21.8573 2.14234C21.9239 2.20896 21.9702 2.29317 21.9907 2.38512C22.0112 2.47707 22.0051 2.57296 21.973 2.66157L15.473 21.6616C15.44 21.7581 15.3781 21.8421 15.2959 21.9025C15.2136 21.9628 15.1149 21.9966 15.0129 21.9992C14.9109 22.0018 14.8106 21.9732 14.7253 21.9171C14.6401 21.861 14.574 21.7802 14.536 21.6856L11.356 13.7536C11.2552 13.5031 11.1047 13.2756 10.9136 13.0848ZM10.9136 13.0848L21.8541 2.14648Z" fill="currentColor" fill-opacity=".28"/><path d="M10.9136 13.0848C10.7225 12.894 10.4947 12.7439 10.2441 12.6436L2.31405 9.46357C2.21937 9.42557 2.13857 9.35953 2.08251 9.27429C2.02644 9.18906 1.9978 9.08871 2.00041 8.98673C2.00302 8.88474 2.03677 8.78599 2.09712 8.70374C2.15747 8.62148 2.24155 8.55966 2.33805 8.52657L11.838 5.27657L21.338 2.02657C21.4267 1.99456 21.5225 1.98845 21.6145 2.00896C21.7064 2.02946 21.7907 2.07573 21.8573 2.14234C21.9239 2.20896 21.9702 2.29317 21.9907 2.38512C22.0112 2.47707 22.0051 2.57296 21.973 2.66157L15.473 21.6616C15.44 21.7581 15.3781 21.8421 15.2959 21.9025C15.2136 21.9628 15.1149 21.9966 15.0129 21.9992C14.9109 22.0018 14.8106 21.9732 14.7253 21.9171C14.6401 21.861 14.574 21.7802 14.536 21.6856L11.356 13.7536C11.2552 13.5031 11.1047 13.2756 10.9136 13.0848ZM10.9136 13.0848L21.8541 2.14648" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.5712 2.47461L2.396 8.89502L10.9862 12.7831L20.5712 2.47461Z" fill="currentColor"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24" fill="none"><path d="M20 12.9995C20 17.9995 16.5 20.4995 12.34 21.9495C12.1222 22.0233 11.8855 22.0197 11.67 21.9395C7.5 20.4995 4 17.9995 4 12.9995V5.99947C4 5.73425 4.10536 5.4799 4.29289 5.29236C4.48043 5.10483 4.73478 4.99947 5 4.99947C7 4.99947 9.5 3.79947 11.24 2.27947C11.4519 2.09847 11.7214 1.99902 12 1.99902C12.2786 1.99902 12.5481 2.09847 12.76 2.27947C14.51 3.80947 17 4.99947 19 4.99947C19.2652 4.99947 19.5196 5.10483 19.7071 5.29236C19.8946 5.4799 20 5.73425 20 5.99947V12.9995Z" fill="currentColor"/><path d="M9 12L11 14L15 10" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shopping-bag" viewBox="0 0 24 24" fill="none"><path d="M2.70303 6.83418H20.497ZM3 6.267C2.74036 6.61319 2.6 7.03426 2.6 7.467V20.8C2.6 21.3304 2.81071 21.8391 3.18579 22.2142C3.56086 22.5893 4.06957 22.8 4.6 22.8H18.6C19.1304 22.8 19.6391 22.5893 20.0142 22.2142C20.3893 21.8391 20.6 21.3304 20.6 20.8V7.467C20.6 7.03426 20.4596 6.61319 20.2 6.267L18.2 3.6C18.0137 3.35161 17.7721 3.15 17.4944 3.01115C17.2167 2.87229 16.9105 2.8 16.6 2.8H6.6C6.28951 2.8 5.98328 2.87229 5.70557 3.01115C5.42786 3.15 5.18629 3.35161 5 3.6L3 6.267Z" fill="currentColor" fill-opacity=".28"/><path d="M2.70303 6.83418H20.497M3 6.267C2.74036 6.61319 2.6 7.03426 2.6 7.467V20.8C2.6 21.3304 2.81071 21.8391 3.18579 22.2142C3.56086 22.5893 4.06957 22.8 4.6 22.8H18.6C19.1304 22.8 19.6391 22.5893 20.0142 22.2142C20.3893 21.8391 20.6 21.3304 20.6 20.8V7.467C20.6 7.03426 20.4596 6.61319 20.2 6.267L18.2 3.6C18.0137 3.35161 17.7721 3.15 17.4944 3.01115C17.2167 2.87229 16.9105 2.8 16.6 2.8H6.6C6.28951 2.8 5.98328 2.87229 5.70557 3.01115C5.42786 3.15 5.18629 3.35161 5 3.6L3 6.267Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.6 10.7998C15.6 11.8607 15.1786 12.8781 14.4284 13.6282C13.6783 14.3784 12.6609 14.7998 11.6 14.7998C10.5391 14.7998 9.5217 14.3784 8.77155 13.6282C8.02141 12.8781 7.59998 11.8607 7.59998 10.7998" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_96_480)"><mask id="mask0_96_480" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><path d="M24 0H0V24H24V0Z" fill="white"/></mask><g mask="url(#mask0_96_480)"><path d="M11.017 2.81444C11.0598 2.58505 11.1815 2.37786 11.3611 2.22876C11.5406 2.07966 11.7666 1.99805 12 1.99805C12.2333 1.99805 12.4593 2.07966 12.6389 2.22876C12.8184 2.37786 12.9401 2.58505 12.983 2.81444L14.034 8.37244C14.1086 8.76759 14.3006 9.13106 14.585 9.41541C14.8693 9.69977 15.2328 9.8918 15.628 9.96644L21.186 11.0175C21.4153 11.0603 21.6225 11.182 21.7716 11.3616C21.9207 11.5411 22.0023 11.7671 22.0023 12.0005C22.0023 12.2338 21.9207 12.4598 21.7716 12.6394C21.6225 12.8189 21.4153 12.9406 21.186 12.9835L15.628 14.0345C15.2328 14.1091 14.8693 14.3011 14.585 14.5855C14.3006 14.8698 14.1086 15.2333 14.034 15.6285L12.983 21.1865C12.9401 21.4158 12.8184 21.623 12.6389 21.7721C12.4593 21.9212 12.2333 22.0028 12 22.0028C11.7666 22.0028 11.5406 21.9212 11.3611 21.7721C11.1815 21.623 11.0598 21.4158 11.017 21.1865L9.96595 15.6285C9.89131 15.2333 9.69928 14.8698 9.41492 14.5855C9.13057 14.3011 8.7671 14.1091 8.37195 14.0345L2.81395 12.9835C2.58456 12.9406 2.37737 12.8189 2.22827 12.6394C2.07917 12.4598 1.99756 12.2338 1.99756 12.0005C1.99756 11.7671 2.07917 11.5411 2.22827 11.3616C2.37737 11.182 2.58456 11.0603 2.81395 11.0175L8.37195 9.96644C8.7671 9.8918 9.13057 9.69977 9.41492 9.41541C9.69928 9.13106 9.89131 8.76759 9.96595 8.37244L11.017 2.81444Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 2V6M22 4H18M6 20C6 21.1046 5.10457 22 4 22C2.89543 22 2 21.1046 2 20C2 18.8954 2.89543 18 4 18C5.10457 18 6 18.8954 6 20Z" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g><defs><clipPath id="clip0_96_480"><rect width="24" height="24" fill="white"/></clipPath></defs></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none"><path d="M11.525 2.2949C11.5688 2.20636 11.6365 2.13183 11.7205 2.07972C11.8044 2.02761 11.9012 2 12 2C12.0988 2 12.1956 2.02761 12.2795 2.07972C12.3635 2.13183 12.4312 2.20636 12.475 2.2949L14.785 6.9739C14.9372 7.28186 15.1618 7.5483 15.4396 7.75035C15.7174 7.95239 16.0401 8.08401 16.38 8.1339L21.546 8.8899C21.6439 8.90408 21.7358 8.94537 21.8115 9.00909C21.8871 9.07282 21.9434 9.15644 21.974 9.2505C22.0046 9.34456 22.0083 9.4453 21.9846 9.54133C21.9609 9.63736 21.9108 9.72485 21.84 9.7939L18.104 13.4319C17.8576 13.672 17.6733 13.9684 17.5668 14.2955C17.4604 14.6227 17.4351 14.9708 17.493 15.3099L18.375 20.4499C18.3923 20.5478 18.3817 20.6485 18.3445 20.7406C18.3073 20.8327 18.2449 20.9125 18.1645 20.9709C18.0842 21.0293 17.989 21.0639 17.8899 21.0708C17.7908 21.0777 17.6917 21.0566 17.604 21.0099L12.986 18.5819C12.6817 18.4221 12.3432 18.3387 11.9995 18.3387C11.6558 18.3387 11.3173 18.4221 11.013 18.5819L6.39597 21.0099C6.3083 21.0563 6.20937 21.0772 6.11042 21.0702C6.01147 21.0631 5.91649 21.0285 5.83626 20.9701C5.75604 20.9118 5.6938 20.8321 5.65663 20.7401C5.61945 20.6482 5.60883 20.5476 5.62597 20.4499L6.50697 15.3109C6.56517 14.9716 6.53995 14.6233 6.43351 14.296C6.32706 13.9686 6.14258 13.6721 5.89597 13.4319L2.15997 9.7949C2.08856 9.72593 2.03796 9.63829 2.01393 9.54197C1.9899 9.44565 1.99341 9.34451 2.02405 9.25009C2.05469 9.15566 2.11124 9.07174 2.18725 9.00788C2.26326 8.94402 2.35567 8.90279 2.45397 8.8889L7.61897 8.1339C7.95923 8.08439 8.28236 7.95295 8.56055 7.75088C8.83875 7.54881 9.06367 7.28217 9.21597 6.9739L11.525 2.2949Z" fill="currentColor"/></symbol>
+<symbol id="i-tablet" viewBox="0 0 24 24" fill="none"><path d="M6 2H18C19.1046 2 20 2.89543 20 4V20C20 21.1046 19.1046 22 18 22H6C4.89543 22 4 21.1046 4 20V4C4 2.89543 4.89543 2 6 2Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 18H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-thumbs-up" viewBox="0 0 24 24" fill="none"><path d="M7 10V22ZM15 5.88L14 10H19.83C20.1405 10 20.4467 10.0723 20.7244 10.2111C21.0021 10.35 21.2437 10.5516 21.43 10.8C21.6163 11.0484 21.7422 11.3367 21.7977 11.6422C21.8533 11.9477 21.8369 12.2619 21.75 12.56L19.42 20.56C19.2988 20.9754 19.0462 21.3404 18.7 21.6C18.3538 21.8596 17.9327 22 17.5 22H4C3.46957 22 2.96086 21.7893 2.58579 21.4142C2.21071 21.0391 2 20.5304 2 20V12C2 11.4696 2.21071 10.9609 2.58579 10.5858C2.96086 10.2107 3.46957 10 4 10H6.76C7.13208 9.9998 7.49674 9.89581 7.81296 9.69972C8.12917 9.50363 8.38442 9.22321 8.55 8.89L12 2C12.4716 2.00584 12.9357 2.11817 13.3578 2.3286C13.7799 2.53902 14.1489 2.84211 14.4374 3.2152C14.7259 3.5883 14.9263 4.02176 15.0237 4.4832C15.1212 4.94464 15.113 5.42213 15 5.88Z" fill="currentColor"/><path d="M7 10V22M15 5.88L14 10H19.83C20.1405 10 20.4467 10.0723 20.7244 10.2111C21.0021 10.35 21.2437 10.5516 21.43 10.8C21.6163 11.0484 21.7422 11.3367 21.7977 11.6422C21.8533 11.9477 21.8369 12.2619 21.75 12.56L19.42 20.56C19.2988 20.9754 19.0462 21.3404 18.7 21.6C18.3538 21.8596 17.9327 22 17.5 22H4C3.46957 22 2.96086 21.7893 2.58579 21.4142C2.21071 21.0391 2 20.5304 2 20V12C2 11.4696 2.21071 10.9609 2.58579 10.5858C2.96086 10.2107 3.46957 10 4 10H6.76C7.13208 9.9998 7.49674 9.89581 7.81296 9.69972C8.12917 9.50363 8.38442 9.22321 8.55 8.89L12 2C12.4716 2.00584 12.9357 2.11817 13.3578 2.3286C13.7799 2.53902 14.1489 2.84211 14.4374 3.2152C14.7259 3.5883 14.9263 4.02176 15.0237 4.4832C15.1212 4.94464 15.113 5.42213 15 5.88Z" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-trending-up" viewBox="0 0 24 24" fill="none"><path d="M16 7H22V13M22 7L13.5 15.5L8.5 10.5L2 17" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 13V7H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-triangle-alert" viewBox="0 0 24 24" fill="none"><path d="M21.7301 18.0002L13.7301 4.00022C13.5556 3.69243 13.3027 3.43641 12.997 3.25829C12.6913 3.08017 12.3438 2.98633 11.9901 2.98633C11.6363 2.98633 11.2888 3.08017 10.9831 3.25829C10.6774 3.43641 10.4245 3.69243 10.2501 4.00022L2.25005 18.0002C2.07373 18.3056 1.98128 18.6521 1.98206 19.0047C1.98284 19.3573 2.07683 19.7035 2.2545 20.008C2.43217 20.3126 2.6872 20.5648 2.99375 20.7391C3.30029 20.9133 3.64746 21.0034 4.00005 21.0002H20.0001C20.351 20.9999 20.6956 20.9072 20.9993 20.7315C21.3031 20.5558 21.5553 20.3033 21.7306 19.9993C21.9059 19.6954 21.9981 19.3506 21.998 18.9997C21.9979 18.6488 21.9055 18.3041 21.7301 18.0002Z" fill="currentColor"/><path d="M12 9V13M12 17H12.01" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-unfold-horizontal" viewBox="0 0 24 24" fill="none"><path d="M16 12H22M19 15L22 12L19 9M8 12H2M5 9L2 12L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2V4M12 8V10M12 14V16M12 20V22" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none"><path d="M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15H6C4.93913 15 3.92172 15.4214 3.17157 16.1716C2.42143 16.9217 2 17.9391 2 19V21M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 3.12793C16.8578 3.3503 17.6174 3.85119 18.1597 4.55199C18.702 5.25279 18.9962 6.11382 18.9962 6.99993C18.9962 7.88604 18.702 8.74707 18.1597 9.44787C17.6174 10.1487 16.8578 10.6496 16 10.8719M22 20.9999V18.9999C21.9993 18.1136 21.7044 17.2527 21.1614 16.5522C20.6184 15.8517 19.8581 15.3515 19 15.1299" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24" fill="none"><path d="M11 4.70203C10.9998 4.56274 10.9583 4.42663 10.8809 4.31088C10.8034 4.19514 10.6934 4.10493 10.5647 4.05166C10.436 3.99838 10.2944 3.98442 10.1577 4.01154C10.0211 4.03866 9.89559 4.10564 9.797 4.20403L6.413 7.58703C6.2824 7.7184 6.12703 7.82256 5.95589 7.89345C5.78475 7.96435 5.60124 8.00057 5.416 8.00003H3C2.73478 8.00003 2.48043 8.10539 2.29289 8.29292C2.10536 8.48046 2 8.73481 2 9.00003V15C2 15.2652 2.10536 15.5196 2.29289 15.7071C2.48043 15.8947 2.73478 16 3 16H5.416C5.60124 15.9995 5.78475 16.0357 5.95589 16.1066C6.12703 16.1775 6.2824 16.2817 6.413 16.413L9.796 19.797C9.8946 19.8958 10.0203 19.9631 10.1572 19.9904C10.2941 20.0177 10.436 20.0037 10.5649 19.9503C10.6939 19.8968 10.804 19.8063 10.8815 19.6902C10.959 19.5741 11.0002 19.4376 11 19.298V4.70203Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.364 18.3647C20.1998 17.529 20.8627 16.5368 21.315 15.4449C21.7673 14.353 22.0001 13.1826 22.0001 12.0007C22.0001 10.8188 21.7673 9.64848 21.315 8.55654C20.8627 7.46461 20.1998 6.47245 19.364 5.63672" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9C16.6491 9.86548 17 10.9181 17 12C17 13.0819 16.6491 14.1345 16 15" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24" fill="none"><path d="M5 12.8596C6.86929 11.0273 9.38247 10.001 12 10.001C14.6175 10.001 17.1307 11.0273 19 12.8596M8.5 16.4293C9.43464 15.5132 10.6912 15 12 15C13.3088 15 14.5654 15.5132 15.5 16.4293" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 8.81966C4.75011 6.35988 8.31034 5 12 5C15.6897 5 19.2499 6.35988 22 8.81966" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none"><path d="M6.61737 6.69629L18.0177 17.9227" stroke="currentColor" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/><path d="M17.9228 6.60938L6.69641 18.0097" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24" fill="none"><path d="M3.99999 13.9996C3.81076 14.0003 3.62522 13.9472 3.46495 13.8466C3.30467 13.746 3.17623 13.602 3.09454 13.4313C3.01286 13.2606 2.98129 13.0702 3.00349 12.8823C3.0257 12.6944 3.10077 12.5166 3.21999 12.3696L13.12 2.16968C13.1943 2.08396 13.2955 2.02604 13.407 2.00541C13.5185 1.98479 13.6337 2.00269 13.7337 2.05618C13.8337 2.10968 13.9126 2.19558 13.9573 2.29979C14.0021 2.404 14.0101 2.52033 13.98 2.62968L12.06 8.64968C12.0034 8.8012 11.9844 8.9642 12.0046 9.12469C12.0248 9.28517 12.0837 9.43836 12.1761 9.57111C12.2685 9.70385 12.3918 9.8122 12.5353 9.88684C12.6788 9.96149 12.8382 10.0002 13 9.99964H20C20.1892 9.99904 20.3748 10.0521 20.535 10.1527C20.6953 10.2533 20.8238 10.3973 20.9054 10.568C20.9871 10.7387 21.0187 10.9291 20.9965 11.117C20.9743 11.3049 20.8992 11.4827 20.78 11.6296L10.88 21.8296C10.8057 21.9154 10.7045 21.9733 10.593 21.9939C10.4815 22.0145 10.3663 21.9966 10.2663 21.9431C10.1663 21.8896 10.0874 21.8037 10.0427 21.6995C9.99791 21.5953 9.98991 21.479 10.02 21.3696L11.94 15.3496C11.9966 15.1981 12.0156 15.0351 11.9954 14.8746C11.9752 14.7141 11.9163 14.561 11.8239 14.4282C11.7315 14.2955 11.6082 14.1871 11.4647 14.1125C11.3212 14.0378 11.1617 13.9991 11 13.9996H3.99999Z" fill="currentColor"/></symbol></svg>
+</defs></svg>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#start"><img src="../media/logo.webp" alt="" width="34" height="34">Stellas<span class="dt">&nbsp;Deutsch</span></a>
+    <span class="sp"></span>
+    <details class="toc">
+      <summary class="pill" aria-label="Разделы"><svg class="ic"><use href="#i-menu"/></svg><span class="lbl">Разделы</span></summary>
+      <nav class="menu" id="tocMenu"></nav>
+    </details>
+    
+    <a class="btn sm plain" href="#practice">Практика</a>
+    <i class="prog" id="prog"></i>
+  </div>
+</header>
+<main>
+
+<!-- HERO -->
+<section class="hero" id="start">
+  <div class="wrap">
+    <div class="hgrid">
+      <div class="hcopy">
+        <h1 class="h1" id="h1"><span class="g">Место глагола</span> в немецком предложении</h1>
+        <p class="lead">Глагол в немецком почти всегда второй. А после weil, dass и obwohl уходит в самый конец и ждёт там, пока ты дочитаешь. Разбираем за <b class="hi">15 минут</b>: анимации, озвучка у каждого примера и <b class="hi">10 заданий</b> в конце.</p>
+        <div class="hpills">
+          <span class="pill"><svg class="ic"><use href="#i-clock"/></svg>15 минут</span>
+          <span class="pill"><svg class="ic"><use href="#i-layers-2"/></svg>A1–B1</span>
+          <span class="pill"><svg class="ic"><use href="#i-volume-2"/></svg>Озвучка</span>
+          <span class="pill"><svg class="ic"><use href="#i-pencil"/></svg>10 заданий</span>
+        </div>
+        <div class="ctas">
+          <a class="btn" href="#story">Начать разбор<span class="bi"><svg class="ic"><use href="#i-arrow-down"/></svg></span></a>
+          
+          <a class="btn wh" href="#practice">Сразу к заданиям<span class="bi"><svg class="ic"><use href="#i-arrow-right"/></svg></span></a>
+        </div>
+      </div>
+      <div class="dark stage" id="heroStage">
+        <span class="ghost">2</span>
+        <div>
+          <span class="badge"><svg class="ic"><use href="#i-flag"/></svg>Verb = Platz 2</span>
+          <div class="slots" id="heroSlots" lang="de"></div>
+          <p class="ru" id="heroRu"></p>
+        </div>
+        <div>
+          <p class="small" style="margin-bottom:10px">Кто встанет первым? Глагол всё равно второй.</p>
+          <div class="ctl" id="heroCtl" style="margin:0"></div>
+        </div>
+      </div>
+    </div>
+    <div class="bento">
+      <div class="orp card"><span class="big">2</span><small>место глагола в обычном предложении</small></div>
+      <a class="card" href="#neben"><span class="circ"><svg class="ic"><use href="#i-arrow-right"/></svg></span><span><b style="font-size:24px;letter-spacing:-.03em">Последнее</b><small>место глагола после weil, dass, obwohl</small></span></a>
+      <a class="dark card" href="#klammer"><span class="ghost">Klammer</span><span class="circ"><svg class="ic"><use href="#i-arrow-right"/></svg></span><span><b style="font-size:24px;letter-spacing:-.03em">Рамка</b><small>две части глагола держат предложение, как скобки</small></span></a>
+      <a class="card" href="#practice"><span class="big" style="color:var(--or)">10</span><small>заданий в конце, с ответами и разбором</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Я полгода</span> ставил глагол куда попало</h2>
+      <p class="lead">Меня понимали. Из вежливости. Расскажу, как это выглядело, чтобы у тебя эти полгода остались.</p>
+    </div>
+    <div class="stories">
+      <div class="card story">
+        <span class="num">1</span>
+        <p>Первая неделя в Германии. Иду в Bürgeramt. Женщина за стеклом говорит одно длинное предложение. Я жду глагол.</p>
+        <div class="dlg" lang="de">Sie müssen das Formular bis Montag vollständig... <b class="v-t">ausfüllen</b>.</div>
+        <p>Вот он. В самом конце, как десерт. До десерта я не дожил, потерялся на слове Montag.</p>
+      </div>
+      <div class="card story">
+        <span class="num">2</span>
+        <p>Отвечаю по-русски. Только немецкими словами.</p>
+        <div class="dlg">Говорю, <span lang="de">Morgen ich bringe das Formular.</span> Говорит, <span lang="de">Morgen bringen Sie es?</span> Говорю, <span lang="de">ja, morgen ich bringe.</span> Говорит, <span lang="de">gut</span>, и что-то записывает.</div>
+        <p>Что она записала, я до сих пор не знаю.</p>
+      </div>
+      <div class="card story">
+        <span class="num">3</span>
+        <p>Потом дошло. У немецкого глагола есть своё место. Как у бабушки в автобусе: она сидит там всегда, остальные рассаживаются вокруг. Три правила, и всё сходится.</p>
+        <div class="ex"><span class="tx"><span class="d" lang="de">Morgen <span class="v-t">bringe</span> ich das Formular.</span><span class="r">Завтра принесу форму.</span></span><button class="say" data-say="Morgen bringe ich das Formular." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT -->
+<section id="what">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Что это:</span> глагол сидит на втором месте</h2>
+      <div>
+        <p class="lead">Место номер 2 в немецком предложении занято. Всегда. Первым может встать кто угодно: я, сегодня, хлеб, в супермаркете. Вторым стоит глагол, который меняется по лицам. Остальные садятся после.</p>
+      </div>
+    </div>
+    <div class="card v2demo">
+      <div class="legend" style="margin-bottom:18px">
+        <span><i style="background:var(--or)"></i>глагол</span>
+        <span><i style="border:2px solid var(--or);background:#fff"></i>вторая часть глагола</span>
+        <span><i style="background:var(--s)"></i>подлежащее</span>
+        <span><i style="background:var(--k)"></i>связка</span>
+        <span><i style="background:var(--cs)"></i>кусочек формы</span>
+      </div>
+      <div class="slotrow" id="v2Row" lang="de"></div>
+      <p class="ru" id="v2Ru"></p>
+      <div class="ctl" id="v2Ctl"></div>
+      <div class="why"><svg class="ic"><use href="#i-info"/></svg><span id="v2Why"></span></div>
+      <div class="why"><svg class="ic"><use href="#i-layers-2"/></svg><span>Место считается блоками. <b lang="de">heute Morgen</b> одно место. <b lang="de">im Supermarkt</b> одно место. <b lang="de">meine Frau</b> тоже одно место, даже если жена считает иначе.</span></div>
+    </div>
+    <div class="card mini qcard" data-q="m1"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Зачем это знать,</span> если и так поймут</h2>
+      <p class="lead">Поймут. Только слушать будут с лицом человека, который разгадывает кроссворд. Место глагола для немца это сигнал: обычное предложение, вопрос или придаточное. Глагол не там, и сигнал сбивается.</p>
+    </div>
+    <div class="vs">
+      <div class="card">
+        <div class="lab"><span class="obadge sm dk"><svg class="ic"><use href="#i-users"/></svg></span>Русский<span class="tag ok">всё нормально</span></div>
+        <p class="small" style="margin:0">Слова садятся куда хотят, как гости на даче.</p>
+        <div class="rvar" id="ruVar">
+          <span>Я сегодня иду в магазин.<svg class="ic"><use href="#i-check"/></svg></span>
+          <span>Сегодня я иду в магазин.<svg class="ic"><use href="#i-check"/></svg></span>
+          <span>В магазин я сегодня иду.<svg class="ic"><use href="#i-check"/></svg></span>
+          <span>Иду я сегодня в магазин.<svg class="ic"><use href="#i-check"/></svg></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="lab"><span class="obadge sm"><svg class="ic"><use href="#i-clipboard-list"/></svg></span>Немецкий<span class="tag no">рассадка по карточкам</span></div>
+        <p class="small" style="margin:0">Проходит только вариант с глаголом на втором месте.</p>
+        <div class="rvar" id="deVar" lang="de">
+          <span class="good">Ich gehe heute in den Supermarkt.<svg class="ic"><use href="#i-circle-check"/></svg></span>
+          <span class="good">Heute gehe ich in den Supermarkt.<svg class="ic"><use href="#i-circle-check"/></svg></span>
+          <span class="bad">Heute ich gehe in den Supermarkt.<svg class="ic"><use href="#i-circle-x"/></svg></span>
+          <span class="bad">In den Supermarkt ich gehe heute.<svg class="ic"><use href="#i-circle-x"/></svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="dark box" style="margin-top:16px" id="signal">
+      <h3 class="h3">Один глагол, три сигнала</h3>
+      <p class="small">Переключай и смотри, куда едет <span class="v-t" lang="de">kommst</span>.</p>
+      <div class="ctl" id="sigCtl"></div>
+      <div class="sent" id="sigSent" lang="de"></div>
+      <div class="kru" style="display:flex;gap:10px;align-items:center;margin-top:16px;color:rgba(255,255,255,.75)" id="sigRu"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD -->
+<section id="build">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Как образуется:</span> рамка из двух частей</h2>
+      <p class="lead">Правило про второе место простое. Веселье начинается, когда глагол состоит из двух кусков. Немецкий режет его пополам: один кусок ставит на второе место, другой уносит в конец. Получается рамка, по-немецки <b lang="de">Satzklammer</b>.</p>
+    </div>
+    <div class="dark klammer" id="klammer">
+      <h3 class="h3">Рамка открывается</h3>
+      <p class="small">Пять случаев, когда глагол делится. Жми на варианты.</p>
+      <div class="ctl" id="kCtl"></div>
+      <div class="sent" id="kSent" lang="de"><i class="kbr" id="kBr"><span>Satzklammer</span></i></div>
+      <div class="kru" id="kRu"></div>
+      <p class="kwhy" id="kWhy"></p>
+    </div>
+
+    <div class="card" style="margin-top:16px" id="tense">
+      <h3 class="h3">Лента времени: кто на втором месте, кто в конце</h3>
+      <p class="small">Время меняет хозяина второго места. Конец рамки при этом всё равно кто-то держит.</p>
+      <div class="tline" id="tLine"><span class="now">сейчас</span></div>
+      <div class="tseg" id="tSeg"></div>
+      <div class="tres">
+        <div class="sent" id="tSent" lang="de"></div>
+        <div class="row2" id="tRow"></div>
+      </div>
+      <div class="why"><svg class="ic"><use href="#i-info"/></svg><span>В разговоре про прошлое почти всегда Perfekt. Präteritum живёт в книгах, новостях и у глаголов sein, haben, können, müssen.</span></div>
+    </div>
+
+    <div class="card mid" style="margin-top:16px" id="mid">
+      <h3 class="h3">Середина резиновая</h3>
+      <p class="small">Между двумя частями влезает сколько угодно. Немец спокойно ждёт конец. Ты тоже привыкнешь (через месяц, обещаю).</p>
+      <div class="sent" id="midSent" lang="de"></div>
+      <p class="ru" id="midRu" style="color:var(--ink2);margin-top:12px"></p>
+      <div class="ctas" style="margin-top:6px">
+        <button class="pill gr" id="midAdd"><svg class="ic"><use href="#i-sparkles"/></svg>Добавить кусок</button>
+        <button class="pill gr" id="midRe"><svg class="ic"><use href="#i-rotate-ccw"/></svg>Сначала</button>
+        <span class="small">Внутри рамки: <span class="midcount" id="midN">0</span> слов</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px" id="zu">
+      <h3 class="h3"><span lang="de">zu</span> залезает внутрь</h3>
+      <p class="small">После versuchen, vorhaben, beabsichtigen, bevorzugen, после brauchen с nicht или nur нужен инфинитив с zu. У глагола с приставкой zu встаёт между приставкой и корнем. Пишется слитно.</p>
+      <div class="zu" id="zuAnim" lang="de" aria-label="ein, zu, kaufen: einzukaufen"><span class="pr">ein</span><span class="zz">zu</span><span>kaufen</span><span class="eq">=</span><span>ein<span class="cs">zu</span>kaufen</span></div>
+      <div id="zuList"></div>
+    </div>
+
+    <div style="margin-top:40px" id="flip">
+      <h3 class="h3">Переверни и проверь</h3>
+      <p class="small" style="margin-bottom:16px">Сначала скажи вслух по-немецки, потом переворачивай.</p>
+      <div class="fgrid" id="fGrid"></div>
+    </div>
+    <div class="card mini qcard" data-q="m2"></div>
+  </div>
+</section>
+
+<!-- NEBENSATZ -->
+<section id="neben">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Придаточные:</span> глагол уходит в конец</h2>
+      <p class="lead">Есть слова-начальники. Встают в начало второй части и отправляют глагол в самый конец: weil, dass, obwohl, wenn, ob и ещё десяток. Есть слова попроще, глагол они не трогают. Сейчас видно, кто есть кто.</p>
+    </div>
+    <div class="card neb" id="nebCard">
+      <div class="kseg" id="nSeg"></div>
+      <div class="sent" id="nSent" lang="de"></div>
+      <p class="ru" id="nRu" style="color:var(--ink2);margin:14px 0 0"></p>
+      <div class="nexp"><span class="place" id="nPlace"></span><span id="nWhy" class="small"></span></div>
+    </div>
+
+    <div class="dark box" style="margin-top:16px" id="collapse">
+      <h3 class="h3">В придаточном рамка схлопывается</h3>
+      <p class="small">Обе части глагола съезжаются в конец. Приставка приклеивается обратно, модальный глагол встаёт последним.</p>
+      <div class="ctl" id="cCtl"></div>
+      <div class="sent" id="cSent" lang="de"></div>
+      <div class="kru" id="cRu" style="display:flex;gap:10px;align-items:center;margin-top:16px;color:rgba(255,255,255,.75)"></div>
+    </div>
+
+    <h3 class="h3" style="margin:44px 0 16px">Три типа связок</h3>
+    <div class="rtab" id="rtab">
+      <div class="rh"><span>Тип</span><span>Слова</span><span>Глагол</span><span>Пример</span></div>
+    </div>
+
+    <div class="xgrid" style="margin-top:16px">
+      <div class="card swap" id="swap">
+        <h3 class="h3">Придаточное первым</h3>
+        <p class="small" style="margin:0">Всё придаточное целиком занимает первое место. Значит, дальше сразу глагол.</p>
+        <div class="ctl" id="swCtl" style="margin:4px 0"></div>
+        <div class="sent" id="swSent" lang="de"></div>
+        <p class="small" id="swWhy" style="margin:0"></p>
+      </div>
+      <div class="card" id="jedesto">
+        <h3 class="h3">Je ... desto</h3>
+        <p class="small" style="margin:0">Чем больше, тем чаще. После je глагол в конце. После desto порядок как после первого места: глагол сразу.</p>
+        <div class="sent" lang="de" id="jdSent"></div>
+        <div class="ex"><span class="tx"><span class="d" lang="de">Je mehr man isst, desto öfter kauft man ein.</span><span class="r">Чем больше ешь, тем чаще ходишь за продуктами. (Проверено на себе.)</span></span><button class="say" data-say="Je mehr man isst, desto öfter kauft man ein." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      </div>
+    </div>
+    <div class="card mini qcard" data-q="m3"></div>
+  </div>
+</section>
+
+<!-- MISTAKES -->
+<section id="mistakes">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Где ошибаются</span> русскоязычные</h2>
+      <p class="lead">Восемь ошибок, которые я слышу каждую неделю. Половину из них делал сам. Вторую половину тоже, если честно. Нажми на карточку и проверь себя.</p>
+    </div>
+    <div class="mgrid" id="mist"></div>
+  </div>
+</section>
+
+<!-- EXCEPTIONS -->
+<section id="except">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Исключения</span> и подвохи</h2>
+      <p class="lead">Правила выше закрывают почти всё. Остаток ниже, коротко и без паники.</p>
+    </div>
+    <div class="xgrid" id="xGrid">
+      <div class="card">
+        <span class="obadge"><svg class="ic"><use href="#i-circle-question-mark"/></svg></span>
+        <h3 class="h3">Глагол на первом месте</h3>
+        <p class="small" style="margin:0">Вопрос без вопросительного слова и просьба. Глагол выходит вперёд, остальное как обычно.</p>
+        <div class="xl" data-x="first"></div>
+      </div>
+      <div class="card">
+        <span class="obadge"><svg class="ic"><use href="#i-arrow-left-right"/></svg></span>
+        <h3 class="h3">Сравнение выходит за рамку</h3>
+        <p class="small" style="margin:0">Кусок с als обычно ставят после второй части глагола. Внутри рамки тоже можно, только звучит тяжело.</p>
+        <div class="xl" data-x="als"></div>
+      </div>
+      <div class="card">
+        <span class="obadge"><svg class="ic"><use href="#i-repeat"/></svg></span>
+        <h3 class="h3">Два инфинитива вместо Partizip</h3>
+        <p class="small" style="margin:0">Модальный глагол или lassen в прошедшем времени рядом с другим глаголом. Вместо gesollt и gelassen ставят инфинитив. В конце два инфинитива подряд.</p>
+        <div class="xl" data-x="ersatz"></div>
+      </div>
+      <div class="card">
+        <span class="obadge"><svg class="ic"><use href="#i-triangle-alert"/></svg></span>
+        <h3 class="h3">Тот же случай в придаточном</h3>
+        <p class="small" style="margin:0">Единственное место, где спрягаемый глагол в придаточном стоит не последним. hätte или habe встаёт перед двумя инфинитивами.</p>
+        <div class="xl" data-x="ersneb"></div>
+      </div>
+      <div class="card wide">
+        <span class="obadge"><svg class="ic"><use href="#i-puzzle"/></svg></span>
+        <h3 class="h3">ADUSO: пять слов на нулевом месте</h3>
+        <p class="small" style="margin:0">aber, denn, und, sondern, oder. Запомни как имя: ADUSO. Встают в начало и ни на что не влияют. После них порядок такой, будто их нет. Ловушка для русскоязычных тут denn: по смыслу как weil, по порядку как und.</p>
+        <div class="xl" data-x="aduso"></div>
+      </div>
+    </div>
+    <div class="card mini qcard" data-q="m4"></div>
+  </div>
+</section>
+
+<!-- SUMMARY -->
+<section id="summary">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Итог.</span> Три вопроса вместо сотни правил</h2>
+      <p class="lead">Перед каждой фразой задай их по порядку. Первый ответ "да" решает, куда идёт глагол.</p>
+    </div>
+    <div class="q3" id="q3"></div>
+    <h3 class="h3" style="margin:40px 0 6px">Шпаргалка</h3>
+    <div class="cheat" id="cheat"></div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2"><span class="g">Практика:</span> 10 заданий</h2>
+      <p class="lead">Выбор, впиши, собери фразу, найди пару. После ответа сразу объяснение, почему так.</p>
+    </div>
+    <div class="score"><b id="scTxt">0 из 10</b><span class="bar"><i id="scBar"></i></span></div>
+    <div class="qgrid" id="qz"></div>
+  </div>
+</section>
+
+
+<section class="outro" id="outro">
+  <div class="wrap">
+    <div class="dark box">
+      <h2 class="h2"><span class="g">Что забрать</span> с собой</h2>
+      <div class="feat" style="margin-top:10px">
+        <div class="card"><span class="obadge"><svg class="ic"><use href="#i-flag"/></svg></span><b>Глагол второй</b><p>Кто бы ни занял первое место: я, сегодня или целое придаточное.</p></div>
+        <div class="card"><span class="obadge"><svg class="ic"><use href="#i-columns-3"/></svg></span><b>Две части = рамка</b><p>Приставка, инфинитив или Partizip уходят в конец. Середина резиновая.</p></div>
+        <div class="card"><span class="obadge"><svg class="ic"><use href="#i-corner-down-right"/></svg></span><b>weil, dass, obwohl</b><p>Глагол в самый конец. denn и deshalb его не отправляют.</p></div>
+      </div>
+      <div class="ctas"><a class="btn" href="#practice">Пройти задания ещё раз<span class="bi"><svg class="ic"><use href="#i-rotate-ccw"/></svg></span></a><a class="btn wh" href="#start">Наверх<span class="bi"><svg class="ic"><use href="#i-arrow-right"/></svg></span></a></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer class="foot"><div class="wrap">Гайд Stellas Deutsch. Иконки: Rune Icons (Apache 2.0). Мокапы устройств из макета Figma Stellas.</div></footer>
+</main>
+<script>
+function xInit(){
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var G=(window.gsap&&window.ScrollTrigger&&!RM)?gsap:null;
+if(G){gsap.registerPlugin(ScrollTrigger);if(window.SplitText)gsap.registerPlugin(SplitText);document.documentElement.classList.add('gs');ScrollTrigger.config({ignoreMobileResize:true})}
+function I(n){return '<svg class="ic"><use href="#i-'+n+'"/></svg>'}
+/* {v:..} verb, {k:..} connector, {s:..} subject, [[..]] form piece */
+function mk(s){return s.replace(/\{v:(.+?)\}/g,'<span class="v-t">$1</span>').replace(/\{k:(.+?)\}/g,'<span class="k-t">$1</span>').replace(/\{s:(.+?)\}/g,'<span class="s-t">$1</span>').replace(/\[\[(.+?)\]\]/g,'<span class="cs">$1</span>')}
+function plain(s){return s.replace(/\{[vks]:(.+?)\}/g,'$1').replace(/\[\[(.+?)\]\]/g,'$1').replace(/<[^>]+>/g,'').replace(/^\.\.\.,?\s*/,'')}
+function sayBtn(t){return '<button class="say" data-say="'+plain(t).replace(/"/g,'&quot;')+'" aria-label="Озвучить">'+I('volume-2')+'</button>'}
+function ex(de,ru){return '<div class="ex"><span class="tx"><span class="d" lang="de">'+mk(de)+'</span><span class="r">'+ru+'</span></span>'+sayBtn(de)+'</div>'}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function whenVisible(el,on,off,th){if(!el)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?on&&on():off&&off()})},{threshold:th||0.3});io.observe(el)}
+/* looping demo: runs while visible, stops for good after a manual click */
+function looper(el,fn,ms){var t=null,manual=false;if(RM)return{stop:function(){}};whenVisible(el,function(){if(manual||t)return;t=setInterval(fn,ms)},function(){clearInterval(t);t=null});return{stop:function(){manual=true;clearInterval(t);t=null}}}
+
+/* ---------- speech: de-DE, only on click ---------- */
+var deVoice=null,hasTTS='speechSynthesis' in window;
+function pickVoice(){try{var v=speechSynthesis.getVoices();deVoice=v.find(function(x){return /^de(-|_)DE/i.test(x.lang)})||v.find(function(x){return /^de/i.test(x.lang)})||null}catch(e){}}
+if(hasTTS){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else{document.documentElement.classList.add('nosay')}
+var curBtn=null;
+function say(text,btn){if(!hasTTS)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=.88;
+  if(curBtn)curBtn.classList.remove('talk');curBtn=btn||null;if(btn)btn.classList.add('talk');
+  u.onend=u.onerror=function(){if(btn)btn.classList.remove('talk')};speechSynthesis.speak(u)}catch(e){}}
+window.__say=say;window.__voice=function(){return deVoice?deVoice.lang+' '+deVoice.name:null};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-say]');if(!b)return;e.stopPropagation();e.preventDefault();say(b.getAttribute('data-say'),b)},true);
+
+/* ---------- tokens + FLIP ---------- */
+function P(arr){var out=[];arr.forEach(function(s){var a=s.split('|');if(/^[,.?!]$/.test(a[0])&&out.length){out[out.length-1].h+='<span class="pt">'+a[0]+'</span>';return}out.push({h:a[0],c:a[1]||'',key:a[2]||a[0].replace(/<[^>]+>/g,'')})});return out}
+function txt(items){return items.map(function(i){return i.h.replace(/<[^>]+>/g,'')}).join(' ').replace(/ ([,.?!])/g,'$1').replace(/^…, /,'')}
+function mkTok(it,e){e=e||document.createElement('span');e.className='t '+(it.c||'');e.innerHTML='<span>'+it.h+'</span>';e.setAttribute('data-key',it.key);return e}
+function flip(cont,items,make){make=make||mkTok;var els={};$$(':scope>[data-key]',cont).forEach(function(e){els[e.getAttribute('data-key')]=e});
+  var R0={};Object.keys(els).forEach(function(k){if(G)gsap.killTweensOf(els[k]);R0[k]=els[k].getBoundingClientRect()});
+  if(G)Object.keys(els).forEach(function(k){gsap.set(els[k],{x:0,y:0,scale:1,opacity:1})});
+  var tail=$$(':scope>:not([data-key])',cont),fresh=[],kept=[],used={};
+  items.forEach(function(it){var e=els[it.key];var n=make(it,e);if(e)kept.push(n);else fresh.push(n);used[it.key]=1;cont.appendChild(n)});
+  tail.forEach(function(t){cont.appendChild(t)});
+  Object.keys(els).forEach(function(k){if(!used[k])els[k].remove()});
+  if(G){kept.forEach(function(e){var r=e.getBoundingClientRect(),o=R0[e.getAttribute('data-key')],dx=o.left-r.left,dy=o.top-r.top;if(Math.abs(dx)>1||Math.abs(dy)>1)gsap.fromTo(e,{x:dx,y:dy},{x:0,y:0,duration:.75,ease:'power3.inOut'})});
+    if(fresh.length)gsap.fromTo(fresh,{scale:.3,opacity:0},{scale:1,opacity:1,duration:.5,delay:.3,stagger:.05,ease:'back.out(2)'})}
+  return {fresh:fresh,kept:kept}}
+function pills(cont,labels,cls,on){cont.innerHTML=labels.map(function(l,i){return '<button class="pill '+(cls||'')+(i===(on||0)?' on':'')+'" data-i="'+i+'"'+(/[a-zäöü]/i.test(l)&&!/[а-я]/i.test(l)?' lang="de"':'')+'>'+l+'</button>'}).join('');return $$('button',cont)}
+function setOn(btns,i){btns.forEach(function(b){b.classList.toggle('on',+b.dataset.i===i)})}
+
+/* ---------- bracket (Satzklammer) placement: offsets ignore transforms ---------- */
+function placeBr(cont,v,v2,b1,b2){if(!v||!v2){b1.style.opacity=0;if(b2)b2.style.opacity=0;return}
+  var ax=v.offsetLeft+v.offsetWidth/2,ay=v.offsetTop,cx=v2.offsetLeft+v2.offsetWidth/2,cy=v2.offsetTop;
+  b1.style.opacity=1;b1.style.left=ax+'px';b1.style.top=(ay-30)+'px';
+  if(Math.abs(ay-cy)<8){b1.className='kbr';b1.style.width=(cx-ax)+'px';if(b2)b2.style.opacity=0}
+  else{b1.className='kbr or';b1.style.width=Math.max(20,cont.clientWidth-ax)+'px';if(b2){b2.style.opacity=1;b2.className='kbr ol';b2.style.left='0px';b2.style.top=(cy-30)+'px';b2.style.width=cx+'px'}}
+  return Math.abs(ay-cy)<8}
+function br2(cont){var b=document.createElement('i');b.className='kbr ol';cont.appendChild(b);return b}
+
+/* ---------- route + toc + progress ---------- */
+var ROUTE=[['story','История'],['what','Что это'],['why','Зачем'],['build','Рамка'],['neben','Придаточные'],['mistakes','Ошибки'],['except','Исключения'],['summary','Итог'],['practice','Практика']];
+$('#tocMenu').innerHTML=ROUTE.map(function(r,i){return '<a href="#'+r[0]+'" data-s="'+r[0]+'"><span class="num">'+(i+1)+'</span>'+r[1]+'</a>'}).join('')+'';
+$$('#tocMenu a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});
+document.addEventListener('click',function(e){var d=$('.toc');if(d.open&&!d.contains(e.target))d.removeAttribute('open')});
+var secIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$$('#tocMenu a').forEach(function(a){a.classList.toggle('cur',a.dataset.s===e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+$$('#tocMenu a').forEach(function(a){var s=document.getElementById(a.dataset.s);if(s)secIO.observe(s)});
+var prog=$('#prog'),tick=false;
+function upProg(){var h=document.documentElement.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upProg)}},{passive:true});upProg();
+
+/* ---------- hero: slots ---------- */
+function slotMake(it,e){e=e||document.createElement('span');e.className='slot';e.setAttribute('data-key',it.key);e.innerHTML='<span class="sn"></span><span class="t '+it.c+'"><span>'+it.h+'</span></span>';return e}
+function numSlots(cont){$$('.slot',cont).forEach(function(s,i){$('.sn',s).textContent=i+1;s.classList.toggle('two',i===1)})}
+var HS=[[['Ich|s|ich','gehe|v','heute','einkaufen|v2'],'Я сегодня иду за покупками.'],[['Heute','gehe|v','ich|s|ich','einkaufen|v2'],'Сегодня я иду за покупками.'],[['Mit dir','gehe|v','ich|s|ich','heute','einkaufen|v2'],'С тобой я сегодня иду за покупками.']];
+var hi=0,hb=pills($('#heroCtl'),['Ich …','Heute …','Mit dir …'],'ol');
+function hSet(i){hi=i;var s=HS[i],it=P(s[0]);flip($('#heroSlots'),it,slotMake);numSlots($('#heroSlots'));$('#heroRu').innerHTML=s[1]+' '+sayBtn(txt(it)+'.');setOn(hb,i)}
+hSet(0);var hL=looper($('#heroStage'),function(){hSet((hi+1)%HS.length)},2600);
+hb.forEach(function(b){b.addEventListener('click',function(){hL.stop();hSet(+b.dataset.i)})});
+
+/* ---------- V2 demo ---------- */
+var V2=[[['Ich|s|ich','kaufe|v','heute','Brot'],'Я сегодня покупаю хлеб.','Обычный порядок: подлежащее первое, глагол второй.'],
+[['Heute','kaufe|v','ich|s|ich','Brot'],'Сегодня я покупаю хлеб.','Первое место заняло heute. Подлежащее обходит глагол и встаёт за ним. Глагол не двигается. Он на работе.'],
+[['Brot','kaufe|v','ich|s|ich','heute'],'Хлеб я покупаю сегодня. (Именно хлеб, торт подождёт.)','Первым ставят то, что хотят подчеркнуть. Глагол всё равно второй.'],
+[['Im Supermarkt','kaufe|v','ich|s|ich','heute','Brot'],'В супермаркете я сегодня покупаю хлеб.','im Supermarkt это три слова и одно место. Глагол второй.']];
+var vi=0,vb=pills($('#v2Ctl'),['Ich …','Heute …','Brot …','Im Supermarkt …'],'gr');
+function vSet(i){vi=i;var s=V2[i],it=P(s[0]);flip($('#v2Row'),it,slotMake);numSlots($('#v2Row'));$('#v2Ru').innerHTML=s[1]+' '+sayBtn(txt(it)+'.');$('#v2Why').textContent=s[2];setOn(vb,i)}
+vSet(0);var vL=looper($('#v2Row'),function(){vSet((vi+1)%V2.length)},3000);
+vb.forEach(function(b){b.addEventListener('click',function(){vL.stop();vSet(+b.dataset.i)})});
+
+/* ---------- RU vs DE reveal ---------- */
+if(G){gsap.from('#ruVar span',{x:function(i){return i%2?-40:40},rotation:function(i){return i%2?-4:4},opacity:0,stagger:.12,duration:.6,ease:'back.out(1.8)',scrollTrigger:{trigger:'#ruVar',start:'top 85%'}});
+  gsap.from('#deVar span',{y:24,opacity:0,stagger:.18,duration:.5,ease:'power2.out',scrollTrigger:{trigger:'#deVar',start:'top 85%'}})}
+
+/* ---------- one verb, three signals ---------- */
+var SG=[[['Du|s|du','kommst|v','morgen','.|p|pt'],'Ты придёшь завтра.','Platz 2','обычное предложение'],
+[['Kommst|v|kommst','du|s|du','morgen','?|p|pt'],'Ты придёшь завтра?','Platz 1','вопрос да или нет'],
+[['Ich hoffe,|x|ih','dass|k','du|s|du','morgen','kommst|v','.|p|pt'],'Надеюсь, что ты придёшь завтра.','в конце','придаточное']];
+var gi=0,gb=pills($('#sigCtl'),['Утверждение','Вопрос','Придаточное'],'ol');
+function gSet(i){gi=i;var s=SG[i],it=P(s[0]);flip($('#sigSent'),it);$('#sigRu').innerHTML='<span class="place">'+s[2]+'</span><span>'+s[1]+' Сигнал: '+s[3]+'.</span>'+sayBtn(txt(it));setOn(gb,i)}
+gSet(0);var gL=looper($('#signal'),function(){gSet((gi+1)%SG.length)},2800);
+gb.forEach(function(b){b.addEventListener('click',function(){gL.stop();gSet(+b.dataset.i)})});
+
+/* ---------- Satzklammer ---------- */
+var K=[[['Ich|s','kaufe|v','heute','ein|v2','.|p'],'Я сегодня закупаюсь.','einkaufen делится. kaufe на втором месте, приставка ein уходит в конец.'],
+[['Ich|s','gehe|v','heute','einkaufen|v2','.|p'],'Я сегодня иду за покупками.','gehen и второй глагол. Второй ждёт в конце в начальной форме.'],
+[['Ich|s','will|v','heute','einkaufen|v2','.|p'],'Я хочу сегодня закупиться.','Модальный глагол (will, kann, muss, möchte) на втором месте. Смысловой в конце.'],
+[['Ich|s','habe|v','heute Morgen','schon','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p'],'Я уже закупился сегодня утром.','Perfekt: habe на втором месте, Partizip в конце. ge сидит внутри, после приставки.'],
+[['Ich|s','werde|v','später','für uns beide','einkaufen|v2','.|p'],'Я потом закуплюсь на нас двоих.','Futur: werde на втором месте, einkaufen в конце.']];
+var kS=$('#kSent'),kB=$('#kBr'),kB2=br2(kS),ki=0,kb=pills($('#kCtl'),['kaufe … ein','gehe … einkaufen','will … einkaufen','habe … eingekauft','werde … einkaufen'],'ol');
+function kSet(i){ki=i;var s=K[i],it=P(s[0]);$$(':scope>[data-key]',kS).forEach(function(e){if(G)gsap.killTweensOf(e);e.remove()});
+  var els=it.map(function(x){var e=mkTok(x);kS.insertBefore(e,kB);return e});
+  var v=$('.t.v',kS),v2=$('.t.v2',kS),vi2=els.indexOf(v),wi=els.indexOf(v2),midEls=els.slice(vi2+1,wi);
+  var same=placeBr(kS,v,v2,kB,kB2);
+  $('#kRu').innerHTML=s[1]+' '+sayBtn(txt(it));$('#kWhy').textContent=s[2];setOn(kb,i);
+  if(G){var tl=gsap.timeline();tl.fromTo(v,{y:-30,opacity:0},{y:0,opacity:1,duration:.4,ease:'back.out(2)'},0);
+    if(same){tl.fromTo(v2,{x:v.offsetLeft+v.offsetWidth+8-v2.offsetLeft},{x:0,duration:.85,ease:'power3.inOut'},.3).fromTo(v2,{opacity:0},{opacity:1,duration:.2},0);
+      tl.fromTo(kB,{scaleX:0},{scaleX:1,duration:.85,ease:'power3.inOut'},.3)}
+    else{tl.fromTo(v2,{y:-30,opacity:0},{y:0,opacity:1,duration:.45,ease:'back.out(2)'},.5);tl.fromTo([kB,kB2],{opacity:0},{opacity:1,duration:.4},.8)}
+    if(midEls.length)tl.fromTo(midEls,{scale:.2,opacity:0},{scale:1,opacity:1,stagger:.1,duration:.45,ease:'back.out(2)'},.75);
+    var rest=els.filter(function(e){return e!==v&&e!==v2&&midEls.indexOf(e)<0});tl.fromTo(rest,{opacity:0},{opacity:1,duration:.3},.1)}}
+kSet(0);var kL=looper($('#klammer'),function(){kSet((ki+1)%K.length)},3800);
+kb.forEach(function(b){b.addEventListener('click',function(){kL.stop();kSet(+b.dataset.i)})});
+addEventListener('resize',function(){placeBr(kS,$('.t.v',kS),$('.t.v2',kS),kB,kB2)});
+
+/* ---------- tense timeline ---------- */
+var TN=[['Präteritum','вчера',['Ich|s','kaufte|v','gestern','ein|v2','.|p|pt'],'Я вчера закупился.','kaufte','ein',8],
+['Perfekt','сегодня утром',['Ich|s','habe|v','heute Morgen','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p|pt'],'Я закупился сегодня утром.','habe','eingekauft',36],
+['Präsens','сейчас',['Ich|s','kaufe|v','jetzt','ein|v2','.|p|pt'],'Я сейчас закупаюсь.','kaufe','ein',64],
+['Futur I','завтра',['Ich|s','werde|v','morgen','einkaufen|v2','.|p|pt'],'Я завтра закуплюсь.','werde','einkaufen',92]];
+var tl0=$('#tLine');$('.now',tl0).style.left='64%';
+tl0.insertAdjacentHTML('beforeend',TN.map(function(t){return '<i class="dot" style="left:'+t[6]+'%"></i>'}).join(''));
+$('#tSeg').innerHTML=TN.map(function(t,i){return '<button data-i="'+i+'"><b lang="de">'+t[0]+'</b><small>'+t[1]+'</small></button>'}).join('');
+var ti=0,tbs=$$('#tSeg button'),dots=$$('.dot',tl0);
+function tSet(i){ti=i;var t=TN[i],it=P(t[2]);flip($('#tSent'),it);$('#tRow').innerHTML='<span>'+t[3]+'</span><span>На 2 месте: <b class="v-t" lang="de">'+t[4]+'</b></span><span>В конце: <b class="v-t" lang="de">'+t[5]+'</b></span>'+sayBtn(txt(it));
+  setOn(tbs,i);dots.forEach(function(d,j){d.classList.toggle('on',j===i)});if(G)gsap.fromTo(dots[i],{scale:.4},{scale:1,duration:.5,ease:'back.out(3)'})}
+tSet(1);var tL=looper($('#tense'),function(){tSet((ti+1)%TN.length)},3000);
+tbs.forEach(function(b){b.addEventListener('click',function(){tL.stop();tSet(+b.dataset.i)})});
+
+/* ---------- middle field ---------- */
+var MA=['heute Morgen','schon','mit meiner Frau','im Supermarkt','um die Ecke'],MR=['Я закупился.','Я закупился сегодня утром.','Я уже закупился сегодня утром.','Я уже закупился сегодня утром с женой.','Я уже закупился сегодня утром с женой в супермаркете.','Я уже закупился сегодня утром с женой в супермаркете за углом.'];
+var mn=0;
+function mSet(n){mn=n;var it=P(['Ich|s','habe|v'].concat(MA.slice(0,n)).concat(['ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p|pt']));flip($('#midSent'),it);
+  $('#midRu').innerHTML=MR[n]+' '+sayBtn(txt(it));$('#midN').textContent=MA.slice(0,n).join(' ').split(' ').filter(Boolean).length;$('#midAdd').disabled=n>=MA.length;$('#midAdd').style.opacity=n>=MA.length?.45:1}
+mSet(0);var mW=0,mL=looper($('#mid'),function(){if(mn<MA.length)mSet(mn+1);else if(++mW>1){mW=0;mSet(0)}},1700);
+$('#midAdd').addEventListener('click',function(){mL.stop();if(mn<MA.length)mSet(mn+1)});
+$('#midRe').addEventListener('click',function(){mL.stop();mSet(0)});
+
+/* ---------- zu ---------- */
+var ZU=[['Ich versuche heute ein[[zu]]kaufen.','Я пытаюсь сегодня закупиться.'],['Ich brauche heute nicht ein[[zu]]kaufen.','Мне сегодня не нужно закупаться.'],['Ich habe vor, morgen ein[[zu]]kaufen.','Я собираюсь закупиться завтра.'],['Ich bevorzuge es, online ein[[zu]]kaufen.','Я предпочитаю закупаться онлайн. (Никаких очередей.)'],['Ich versuche heute einkaufen [[zu]] gehen.','Я пытаюсь сегодня сходить за покупками. Два глагола: zu перед последним.'],['Ich habe heute Morgen schon versucht ein[[zu]]kaufen.','Я уже пытался закупиться утром.']];
+$('#zuList').innerHTML=ZU.map(function(z){return ex(z[0],z[1])}).join('');
+if(G){var zz=$('#zuAnim .zz'),zRun=function(){gsap.timeline().fromTo(zz,{y:-90,rotation:-25,scale:.4,opacity:0},{y:0,rotation:0,scale:1,opacity:1,duration:.9,ease:'back.out(2)'}).fromTo('#zuAnim .eq, #zuAnim .eq ~ span',{opacity:0,x:-20},{opacity:1,x:0,duration:.5},'-=.2')};
+  var zT=null;whenVisible($('#zuAnim'),function(){if(zT)return;zRun();zT=setInterval(zRun,4200)},function(){clearInterval(zT);zT=null})}
+
+/* ---------- flip cards ---------- */
+var FC=[['Я сегодня закупаюсь.','Ich {v:kaufe} heute {v:ein}.'],['Сегодня я иду за покупками.','Heute {v:gehe} ich einkaufen.'],['Я хочу сегодня закупиться.','Ich {v:will} heute {v:einkaufen}.'],['Я уже закупился утром.','Ich {v:habe} heute Morgen schon {v:eingekauft}.'],['Я пытаюсь сегодня закупиться.','Ich versuche heute ein[[zu]]kaufen.'],['Иду в магазин, потому что голодный.','Ich gehe einkaufen, {k:weil} ich Hunger {v:habe}.'],['Мне надо было сегодня закупиться.','Ich {v:hätte} heute {v:einkaufen sollen}.'],['Я отправил жену за покупками.','Ich {v:habe} meine Frau {v:einkaufen lassen}.']];
+$('#fGrid').innerHTML=FC.map(function(f){return '<div class="fcard" role="button" tabindex="0" aria-label="'+f[0]+'"><span class="in"><span class="fa"><b>'+f[0]+'</b><small>'+I('rotate-ccw')+'переверни и проверь</small></span><span class="fb"><b lang="de">'+mk(f[1])+'</b><span class="row"><small>скажи вслух ещё раз</small>'+sayBtn(f[1])+'</span></span></span></div>'}).join('');
+$$('.fcard').forEach(function(c){function t(){c.classList.toggle('on')}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+
+/* ---------- Nebensatz ---------- */
+var NB=[['denn',['denn|k','ich|s','habe|v','Hunger','.|p|pt'],'Иду за продуктами, ведь я голодный.','нулевое место','denn глагол не трогает. После него обычный порядок: ich, потом habe.'],
+['aber',['aber|k','ich|s','habe|v','kein Geld','.|p|pt'],'Иду за продуктами, но денег у меня нет.','нулевое место','aber тоже из ADUSO. Глагол второй, будто связки нет.'],
+['deshalb',['deshalb|k','brauche|v','ich|s','Geld','.|p|pt'],'Иду за продуктами, поэтому мне нужны деньги.','первое место','deshalb сам занимает первое место. Глагол сразу за ним, ich после глагола.'],
+['weil',['weil|k','ich|s','Hunger','habe|v','.|p|pt'],'Иду за продуктами, потому что я голодный.','глагол в конце','weil отправляет habe в самый конец. Hunger остаётся в середине.'],
+['obwohl',['obwohl|k','der Kühlschrank|s','noch','voll','ist|v','.|p|pt'],'Иду за продуктами, хотя холодильник ещё полный.','глагол в конце','obwohl тоже начальник: ist уезжает в конец. (Холодильник полный, но там одни соусы.)']];
+var NPRE=['Ich|s|ich0','gehe|v|gehe0','einkaufen|v2|ek0',',|p|cm'];
+$('#nSeg').innerHTML=NB.map(function(n,i){return '<button lang="de" data-i="'+i+'"'+(i?'':' class="on"')+'>'+n[0]+'</button>'}).join('');
+var ni=0,nbs=$$('#nSeg button');
+function nSet(i){ni=i;var n=NB[i],it=P(NPRE.concat(n[1]));flip($('#nSent'),it);$('#nRu').innerHTML=n[2]+' '+sayBtn(txt(it));$('#nPlace').textContent=n[3];$('#nWhy').textContent=n[4];setOn(nbs,i)}
+nSet(0);var nL=looper($('#nebCard'),function(){nSet((ni+1)%NB.length)},3200);
+nbs.forEach(function(b){b.addEventListener('click',function(){nL.stop();nSet(+b.dataset.i)})});
+
+/* ---------- collapse in Nebensatz ---------- */
+var CL=[[['Ich|s|ich','kaufe|v','heute','ein|v2','.|p|pt'],['weil|k','ich|s','heute','ein|v2 gl-l','kaufe|v gl-r','.|p|pt'],'Я сегодня закупаюсь.','…потому что я сегодня закупаюсь. Приставка приклеилась: einkaufe.'],
+[['Ich|s|ich','will|v','heute','einkaufen|v2','.|p|pt'],['weil|k','ich|s','heute','einkaufen|v2','will|v','.|p|pt'],'Я хочу сегодня закупиться.','…потому что я хочу сегодня закупиться. Модальный встал последним.'],
+[['Ich|s|ich','habe|v','heute','eingekauft|v2','.|p|pt'],['weil|k','ich|s','heute','eingekauft|v2','habe|v','.|p|pt'],'Я сегодня закупился.','…потому что я сегодня закупился. habe за Partizip.']];
+var ci=0,cs=0,cbs=pills($('#cCtl'),['приставка','модальный','Perfekt'],'ol');
+function cSet(i,st){ci=i;cs=st;var c=CL[i],it=P(st?c[1]:c[0]);flip($('#cSent'),it);$('#cRu').innerHTML='<span class="place">'+(st?'после weil':'главное')+'</span><span>'+(st?c[3]:c[2])+'</span>'+sayBtn(txt(it).replace(/ein kaufe/,'einkaufe'));setOn(cbs,i)}
+cSet(0,0);var cL=looper($('#collapse'),function(){if(cs)cSet((ci+1)%CL.length,0);else cSet(ci,1)},2400);
+cbs.forEach(function(b){b.addEventListener('click',function(){cL.stop();var i=+b.dataset.i;cSet(i,i===ci?1-cs:1)})});
+
+/* ---------- three types of connectors (reveal table) ---------- */
+var RT=[['Нулевое место','und, aber, denn, sondern, oder','не трогают: глагол второй','Ich gehe einkaufen, {k:denn} ich {v:habe} Hunger.'],
+['Наречие на первом месте','deshalb, deswegen, darum, daher, trotzdem, dann','сразу после связки','Ich gehe einkaufen, {k:deshalb} {v:brauche} ich Geld.'],
+['Подчинительные союзы','weil, dass, obwohl, da, ob, wenn, als, während, seitdem, solange, sobald, bevor, nachdem','в самый конец','Ich gehe einkaufen, {k:obwohl} der Kühlschrank noch voll {v:ist}.'],
+['Вопросительное слово внутри','wer, was, wann, wo, warum, wie','в самый конец','Ich weiß nicht, {k:wann} der Laden {v:aufmacht}.']];
+$('#rtab').insertAdjacentHTML('beforeend',RT.map(function(r){return '<div class="rr"><div><span class="lb">Тип</span><b class="tt">'+r[0]+'</b></div><div><span class="lb">Слова</span><span class="cw" lang="de">'+r[1].split(', ').map(function(w){return '<span>'+w+'</span>'}).join('')+'</span></div><div><span class="lb">Глагол</span><b class="v-t">'+r[2]+'</b></div><div><span class="lb">Пример</span>'+ex(r[3],'')+'</div></div>'}).join(''));
+$$('#rtab .ex .r').forEach(function(r){r.remove()});
+if(G)gsap.from('#rtab .rr',{x:-40,opacity:0,stagger:.22,duration:.6,ease:'power3.out',scrollTrigger:{trigger:'#rtab',start:'top 80%'}});
+
+/* ---------- Nebensatz first ---------- */
+var SW=[[['Ich|s|ich2','gehe|v','einkaufen|v2',',|p|cm','weil|k','ich|s|ich1','Hunger','habe|v|habe','.|p|pt'],'Главное первым: обычный порядок, глагол второй.'],
+[['Weil|k box1|weil','ich|s box1|ich1','Hunger|box1','habe|v box1|habe',',|p|cm','gehe|v','ich|s|ich2','einkaufen|v2','.|p|pt'],'Platz 1 занят целым придаточным weil ich Hunger habe. Platz 2 это gehe. Поэтому gehe ich, а ich gehe здесь ошибка.']];
+var wi=0,wbs=pills($('#swCtl'),['Главное первым','Придаточное первым'],'gr');
+function wSet(i){wi=i;var it=P(SW[i][0]);flip($('#swSent'),it);$('#swWhy').innerHTML=SW[i][1]+' '+sayBtn(txt(it));setOn(wbs,i);$('#swap').classList.toggle('first',i===1)}
+wSet(0);var wL=looper($('#swap'),function(){wSet(1-wi)},2800);
+wbs.forEach(function(b){b.addEventListener('click',function(){wL.stop();wSet(+b.dataset.i)})});
+P(['Je|k','mehr','man|s|m1','isst|v',',|p|c','desto|k','öfter','kauft|v','man|s|m2','ein|v2','.|p|pt']).forEach(function(x){$('#jdSent').appendChild(mkTok(x))});
+if(G)gsap.from('#jdSent .t',{y:-30,opacity:0,stagger:.08,duration:.45,ease:'back.out(2)',scrollTrigger:{trigger:'#jdSent',start:'top 85%'}});
+
+/* ---------- mistakes ---------- */
+var MI=[['Heute ich gehe einkaufen.','Heute {v:gehe} ich einkaufen.','Русская привычка: подлежащее сразу после "сегодня". Первое место уже занято heute, второе принадлежит глаголу.'],
+['Ich gehe einkaufen, weil ich habe Hunger.','Ich gehe einkaufen, {k:weil} ich Hunger {v:habe}.','weil отправляет глагол в конец. Самая частая ошибка у тех, кто учил английский: там because ничего не двигает.'],
+['Ich gehe einkaufen, denn ich Hunger habe.','Ich gehe einkaufen, {k:denn} ich {v:habe} Hunger.','Обратная ошибка. Выучили weil и теперь всё гонят в конец. denn стоит на нулевом месте и глагол не трогает.'],
+['Ich gehe einkaufen, deshalb ich brauche Geld.','Ich gehe einkaufen, {k:deshalb} {v:brauche} ich Geld.','deshalb занимает первое место. Глагол сразу за ним, ich после глагола.'],
+['Ich will einkaufen heute.','Ich {v:will} heute {v:einkaufen}.','Второй глагол закрывает рамку в конце. Время и место живут внутри.'],
+['Ich einkaufe heute.','Ich {v:kaufe} heute {v:ein}.','В главном предложении приставка отрывается и уходит в конец. Слитно einkaufe бывает только в придаточном.'],
+['Ich versuche zu einkaufen.','Ich versuche ein[[zu]]kaufen.','zu встаёт внутрь, между приставкой и корнем. Одним словом.'],
+['Ich habe eingekauft heute Morgen.','Ich {v:habe} heute Morgen {v:eingekauft}.','Partizip закрывает рамку. Время ставится до него.']];
+$('#mist').innerHTML=MI.map(function(m){return '<button class="card mcard"><span class="bad">'+I('circle-x')+'<s lang="de">'+m[0]+'</s></span><span class="good">'+I('circle-check')+'<span lang="de">'+mk(m[1])+'</span></span><span class="why2">'+m[2]+'</span><span class="hint">'+I('search')+'Где ошибка? Нажми, чтобы проверить</span></button>'}).join('');
+$$('.mcard').forEach(function(c,i){c.addEventListener('click',function(){var o=c.classList.toggle('on');if(o){say(plain(MI[i][1]));if(G)gsap.fromTo($('.good',c),{x:-16,opacity:0},{x:0,opacity:1,duration:.4,ease:'back.out(2)'})}})});
+
+/* ---------- exceptions ---------- */
+var XL={first:[['{v:Gehst} du heute einkaufen?','Ты сегодня идёшь за покупками?'],['{v:Kauf} bitte Milch {v:ein}!','Купи, пожалуйста, молоко!'],['Wann {v:gehst} du einkaufen?','Когда ты идёшь за покупками? С вопросительным словом глагол снова второй.']],
+als:[['Ich {v:kann} besser {v:einkaufen} als sie.','Я закупаюсь лучше, чем она. (Она с этим не согласна.)'],['Ich {v:habe} mehr {v:gekauft} als geplant.','Я купил больше, чем планировал. (Как обычно.)']],
+ersatz:[['Ich {v:hätte} heute {v:einkaufen sollen}.','Мне надо было сегодня закупиться.'],['Ich {v:habe} meine Frau {v:einkaufen lassen}.','Я отправил жену за покупками. (Ловко.)']],
+ersneb:[['..., {k:obwohl} ich vormittags {v:hätte} {v:einkaufen sollen}.','…хотя мне надо было закупиться утром.'],['..., {k:weil} ich meine Frau {v:habe} {v:einkaufen lassen}.','…потому что я отправил жену за покупками.']],
+aduso:[['Ich gehe einkaufen, {k:und} meine Frau {v:kocht}.','Я иду за покупками, а жена готовит.'],['Ich kaufe kein Brot, {k:sondern} ich {v:backe} es selbst.','Хлеб я не покупаю, пеку сам. (Один раз пёк, считается.)']]};
+$$('.xl').forEach(function(x){x.innerHTML=XL[x.dataset.x].map(function(e){return ex(e[0],e[1])}).join('')});
+
+/* ---------- summary ---------- */
+var Q3=[['circle-question-mark','Есть слово-начальник: weil, dass, obwohl, wenn, ob?','Да: спрягаемый глагол в самый конец.','..., {k:weil} ich Hunger {v:habe}.'],['columns-3','У глагола две части?','Да: первая на втором месте, вторая в конце.','Ich {v:habe} heute {v:eingekauft}.'],['flag','Ничего такого?','Глагол второй. Кто бы ни стоял первым.','Heute {v:gehe} ich einkaufen.']];
+$('#q3').innerHTML=Q3.map(function(q,i){return '<div class="card"><span class="obadge">'+I(q[0])+'</span><span class="qq">'+(i+1)+'. '+q[1]+'</span><span class="ans">'+I('arrow-right')+q[2]+'</span>'+ex(q[3],'')+'</div>'}).join('');
+$$('#q3 .ex .r').forEach(function(r){r.remove()});
+var CS=[['unfold-horizontal','Ich {v:kaufe} heute {v:ein}.','приставка уходит в конец'],['flag','Heute {v:kaufe} ich ein.','первое место занято, глагол второй'],['lock','Ich {v:will} heute {v:einkaufen}.','модальный на втором, инфинитив в конце'],['history','Ich {v:habe} heute {v:eingekauft}.','habe на втором, Partizip в конце'],['puzzle','Ich versuche ein[[zu]]kaufen.','zu внутри, слитно'],['corner-down-right','..., {k:weil} ich heute {v:einkaufe}.','weil: глагол в конец, приставка обратно'],['arrow-left-right','..., {k:deshalb} {v:brauche} ich Geld.','deshalb на первом, глагол сразу'],['git-branch','..., {k:denn} ich {v:habe} Hunger.','ADUSO: порядок не меняется'],['repeat','Weil ich Hunger habe, {v:gehe} ich einkaufen.','придаточное первым, глагол следом'],['circle-question-mark','{v:Gehst} du einkaufen?','вопрос без W-слова: глагол первый']];
+$('#cheat').innerHTML=CS.map(function(c){return '<div class="card hov"><span class="obadge sm">'+I(c[0])+'</span><span class="tx"><b lang="de">'+mk(c[1])+'</b><span>'+c[2]+'</span></span>'+sayBtn(c[1])+'</div>'}).join('');
+
+/* ---------- exercises ---------- */
+var Q={
+ m1:{t:'choice',q:'Morgen ___ ins Kino.',o:['gehe ich','ich gehe','gehen ich'],c:0,x:'Morgen занял первое место. Глагол второй, ich встаёт за ним.',say:'Morgen gehe ich ins Kino.',lab:'Проверь себя'},
+ m2:{t:'choice',q:'Как сказать "я позвоню сегодня вечером"? (anrufen)',o:['Ich rufe heute Abend an.','Ich anrufe heute Abend.','Ich rufe an heute Abend.'],c:0,x:'anrufen делится. rufe на втором месте, an закрывает рамку в конце.',say:'Ich rufe heute Abend an.',lab:'Проверь себя'},
+ m3:{t:'choice',q:'Ich bleibe heute zu Hause, ...',o:['weil ich bin müde.','weil ich müde bin.','weil bin ich müde.'],c:1,x:'weil отправляет глагол в самый конец. müde остаётся в середине.',say:'Ich bleibe heute zu Hause, weil ich müde bin.',lab:'Проверь себя'},
+ m4:{t:'choice',q:'Ich hätte gestern ___. (надо было позвонить)',o:['anrufen sollen','angerufen sollen','sollen anrufen'],c:0,x:'Модальный в прошедшем рядом с другим глаголом: два инфинитива, sollen последним.',say:'Ich hätte gestern anrufen sollen.',lab:'Проверь себя'},
+ p1:{t:'choice',q:'Am Wochenende ___ unsere Eltern.',o:['besuchen wir','wir besuchen','besuchen'],c:0,x:'Am Wochenende одно место, первое. Глагол второй, wir за ним.',say:'Am Wochenende besuchen wir unsere Eltern.'},
+ p2:{t:'order',q:'Собери: "Я сегодня закупаюсь."',w:['Ich','kaufe','heute','ein.'],a:['Ich kaufe heute ein.'],x:'kaufe на втором месте, приставка ein в самом конце.',say:'Ich kaufe heute ein.'},
+ p3:{t:'input',q:'Ich gehe einkaufen, weil der Kühlschrank leer ___. (sein)',a:['ist'],x:'weil отправляет глагол в конец. sein в третьем лице: ist.',say:'Ich gehe einkaufen, weil der Kühlschrank leer ist.'},
+ p4:{t:'choice',q:'Ich habe kein Geld, ___ gehe ich heute nicht einkaufen.',o:['deshalb','weil','denn'],c:0,x:'После пропуска сразу глагол gehe. Так бывает только после наречия на первом месте. После weil глагол ушёл бы в конец, после denn сначала стояло бы ich. Ровно так решают Sprachbausteine.',say:'Ich habe kein Geld, deshalb gehe ich heute nicht einkaufen.'},
+ p5:{t:'tf',q:'После denn глагол уходит в конец предложения.',o:['Правда','Неправда'],c:1,x:'denn из ADUSO, стоит на нулевом месте. Порядок обычный: denn ich habe Hunger.',say:'denn ich habe Hunger'},
+ p6:{t:'input',q:'Ich versuche heute ___. (einkaufen с zu)',a:['einzukaufen'],x:'zu встаёт между приставкой и корнем, слитно.',say:'Ich versuche heute einzukaufen.'},
+ p7:{t:'order',q:'Собери Perfekt: "Я уже закупился сегодня утром."',w:['Ich','habe','heute Morgen','schon','eingekauft.'],a:['Ich habe heute Morgen schon eingekauft.','Ich habe schon heute Morgen eingekauft.'],x:'habe на втором месте, Partizip eingekauft закрывает рамку. Время и schon внутри.',say:'Ich habe heute Morgen schon eingekauft.'},
+ p8:{t:'choice',q:'Найди правильное: "Я отправил жену за покупками."',o:['Ich habe meine Frau einkaufen lassen.','Ich habe meine Frau einkaufen gelassen.','Ich habe einkaufen lassen meine Frau.'],c:0,x:'lassen рядом с другим глаголом: вместо gelassen инфинитив lassen. Оба инфинитива в конце.',say:'Ich habe meine Frau einkaufen lassen.'},
+ p9:{t:'match',q:'Соедини слово и место глагола.',p:[['aber','нулевое место, глагол второй'],['deswegen','глагол сразу за связкой'],['obwohl','глагол в самом конце'],['Kommst du mit?','вопрос: глагол первый']],x:'Три типа связок плюс вопрос без вопросительного слова.'},
+ p10:{t:'input',q:'Weil ich Hunger habe, ___ ich einkaufen. (gehen)',a:['gehe'],x:'Придаточное целиком заняло первое место. Глагол главного сразу после запятой.',say:'Weil ich Hunger habe, gehe ich einkaufen.'}
+};
+var TYPES={choice:['circle-check','выбор'],tf:['circle-question-mark','правда или нет'],input:['pencil','впиши'],order:['move','собери'],match:['puzzle','найди пару']};
+var practice=['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10'],score={},done={},wrong=[];
+$('#qz').innerHTML=practice.map(function(k){return '<div class="card qcard" data-q="'+k+'"></div>'}).join('');
+function finish(card,k,ok){if(done[k])return;done[k]=1;var q=Q[k];if(practice.indexOf(k)>-1){score[k]=ok;upScore()}
+  if(!ok){wrong.push([q.q,q.say||(q.a&&q.a[0])||q.x]);renderMis()}
+  var e=$('.qexp',card);e.innerHTML='<b class="'+(ok?'okk':'nok')+'">'+(ok?'Верно.':'Не совсем.')+'</b> '+q.x+(q.say?' '+sayBtn(q.say):'');e.classList.add('show');if(G)gsap.fromTo(e,{y:10,opacity:0},{y:0,opacity:1,duration:.4,ease:'back.out(2)'})}
+function upScore(){var n=practice.filter(function(k){return score[k]}).length,a=Object.keys(score).length;$('#scTxt').textContent=n+' из 10'+(a===10?(n>=8?'. Глагол на месте.':'. Повтори разделы и попробуй ещё раз.'):'');$('#scBar').style.width=(a*10)+'%'}
+$$('.qcard[data-q]').forEach(function(card){var k=card.dataset.q,q=Q[k],n=practice.indexOf(k)+1,ty=TYPES[q.t];
+  var head='<div class="qhead">'+(n?'<span class="num">'+n+'</span>':'<span class="num">'+I('zap')+'</span>')+(q.lab||'')+'<span class="qtype">'+I(ty[0])+' '+ty[1]+'</span></div><div class="qtxt"'+(!/[а-я]/i.test(q.q)?' lang="de"':'')+'>'+q.q+'</div>';
+  var body='';
+  if(q.t==='choice'||q.t==='tf')body='<div class="opts">'+q.o.map(function(o,i){return '<button class="opt" data-i="'+i+'"'+(/[а-я]/i.test(o)?'':' lang="de"')+'>'+o+'</button>'}).join('')+'</div>';
+  if(q.t==='input')body='<div class="qin"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ответ" lang="de"><button class="btn sm plain">Проверить</button></div>';
+  if(q.t==='order')body='<div class="ordr" lang="de"></div><div class="opts src">'+shuffle(q.w).map(function(w){return '<button class="opt" lang="de">'+w+'</button>'}).join('')+'</div><div class="opts"><button class="btn sm plain chk2">Проверить</button><button class="pill gr rst">'+I('rotate-ccw')+'Сбросить</button></div>';
+  if(q.t==='match'){var L=q.p.map(function(p){return p[0]}),R=shuffle(q.p.map(function(p){return p[1]}));body='<div class="pairs">'+L.map(function(l,i){return '<button class="opt l" lang="de" data-v="'+l+'">'+l+'</button><button class="opt r" data-v="'+R[i]+'">'+R[i]+'</button>'}).join('')+'</div>'}
+  card.innerHTML=head+body+'<div class="qexp"></div>';
+  if(q.t==='choice'||q.t==='tf')$$('.opt',card).forEach(function(b){b.addEventListener('click',function(){if(done[k])return;var i=+b.dataset.i,ok=i===q.c;b.classList.add(ok?'ok':'no');$$('.opt',card)[q.c].classList.add('ok');finish(card,k,ok)})});
+  if(q.t==='input'){var inp=$('input',card);var chk=function(){if(done[k]||!inp.value.trim())return;var v=inp.value.trim().replace(/[.!]$/,'').toLowerCase(),ok=q.a.some(function(a){return a.toLowerCase()===v});inp.classList.add(ok?'ok':'no');if(!ok)inp.value=inp.value+'  →  '+q.a[0];inp.readOnly=true;finish(card,k,ok)};
+    $('.btn',card).addEventListener('click',chk);inp.addEventListener('keydown',function(e){if(e.key==='Enter')chk()})}
+  if(q.t==='order'){var tgt=$('.ordr',card),src=$('.src',card);card.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b||done[k]||!b.closest('.ordr,.src'))return;(b.parentNode===src?tgt:src).appendChild(b)});
+    $('.rst',card).addEventListener('click',function(){if(done[k])return;$$('.opt',tgt).forEach(function(b){src.appendChild(b)})});
+    $('.chk2',card).addEventListener('click',function(){if(done[k]||$$('.opt',src).length)return;var s=$$('.opt',tgt).map(function(b){return b.textContent}).join(' ');var ok=q.a.indexOf(s)>-1;$$('.opt',tgt).forEach(function(b){b.classList.add(ok?'ok':'no')});if(!ok)tgt.insertAdjacentHTML('afterend','<p lang="de" style="margin:0;font-weight:700">'+q.a[0]+'</p>');finish(card,k,ok)})}
+  if(q.t==='match'){var sel=null,err=0,left=q.p.length;$$('.opt',card).forEach(function(b){b.addEventListener('click',function(){if(done[k]||b.classList.contains('done'))return;
+      if(!sel||sel.classList.contains(b.classList.contains('l')?'l':'r')){if(sel)sel.classList.remove('sel');sel=b;b.classList.add('sel');return}
+      var l=sel.classList.contains('l')?sel:b,r=l===sel?b:sel,ok=q.p.some(function(p){return p[0]===l.dataset.v&&p[1]===r.dataset.v});
+      if(ok){l.classList.add('done');r.classList.add('done');left--}else{err++;r.classList.add('no');l.classList.add('no');setTimeout(function(){r.classList.remove('no');l.classList.remove('no')},600)}
+      sel.classList.remove('sel');sel=null;if(!left)finish(card,k,err===0)})})}
+});
+
+/* ---------- "My mistakes" (ad block 2 shows this page's wrong answers) ---------- */
+function renderMis(){var m=$('#mis');if(!m)return;m.innerHTML=wrong.length?wrong.slice(-4).reverse().map(function(w){return '<div class="it">'+I('circle-x')+'<span><b>'+w[0]+'</b><small>Правильно: <span'+(/[а-я]/i.test(w[1])?'':' lang="de"')+'>'+w[1]+'</span></small></span></div>'}).join(''):'<p class="empty">Пока пусто: ошибок в заданиях нет или задания ещё впереди. На платформе здесь собираются все промахи из тренажёров.</p>'}
+renderMis();
+
+/* ---------- counters, levels, video ---------- */
+function count(el){var to=+el.dataset.to;if(!G){el.textContent=to.toLocaleString('ru-RU');return}var o={v:0};gsap.to(o,{v:to,duration:1.6,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v).toLocaleString('ru-RU')}})}
+$$('.count[data-to]').forEach(function(el){var f=false;if(G)el.textContent='0';whenVisible(el,function(){if(f)return;f=true;count(el)},null,.6)});
+if(G&&$('#levels'))gsap.from('#levels .lv i',{scaleY:0,stagger:.12,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'#levels',start:'top 85%'}});
+$$('video[data-src]').forEach(function(v){v.muted=true;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!v.poster)v.poster=v.dataset.poster})},{rootMargin:'900px 0px'});io.observe(v);
+  if(RM){v.controls=true;whenVisible(v,function(){if(!v.src)v.src=v.dataset.src})}else whenVisible(v,function(){if(!v.src)v.src=v.dataset.src;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})},function(){v.pause()},.3)});
+
+/* ---------- ad 1: teacher sentence vs attention ---------- */
+var tb=$('#tBubble');
+if(tb){var TW='Wenn Sie morgen wegen eines Termins nicht pünktlich zum Kurs kommen können, müssen Sie sich bitte vorher im Büro abmelden.'.split(' '),VV=[10,11,12,19];
+  tb.innerHTML=TW.map(function(w,i){return '<span class="w'+(VV.indexOf(i)>-1?' vv':'')+'">'+w+'</span>'}).join(' ');
+  var ws=$$('.w',tb),mv=$('#mVal'),mb=$('#mBar'),ml=$('#mLbl'),tT=null,tI=0,att=100;
+  var setAtt=function(a,l){att=a;mv.textContent=Math.round(a)+'%';mb.style.transform='scaleX('+(a/100)+')';if(l)ml.textContent=l};
+  var step=function(){if(tI<ws.length){ws[tI].classList.add('on');if(tI<10)setAtt(100-(tI+1)*7.5,'ждём глагол');else if(tI===10)setAtt(att,'глагол пришёл');tI++;tT=setTimeout(step,tI===10?700:320)}else tT=setTimeout(function(){ws.forEach(function(w){w.classList.remove('on')});tI=0;setAtt(100,'ждём глагол');tT=setTimeout(step,600)},2600)};
+  if(RM||!G){ws.forEach(function(w){w.classList.add('on')});setAtt(25,'глагол пришёл')}
+  else whenVisible(tb,function(){if(!tT)step()},function(){clearTimeout(tT);tT=null})}
+
+/* ---------- ad 1: price builder ---------- */
+var pS=$('#pSent');
+if(pS){var pB=$('#pBr'),pB2=br2(pS),PS=[['A0–A2','20 €','','Платформа A0–A2: от первых слов до уверенного A2.',0],['B1–C1','20 €','','Платформа B1–C1: от B1 до C1, с интерактивными гайдами Gemini по темам экзаменов.',0],['A0–C1','30 €','40 €','Обе платформы, A0–C1. 340+ гайдов, меньше 9 центов за гайд.',1]];
+  var pbs=$$('#pSeg button');
+  var pSet=function(i){var p=PS[i],it=P(['Ich|s','kaufe|v','heute','Stellas '+p[0]+'|x|prod','für '+p[1]+'|x|eur','ein|v2','.|p|pt']);
+    var r=flip(pS,it,function(x,e){return mkTok(x,e)});placeBr(pS,$('.t.v',pS),$('.t.v2',pS),pB,pB2);
+    $('#pPr').textContent=p[1];$('#pOld').textContent=p[2];$('#pOld').style.display=p[2]?'':'none';$('#pNote').textContent=p[3];$('#pGift').style.display=p[4]?'':'none';setOn(pbs,i);
+    if(G){gsap.fromTo($$('[data-key=prod],[data-key=eur]',pS),{scale:.6},{scale:1,duration:.5,ease:'back.out(2.5)'});gsap.fromTo('#pPr',{y:20,opacity:0},{y:0,opacity:1,duration:.45,ease:'back.out(2)'})}};
+  pbs.forEach(function(b){b.addEventListener('click',function(){pSet(+b.dataset.i)})});pSet(2);
+  addEventListener('resize',function(){placeBr(pS,$('.t.v',pS),$('.t.v2',pS),pB,pB2)})}
+
+/* ---------- ad 2: exam letter ---------- */
+var e1=$('#e1');
+if(e1){var LW=[[['weil','ich','habe','einen Termin beim Arzt'],['weil','ich','einen Termin beim Arzt','habe']],[['Deshalb','ich','schreibe','Ihnen heute'],['Deshalb','schreibe','ich','Ihnen heute']]],fixed=false;
+  var wmk=function(x,e){e=e||document.createElement('span');e.className='w2';e.textContent=x.h;e.setAttribute('data-key',x.key);return e};
+  var lSet=function(f){fixed=f;[e1,$('#e2')].forEach(function(el,i){flip(el,P(LW[i][f?1:0]),wmk);el.classList.toggle('err',!f);el.classList.toggle('fixd',f)});
+    $('#gBar').style.background=f?'var(--ok)':'var(--no)';$('#gBar').style.transform='scaleX('+(f?1:.4)+')';$('#gLbl').textContent=f?'порядок слов в порядке':'ошибки в порядке слов';
+    $('#fixBtn').firstChild.textContent=f?'Показать, как было':'Поставить глаголы на место'};
+  $('#e1').style.gap=$('#e2').style.gap='0 .28em';lSet(false);$('#fixBtn').addEventListener('click',function(){lSet(!fixed)})}
+
+/* ---------- hero title + reveals ---------- */
+if(G){if(window.SplitText){var st=new SplitText('#h1',{type:'words'});gsap.from(st.words,{y:50,opacity:0,stagger:.06,duration:.8,ease:'power3.out'})}
+  gsap.from('.bento>*',{y:40,opacity:0,stagger:.1,duration:.7,ease:'power3.out',delay:.3});
+  var RV='.shead,.story,.vs .card,.mcard,.xgrid .card,.q3 .card,.cheat .card,.qcard,.bw,.feat .card,.counters>*,.etiles .card,.fcard,.review,.price>*';
+  gsap.set($$(RV).filter(function(e){return e.getBoundingClientRect().top>innerHeight}),{y:40,opacity:0});
+  ScrollTrigger.batch(RV,{start:'top 92%',once:true,onEnter:function(b){gsap.to(b,{y:0,opacity:1,stagger:.08,duration:.7,ease:'power3.out',overwrite:true})}});
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){ScrollTrigger.refresh();placeBr(kS,$('.t.v',kS),$('.t.v2',kS),kB,kB2);var ps=$('#pSent');if(ps){var bb=$$(':scope>.kbr',ps);placeBr(ps,$('.t.v',ps),$('.t.v2',ps),bb[0],bb[1])}})}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',xInit);else xInit();
+</script>
+
+</body>
+</html>
