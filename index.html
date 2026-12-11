@@ -42,7 +42,8 @@ section{padding:56px 0;position:relative}
 p{margin:0 0 14px}
 
 /* ---------- type: two-tone headlines like the reference ---------- */
-h1,h2,h3{margin:0;text-transform:none;font-weight:800;letter-spacing:-.04em;line-height:1}
+b,strong{font-weight:600}
+h1,h2,h3{margin:0;text-transform:none;font-weight:600;letter-spacing:-.04em;line-height:1}
 .h1{font-size:clamp(40px,6.6vw,86px);letter-spacing:-.055em;line-height:.94}
 .h2{font-size:clamp(34px,7.4vw,72px);letter-spacing:-.05em;line-height:.98;margin-bottom:22px}
 .h3{font-size:clamp(22px,3.4vw,30px);letter-spacing:-.03em;line-height:1.08;margin-bottom:10px}
@@ -50,7 +51,7 @@ h1,h2,h3{margin:0;text-transform:none;font-weight:800;letter-spacing:-.04em;line
 .dark .g,.orp .g{color:rgba(255,255,255,.5)}
 .lead{font-size:clamp(18px,2.2vw,22px);line-height:1.4;color:var(--ink2);max-width:760px;font-weight:500}
 .dark .lead{color:rgba(255,255,255,.72)}
-.hi{color:var(--or);font-weight:800;white-space:nowrap}
+.hi{color:var(--or);font-weight:600;white-space:nowrap}
 .orp .hi{color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
 .small{font-size:15px;color:var(--ink2)}
 .dark .small{color:rgba(255,255,255,.65)}
@@ -67,9 +68,9 @@ h1,h2,h3{margin:0;text-transform:none;font-weight:800;letter-spacing:-.04em;line
 .pill.gr{background:var(--soft)}
 .pill.gr:hover,.pill.gr.on{background:var(--ink);color:#fff}
 .pill .ic{font-size:18px}
-.badge{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 10px;border-radius:999px;background:var(--navy3);color:#fff;font-size:14px;font-weight:600;line-height:1}
+.badge{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 10px;border-radius:999px;background:var(--navy3);color:#fff;font-size:14px;font-weight:500;line-height:1}
 .badge .ic{font-size:18px;color:var(--or)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 10px 0 28px;border-radius:999px;background:var(--or);color:#fff;font-weight:700;font-size:17px;line-height:1;transition:background .2s,translate .2s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 10px 0 28px;border-radius:999px;background:var(--or);color:#fff;font-weight:500;font-size:17px;line-height:1;transition:background .2s,translate .2s;white-space:nowrap}
 .btn .bi{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--or);display:grid;place-items:center;transition:rotate .25s}
 .btn .bi .ic{font-size:20px}
 .btn:hover{background:var(--or-d);translate:0 -2px}
@@ -82,7 +83,7 @@ h1,h2,h3{margin:0;text-transform:none;font-weight:800;letter-spacing:-.04em;line
 .btn.dk:hover{background:#000}
 .btn.sm{min-height:44px;font-size:15px;padding:0 20px}
 .btn.plain{padding:0 28px}
-.ulink{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;transition:color .2s}
+.ulink{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;transition:color .2s}
 .ulink:hover{color:var(--or)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 .obadge{width:52px;height:52px;border-radius:16px;background:var(--or);color:#fff;display:grid;place-items:center;flex:none}
@@ -101,13 +102,13 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 @media(min-width:834px){.box{padding:56px}}
 .white{background:#fff;border-radius:var(--R)}
 .orp{background:var(--or);color:#fff;border-radius:var(--R)}
-.ghost{position:absolute;font-weight:800;letter-spacing:-.06em;line-height:.8;color:rgba(255,255,255,.07);pointer-events:none;user-select:none}
+.ghost{position:absolute;font-weight:600;letter-spacing:-.06em;line-height:.8;color:rgba(255,255,255,.07);pointer-events:none;user-select:none}
 
 /* ---------- top bar + progress ---------- */
 .top{position:sticky;top:0;z-index:50;background:rgba(237,237,235,.94);border-bottom:1px solid var(--line)}
 @supports(backdrop-filter:blur(2px)){.top{background:rgba(237,237,235,.82);backdrop-filter:blur(14px)}}
 .top .wrap{display:flex;align-items:center;gap:10px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;font-size:19px;transition:color .2s}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.03em;font-size:19px;transition:color .2s}
 .logo:hover{color:var(--or)}
 .logo img{border-radius:10px}
 .sp{flex:1}
@@ -119,11 +120,11 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 .toc .menu a{padding:10px 12px;border-radius:12px;display:flex;gap:12px;align-items:center;font-size:15px;font-weight:500;transition:background .2s,color .2s}
 .toc .menu a:hover{background:var(--soft);color:var(--or)}
 .toc .menu a.cur .num{background:var(--or);color:#fff}
-.num{width:28px;height:28px;border-radius:50%;background:var(--soft);display:inline-grid;place-items:center;font-size:13px;font-weight:700;flex:none;line-height:1}
+.num{width:28px;height:28px;border-radius:50%;background:var(--soft);display:inline-grid;place-items:center;font-size:13px;font-weight:500;flex:none;line-height:1}
 @media(max-width:560px){.toc{position:static}.toc .menu{position:absolute;left:var(--gut);right:var(--gut);width:auto;top:calc(100% + 6px)}.toc .lbl,.logo .dt{display:none}.toc summary{width:44px;padding:0}.top .btn.sm{padding:0 16px;font-size:14px}}
 
 /* ---------- role colours: one system for the whole page ---------- */
-.t{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:600;font-size:17px;line-height:1;white-space:nowrap;position:relative}
+.t{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:500;font-size:17px;line-height:1;white-space:nowrap;position:relative}
 .t.v{background:var(--or);border-color:var(--or);color:#fff}
 .t.v2{background:#fff;border-color:var(--or);color:var(--or)}
 .t.s{background:var(--s-l);border-color:var(--s-l);color:var(--s)}
@@ -136,9 +137,9 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 .dark .t.s{background:var(--s);border-color:var(--s)}
 .dark .t.k{background:var(--k);border-color:var(--k)}
 .dark .t.p{border-color:transparent}
-.v-t{color:var(--or);font-weight:700}
-.s-t{color:var(--s);font-weight:700}
-.k-t{color:var(--k);font-weight:700}
+.v-t{color:var(--or);font-weight:500}
+.s-t{color:var(--s);font-weight:500}
+.k-t{color:var(--k);font-weight:500}
 .dark .v-t{color:#FF8A5E}.dark .s-t{color:#8FA9FF}.dark .k-t{color:#B99BFF}
 .cs{background:var(--cs);color:var(--ink);border-radius:4px;padding:0 1px}
 .sent{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:relative}
@@ -158,7 +159,7 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 .ex{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
 .ex:first-child{border-top:0}
 .ex .tx{display:flex;flex-direction:column;gap:2px;min-width:0}
-.ex .d{font-weight:600;font-size:18px}
+.ex .d{font-weight:500;font-size:18px}
 .ex .r{color:var(--ink2);font-size:15px}
 .dark .ex{border-color:rgba(255,255,255,.1)}
 .dark .ex .r{color:rgba(255,255,255,.6)}
@@ -174,7 +175,7 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 @media(min-width:834px){.stage{padding:36px}}
 .slots{display:flex;flex-wrap:wrap;gap:10px 8px;margin:26px 0 18px}
 .slot{display:flex;flex-direction:column;align-items:center;gap:8px}
-.slot .sn{font-size:13px;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:.02em}
+.slot .sn{font-size:13px;font-weight:500;color:rgba(255,255,255,.45);letter-spacing:.02em}
 .slot.two .sn{color:var(--or)}
 .stage .ru{color:rgba(255,255,255,.7);font-size:16px;min-height:24px}
 .stage .shuffle{margin-top:14px}
@@ -186,7 +187,7 @@ a.card:hover,button.card:hover,.card.hov:hover{translate:0 -4px}
 .bento{display:grid;gap:16px;margin-top:16px;grid-template-columns:1fr 1fr}
 @media(min-width:834px){.bento{grid-template-columns:repeat(4,1fr)}}
 .bento .card{min-height:170px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.bento .big{font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:.9}
+.bento .big{font-size:64px;font-weight:600;letter-spacing:-.06em;line-height:.9}
 .bento .orp{padding:22px}
 .bento .orp small,.bento .card small{font-size:15px;line-height:1.3;display:block;margin-top:10px}
 .bento .card small{color:var(--ink2)}
@@ -205,7 +206,7 @@ a.card:hover .circ{rotate:-45deg}
 .story .num{background:var(--or);color:#fff;width:34px;height:34px;font-size:15px}
 .story p{margin:0}
 .story .dlg{background:var(--soft);border-radius:16px;padding:14px 16px;font-size:16px}
-.story .dlg b{font-weight:700}
+.story .dlg b{font-weight:500}
 
 /* ---------- section head ---------- */
 .shead{display:grid;gap:10px;margin-bottom:28px}
@@ -226,8 +227,8 @@ a.card:hover .circ{rotate:-45deg}
 .vs{display:grid;gap:16px}
 @media(min-width:900px){.vs{grid-template-columns:1fr 1fr}}
 .vs .card{display:flex;flex-direction:column;gap:14px}
-.vs .lab{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
-.vs .tag{margin-left:auto;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
+.vs .lab{display:flex;align-items:center;gap:10px;font-weight:500;font-size:18px}
+.vs .tag{margin-left:auto;font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px}
 .tag.ok{background:#E3F6EB;color:var(--ok)}
 .tag.no{background:#FDE7E7;color:var(--no)}
 .rvar{display:flex;flex-direction:column;gap:6px}
@@ -241,7 +242,7 @@ a.card:hover .circ{rotate:-45deg}
 @media(min-width:834px){.klammer{padding:44px}}
 .klammer .sent{padding-top:46px;min-height:100px}
 .kbr{position:absolute;height:22px;border:2.5px solid var(--or);border-bottom:0;border-radius:10px 10px 0 0;transform-origin:0 50%;pointer-events:none;top:6px;left:0;width:0;opacity:0}
-.kbr span{position:absolute;left:50%;top:-14px;translate:-50% 0;background:var(--or);color:#fff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;line-height:1}
+.kbr span{position:absolute;left:50%;top:-14px;translate:-50% 0;background:var(--or);color:#fff;font-size:13px;font-weight:500;padding:5px 10px;border-radius:999px;white-space:nowrap;line-height:1}
 .klammer .kru{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.75);margin-top:18px;min-height:40px}
 .klammer .kwhy{color:rgba(255,255,255,.6);font-size:15px;margin:6px 0 0}
 
@@ -249,7 +250,7 @@ a.card:hover .circ{rotate:-45deg}
 .tline{position:relative;margin:30px 4px 20px;height:4px;background:var(--line);border-radius:4px}
 .tline .dot{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--mute);translate:-50% -50%;transition:border-color .2s,background .2s}
 .tline .dot.on{border-color:var(--or);background:var(--or)}
-.tline .now{position:absolute;left:50%;top:-30px;translate:-50% 0;font-size:13px;font-weight:700;color:var(--ink2)}
+.tline .now{position:absolute;left:50%;top:-30px;translate:-50% 0;font-size:13px;font-weight:500;color:var(--ink2)}
 .tline .mark{position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:var(--or);translate:-50% -50%;left:0;display:none}
 .tseg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media(min-width:700px){.tseg{grid-template-columns:repeat(4,1fr)}}
@@ -265,10 +266,10 @@ a.card:hover .circ{rotate:-45deg}
 
 /* middle field */
 .mid .sent{min-height:56px}
-.midcount{font-weight:800;color:var(--or)}
+.midcount{font-weight:600;color:var(--or)}
 
 /* zu */
-.zu{display:flex;align-items:center;justify-content:center;gap:4px;font-size:clamp(34px,8vw,64px);font-weight:800;letter-spacing:-.04em;padding:24px 0 14px;flex-wrap:wrap}
+.zu{display:flex;align-items:center;justify-content:center;gap:4px;font-size:clamp(34px,8vw,64px);font-weight:600;letter-spacing:-.04em;padding:24px 0 14px;flex-wrap:wrap}
 .zu span{display:inline-block}
 .zu .zz{color:#fff;background:var(--k);border-radius:14px;padding:0 10px}
 .zu .pr{color:var(--or)}
@@ -295,28 +296,28 @@ a.card:hover .circ{rotate:-45deg}
 /* Nebensatz */
 .neb .sent{min-height:56px}
 .neb .kseg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.neb .kseg button{min-height:44px;padding:0 18px;border-radius:999px;background:var(--k-l);color:var(--k);font-weight:700;transition:background .2s,color .2s}
+.neb .kseg button{min-height:44px;padding:0 18px;border-radius:999px;background:var(--k-l);color:var(--k);font-weight:500;transition:background .2s,color .2s}
 .neb .kseg button:hover,.neb .kseg button.on{background:var(--k);color:#fff}
 .neb .nexp{display:flex;gap:12px;align-items:flex-start;margin-top:16px}
-.place{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--or-l);color:var(--or-d);line-height:1}
+.place{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:6px 10px;border-radius:999px;background:var(--or-l);color:var(--or-d);line-height:1}
 
 /* reveal table -> cards on phone */
 .rtab{display:grid;gap:12px}
 .rtab .rh{display:none}
 .rtab .rr{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:10px}
 .rtab .rr>div{display:flex;flex-direction:column;gap:4px}
-.rtab .rr .lb{font-size:13px;color:var(--mute);font-weight:600}
+.rtab .rr .lb{font-size:13px;color:var(--mute);font-weight:500}
 .rtab .rr b.tt{font-size:19px}
 @media(min-width:900px){
   .rtab{gap:0;background:#fff;border-radius:var(--R);padding:12px 28px}
   .rtab .rh,.rtab .rr{display:grid;grid-template-columns:1.1fr 1.6fr 1.1fr 1.9fr;gap:20px;align-items:center}
-  .rtab .rh{padding:14px 0;font-size:14px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--line)}
+  .rtab .rh{padding:14px 0;font-size:14px;color:var(--mute);font-weight:500;border-bottom:1px solid var(--line)}
   .rtab .rr{border-radius:0;padding:20px 0;border-bottom:1px solid var(--line)}
   .rtab .rr:last-child{border-bottom:0}
   .rtab .rr .lb{display:none}
 }
 .cw{display:flex;flex-wrap:wrap;gap:6px}
-.cw span{background:var(--k-l);color:var(--k);font-weight:600;font-size:15px;padding:5px 10px;border-radius:999px}
+.cw span{background:var(--k-l);color:var(--k);font-weight:500;font-size:15px;padding:5px 10px;border-radius:999px}
 
 /* swap (Nebensatz first) */
 .swap .sent{min-height:56px}
@@ -327,7 +328,7 @@ a.card:hover .circ{rotate:-45deg}
 .mgrid{display:grid;gap:12px}
 @media(min-width:834px){.mgrid{grid-template-columns:1fr 1fr}}
 .mcard{text-align:left;display:flex;flex-direction:column;gap:12px;width:100%}
-.mcard .bad,.mcard .good{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:17px}
+.mcard .bad,.mcard .good{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:17px}
 .mcard .bad .ic{color:var(--no);font-size:22px}
 .mcard .good .ic{color:var(--ok);font-size:22px}
 .mcard .bad s{text-decoration-thickness:2px;text-decoration-color:var(--no)}
@@ -348,33 +349,33 @@ a.card:hover .circ{rotate:-45deg}
 .q3{display:grid;gap:12px;counter-reset:q}
 @media(min-width:900px){.q3{grid-template-columns:repeat(3,1fr)}}
 .q3 .card{display:flex;flex-direction:column;gap:14px}
-.q3 .qq{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-.q3 .ans{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--or)}
+.q3 .qq{font-size:21px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
+.q3 .ans{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--or)}
 .cheat{display:grid;gap:10px;margin-top:16px}
 @media(min-width:834px){.cheat{grid-template-columns:1fr 1fr}}
 .cheat .card{display:flex;align-items:center;gap:14px;padding:16px 18px}
 .cheat .card .tx{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
 .cheat .card .tx b{font-size:17px}
-.cheat .card .tx span{font-size:14px;color:var(--ink2)}
+.cheat .card .tx>span{font-size:14px;color:var(--ink2)}
 
 /* ---------- exercises ---------- */
 .mini{margin-top:20px}
 .qgrid{display:grid;gap:14px}
 @media(min-width:900px){.qgrid{grid-template-columns:1fr 1fr}}
 .qcard{display:flex;flex-direction:column;gap:14px}
-.qhead{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2);font-weight:600}
+.qhead{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2);font-weight:500}
 .qhead .num{background:var(--navy);color:#fff}
 .qtype{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:var(--soft);padding:6px 12px;border-radius:999px;font-size:13px}
-.qtxt{font-size:19px;font-weight:600;line-height:1.35}
+.qtxt{font-size:19px;font-weight:500;line-height:1.35}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt{min-height:46px;padding:10px 18px;border-radius:16px;background:var(--soft);font-weight:600;font-size:16px;text-align:left;line-height:1.25;border:2px solid transparent;transition:background .2s,border-color .2s,color .2s}
+.opt{min-height:46px;padding:10px 18px;border-radius:16px;background:var(--soft);font-weight:500;font-size:16px;text-align:left;line-height:1.25;border:2px solid transparent;transition:background .2s,border-color .2s,color .2s}
 .opt:hover{background:var(--ink);color:#fff}
 .opt.ok{background:#E3F6EB;border-color:var(--ok);color:#0B6B3B}
 .opt.no{background:#FDE7E7;border-color:var(--no);color:#B3191C}
 .opt.sel{border-color:var(--or);background:var(--or-l);color:var(--ink)}
 .opt.done{background:#E3F6EB;color:#0B6B3B;pointer-events:none}
 .qin{display:flex;gap:8px;flex-wrap:wrap}
-.qin input{flex:1;min-width:0;min-height:50px;border-radius:16px;border:2px solid var(--line);padding:0 16px;font:inherit;font-weight:600;background:#fff;transition:border-color .2s}
+.qin input{flex:1;min-width:0;min-height:50px;border-radius:16px;border:2px solid var(--line);padding:0 16px;font:inherit;font-weight:500;background:#fff;transition:border-color .2s}
 .qin input:hover{border-color:var(--mute)}
 .qin input:focus{outline:none;border-color:var(--or)}
 .qin input.ok{border-color:var(--ok);background:#E3F6EB}
@@ -394,19 +395,19 @@ a.card:hover .circ{rotate:-45deg}
 .adsec{padding-top:24px}
 .scene{display:grid;gap:18px}
 @media(min-width:1024px){.scene{grid-template-columns:1.2fr .8fr;align-items:center}}
-.bubble{background:#fff;color:var(--ink);border-radius:24px 24px 24px 6px;padding:18px 20px;font-size:19px;font-weight:600;line-height:1.45;min-height:120px}
+.bubble{background:#fff;color:var(--ink);border-radius:24px 24px 24px 6px;padding:18px 20px;font-size:19px;font-weight:500;line-height:1.45;min-height:120px}
 .bubble .w{opacity:.12;transition:opacity .25s}
 .bubble .w.on{opacity:1}
 .bubble .w.vv{color:var(--or)}
 .meter{display:flex;flex-direction:column;gap:10px}
-.meter .mt{display:flex;justify-content:space-between;font-weight:600;font-size:15px;color:rgba(255,255,255,.75)}
+.meter .mt{display:flex;justify-content:space-between;font-weight:500;font-size:15px;color:rgba(255,255,255,.75)}
 .meter .mb{height:14px;border-radius:14px;background:var(--navy3);overflow:hidden}
 .meter .mb i{display:block;height:100%;width:100%;background:var(--or);transform-origin:0 50%}
-.meter .mv{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.meter .mv{font-size:56px;font-weight:600;letter-spacing:-.05em;line-height:1}
 .counters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(min-width:900px){.counters{grid-template-columns:repeat(4,1fr)}}
 .counters .card{display:flex;flex-direction:column;gap:8px;min-height:150px;justify-content:space-between}
-.counters .cn{font-size:clamp(40px,6vw,60px);font-weight:800;letter-spacing:-.05em;line-height:.9;color:var(--or)}
+.counters .cn{font-size:clamp(40px,6vw,60px);font-weight:600;letter-spacing:-.05em;line-height:.9;color:var(--or)}
 .counters .orp .cn{color:#fff}
 .counters small{font-size:15px;color:var(--ink2);line-height:1.3}
 .counters .orp small{color:rgba(255,255,255,.9)}
@@ -425,7 +426,7 @@ a.card:hover .circ{rotate:-45deg}
 .bw .bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 12px;background:var(--soft);border-bottom:1px solid var(--line)}
 .bw .bar i{width:10px;height:10px;border-radius:50%;background:#D5D5D2}
 .bw .bar i:nth-child(1){background:#FF6159}.bw .bar i:nth-child(2){background:#FFBD2E}.bw .bar i:nth-child(3){background:#28C941}
-.bw .bar span{margin-left:10px;font-size:12px;color:var(--mute);font-weight:600}
+.bw .bar span{margin-left:10px;font-size:12px;color:var(--mute);font-weight:500}
 .bw img{display:block;width:100%;height:auto}
 .bw figcaption{padding:12px 16px 16px;font-size:15px;color:var(--ink2)}
 .bw figcaption b{color:var(--ink);display:block;font-size:16px;margin-bottom:2px}
@@ -441,7 +442,7 @@ figure{margin:0}
 .review{display:grid;gap:16px;align-items:center}
 @media(min-width:900px){.review{grid-template-columns:.8fr 1.2fr}}
 .review img{border-radius:18px;display:block;width:100%;height:auto}
-.review .rq{font-size:clamp(22px,3vw,32px);font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.review .rq{font-size:clamp(22px,3vw,32px);font-weight:500;letter-spacing:-.03em;line-height:1.2}
 .review .rq .ic{color:var(--or);font-size:34px;display:block;margin-bottom:12px}
 .price{display:grid;gap:16px}
 @media(min-width:1024px){.price{grid-template-columns:1.15fr .85fr;align-items:stretch}}
@@ -454,15 +455,15 @@ figure{margin:0}
 .pseg button b{font-size:18px}
 .pseg button small{color:rgba(255,255,255,.65);font-size:14px}
 .ptag{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:4px 0 10px}
-.ptag .pr{font-size:clamp(64px,10vw,104px);font-weight:800;letter-spacing:-.06em;line-height:.9}
-.ptag s{font-size:28px;font-weight:700;opacity:.6}
+.ptag .pr{font-size:clamp(64px,10vw,104px);font-weight:600;letter-spacing:-.06em;line-height:.9}
+.ptag s{font-size:28px;font-weight:500;opacity:.6}
 .plist{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:10px}
 .plist li{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.35}
 .plist li .ic{font-size:22px;flex:none}
-.gift{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.16);border-radius:18px;padding:14px 16px;margin:14px 0 4px;font-weight:600}
+.gift{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.16);border-radius:18px;padding:14px 16px;margin:14px 0 4px;font-weight:500}
 .bridge{display:grid;gap:14px;align-items:center}
 @media(min-width:900px){.bridge{grid-template-columns:1fr auto}}
-.bridge .bt{font-size:clamp(26px,4vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.bridge .bt{font-size:clamp(26px,4vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1.05}
 .letter{background:#FFFDF8;color:var(--ink);border-radius:20px;padding:20px;font-size:17px;line-height:1.6;border:1px solid #EFE7D6;position:relative}
 .letter .lh{font-size:14px;color:var(--mute);margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .letter .err{background:#FDE7E7;border-radius:6px;padding:1px 4px;box-shadow:inset 0 -2px 0 var(--no)}
@@ -470,11 +471,11 @@ figure{margin:0}
 .letter .sent{display:inline;gap:0}
 .letter .w2{display:inline-block}
 .grade{display:flex;flex-direction:column;gap:10px}
-.grade .gv{font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.grade .gv{font-size:56px;font-weight:600;letter-spacing:-.05em;line-height:1}
 .etiles{display:grid;gap:12px}
 @media(min-width:834px){.etiles{grid-template-columns:repeat(3,1fr)}}
 .etiles .card{display:flex;flex-direction:column;gap:8px;min-height:190px}
-.etiles .cn{font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:.9;color:var(--or)}
+.etiles .cn{font-size:64px;font-weight:600;letter-spacing:-.06em;line-height:.9;color:var(--or)}
 .etiles b{font-size:21px}
 .etiles small{font-size:15px;color:var(--ink2)}
 .mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
@@ -499,6 +500,53 @@ figure{margin:0}
 .foot a:hover{color:var(--or)}
 
 /* fixes and phone sizes */
+.wait{background:var(--soft);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.wline{font-size:17px;font-weight:500;line-height:1.5}
+.wline .w,.wline .wv{display:inline-block}
+.wbar{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink2)}
+.wbar span{min-width:96px}
+.wbar i{flex:1;height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.wbar b{display:block;height:100%;background:var(--or);transform-origin:0 50%}
+.chat{display:flex;flex-direction:column;gap:8px}
+.cb{max-width:88%;align-self:flex-start;background:var(--soft);border-radius:18px 18px 18px 6px;padding:10px 14px;display:flex;flex-direction:column;gap:2px;font-size:16px;font-weight:500}
+.cb small{font-size:12px;color:var(--mute);font-weight:400}
+.cb em{font-style:normal;font-size:13px;color:var(--mute);font-weight:400}
+.cb.me{align-self:flex-end;background:var(--or-l);border-radius:18px 18px 6px 18px}
+.oops{background:#FFE1E1;color:var(--no);border-radius:5px;padding:0 3px}
+.bus{position:relative;padding:16px 14px 28px;border-radius:26px 26px 16px 16px;margin:6px 0 14px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.bus .sent{gap:6px;min-height:40px}
+.bus .t{min-height:38px;font-size:15px;padding:0 12px}
+.bus .wh{position:absolute;bottom:-14px;width:30px;height:30px;border-radius:50%;background:var(--ink);border:6px solid #fff}
+.bus .wh.l{left:34px}.bus .wh.r{right:34px}
+.mcard .good .sent{flex:1;gap:6px}
+.mrow .t,.xs .t{min-height:36px;font-size:15px;padding:0 11px}
+.t.x{background:#FFF0F0;border-color:#F7C4C5;color:var(--no)}
+.xs{background:var(--soft);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:background .2s}
+.xs:hover{background:#EBEBE8}
+.xs .sent{gap:6px;min-height:40px}
+.xcap{font-size:14px;color:var(--ink2);display:flex;align-items:center;gap:10px}
+.xcap .dots{display:inline-flex;gap:5px;flex:none}
+.xcap .dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .2s}
+.xcap .dots i.on{background:var(--or)}
+.flow{margin-top:16px;display:flex;flex-direction:column;gap:16px}
+.flow .h3{margin:0}
+.fpills{display:flex;flex-wrap:wrap;gap:8px}
+.fsteps{display:flex;flex-direction:column;gap:8px}
+.fstep{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--soft);border:2px solid transparent;transition:border-color .25s,background .25s,opacity .25s}
+.fstep .num{background:var(--navy);color:#fff}
+.fstep .fq{flex:1;font-weight:500;line-height:1.3}
+.fstep .fa{min-width:52px;height:30px;padding:0 10px;border-radius:999px;display:inline-grid;place-items:center;font-size:13px;font-weight:500;line-height:1;opacity:0;transition:opacity .2s}
+.fstep.cur{border-color:var(--or);background:#fff}
+.fstep.no{opacity:.6}
+.fstep.no .fa{opacity:1;background:var(--line);color:var(--ink2)}
+.fstep.yes{border-color:var(--or);background:var(--or-l)}
+.fstep.yes .fa{opacity:1;background:var(--or);color:#fff}
+.fstep.skip{opacity:.35}
+.fres{padding:20px;border-radius:24px;display:flex;flex-direction:column;gap:14px}
+.fres .sent{min-height:44px;gap:6px}
+.fres .frow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fres .ans{color:#FF8A5E;font-weight:500}
+@media(max-width:600px){.fres .t,.bus .t{font-size:14px;padding:0 10px;min-height:36px}}
 .chat2{display:flex;flex-direction:column;gap:12px}
 @media(max-width:1023px){#talk .meter{order:-1}}
 .chat2 .bubble{min-height:0;max-width:min(520px,92%)}
@@ -668,18 +716,19 @@ figure{margin:0}
       <div class="card story">
         <span class="num">1</span>
         <p>Первая неделя в Германии. Иду в Bürgeramt. Женщина за стеклом говорит одно длинное предложение. Я жду глагол.</p>
-        <div class="dlg" lang="de">Sie müssen das Formular bis Montag vollständig... <b class="v-t">ausfüllen</b>.</div>
+        <div class="wait" id="stWait"><div class="wline" lang="de" id="stLine"><span class="w">Sie</span> <span class="w">müssen</span> <span class="w">das</span> <span class="w">Formular</span> <span class="w">bis</span> <span class="w">Montag</span> <span class="w">vollständig</span> <b class="v-t wv">ausfüllen.</b></div><div class="wbar"><span id="stLbl">Жду глагол</span><i><b id="stBar"></b></i></div></div>
         <p>Вот он. В самом конце, как десерт. До десерта я не дожил, потерялся на слове Montag.</p>
       </div>
       <div class="card story">
         <span class="num">2</span>
         <p>Отвечаю по-русски. Только немецкими словами.</p>
-        <div class="dlg">Говорю, <span lang="de">Morgen ich bringe das Formular.</span> Говорит, <span lang="de">Morgen bringen Sie es?</span> Говорю, <span lang="de">ja, morgen ich bringe.</span> Говорит, <span lang="de">gut</span>, и что-то записывает.</div>
+        <div class="chat" id="stChat"><div class="cb me"><small>Говорю</small><span lang="de">Morgen <mark class="oops">ich bringe</mark> das Formular.</span></div><div class="cb"><small>Говорит</small><span lang="de">Morgen bringen Sie es?</span></div><div class="cb me"><small>Говорю</small><span lang="de">Ja, morgen <mark class="oops">ich bringe</mark>.</span></div><div class="cb"><small>Говорит</small><span lang="de">Gut.</span><em>и что-то записывает</em></div></div>
         <p>Что она записала, я до сих пор не знаю.</p>
       </div>
       <div class="card story">
         <span class="num">3</span>
         <p>Потом дошло. У немецкого глагола есть своё место. Как у бабушки в автобусе: она сидит там всегда, остальные рассаживаются вокруг. Три правила, и всё сходится.</p>
+        <div class="bus dark" id="stBus"><span class="badge">Бабушка всегда на месте 2</span><div class="sent" id="busSent" lang="de"></div><i class="wh l"></i><i class="wh r"></i></div>
         <div class="ex"><span class="tx"><span class="d" lang="de">Morgen <span class="v-t">bringe</span> ich das Formular.</span><span class="r">Завтра принесу форму.</span></span><button class="say" data-say="Morgen bringe ich das Formular." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
       </div>
     </div>
@@ -916,6 +965,7 @@ figure{margin:0}
       <p class="lead">Перед каждой фразой задай их по порядку. Первый ответ "да" решает, куда идёт глагол.</p>
     </div>
     <div class="q3" id="q3"></div>
+    <div class="card flow" id="flow"><h3 class="h3">Прогони фразу через три вопроса</h3><div class="fpills" id="flP"></div><div class="fsteps" id="flS"></div><div class="fres dark"><div class="sent" id="flSent" lang="de"></div><div class="frow"><span class="ans" id="flRule"></span><button class="say" id="flSay" data-say="" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div></div></div>
     <h3 class="h3" style="margin:40px 0 6px">Шпаргалка</h3>
     <div class="cheat" id="cheat"></div>
   </div>
@@ -1041,7 +1091,7 @@ figure{margin:0}
       </div>
       <div class="orp box">
         <div class="ptag"><span class="pr" id="pPr">30 €</span><s id="pOld">40 €</s></div>
-        <p style="font-weight:600;margin:0 0 14px" id="pNote">Обе платформы, A0–C1. 340+ гайдов, меньше 9 центов за гайд.</p>
+        <p style="font-weight:500;margin:0 0 14px" id="pNote">Обе платформы, A0–C1. 340+ гайдов, меньше 9 центов за гайд.</p>
         <ul class="plist">
           <li><svg class="ic"><use href="#i-circle-check"/></svg>Один платёж, доступ навсегда</li>
           <li><svg class="ic"><use href="#i-circle-check"/></svg>Обновления бесплатно</li>
@@ -1075,7 +1125,7 @@ figure{margin:0}
           </div>
         </div>
         <div class="grade">
-          <div class="mt" style="display:flex;justify-content:space-between;font-weight:600;color:rgba(255,255,255,.75)"><span>Грамматика</span><span id="gLbl">ошибки в порядке слов</span></div>
+          <div class="mt" style="display:flex;justify-content:space-between;font-weight:500;color:rgba(255,255,255,.75)"><span>Грамматика</span><span id="gLbl">ошибки в порядке слов</span></div>
           <div class="meter"><span class="mb"><i id="gBar" style="background:var(--no)"></i></span></div>
           <button class="btn" id="fixBtn">Поставить глаголы на место<span class="bi"><svg class="ic"><use href="#i-check"/></svg></span></button>
           <p class="small" style="margin:0">Два глагола не на своих местах. Смысл письма от этого не меняется, а оценка за грамматику меняется.</p>
@@ -1362,8 +1412,15 @@ var MI=[['Heute ich gehe einkaufen.','Heute {v:gehe} ich einkaufen.','Русск
 ['Ich einkaufe heute.','Ich {v:kaufe} heute {v:ein}.','В главном предложении приставка отрывается и уходит в конец. Слитно einkaufe бывает только в придаточном.'],
 ['Ich versuche zu einkaufen.','Ich versuche ein[[zu]]kaufen.','zu встаёт внутрь, между приставкой и корнем. Одним словом.'],
 ['Ich habe eingekauft heute Morgen.','Ich {v:habe} heute Morgen {v:eingekauft}.','Partizip закрывает рамку. Время ставится до него.']];
-$('#mist').innerHTML=MI.map(function(m){return '<button class="card mcard"><span class="bad">'+I('circle-x')+'<s lang="de">'+m[0]+'</s></span><span class="good">'+I('circle-check')+'<span lang="de">'+mk(m[1])+'</span></span><span class="why2">'+m[2]+'</span><span class="hint">'+I('search')+'Где ошибка? Нажми, чтобы проверить</span></button>'}).join('');
-$$('.mcard').forEach(function(c,i){c.addEventListener('click',function(){var o=c.classList.toggle('on');if(o){say(plain(MI[i][1]));if(G)gsap.fromTo($('.good',c),{x:-16,opacity:0},{x:0,opacity:1,duration:.4,ease:'back.out(2)'})}})});
+/* markup sentence -> tokens: {v:..} first verb, later {v:..} second part, {k:..} connector, [[..]] form piece */
+function toks(s,plainCls){var out=[],cnt={},nv=0;s.split(' ').forEach(function(w){var c='',h=w,m=w.match(/^\{([vk]):(.+?)\}(.*)$/);if(m){c=m[1];h=m[2]+m[3]}
+  if(c==='v'){nv++;if(nv>1)c='v2'}if(plainCls&&!c)c=plainCls;
+  h=h.replace(/\[\[(.+?)\]\]/g,'<span class="cs">$1</span>').replace(/([.,?!])$/,'<span class="pt">$1</span>');
+  var k=h.replace(/<[^>]+>/g,'').replace(/[.,?!]/g,'').toLowerCase();cnt[k]=(cnt[k]||0)+1;out.push({h:h,c:c,key:k+cnt[k]})});return out}
+$('#mist').innerHTML=MI.map(function(m){return '<button class="card mcard"><span class="bad">'+I('circle-x')+'<s lang="de">'+m[0]+'</s></span><span class="good">'+I('circle-check')+'<span class="sent mrow" lang="de"></span></span><span class="why2">'+m[2]+'</span><span class="hint">'+I('search')+'Где ошибка? Нажми, чтобы проверить</span></button>'}).join('');
+$$('.mcard').forEach(function(c,i){var row=$('.mrow',c),tm=null;c.addEventListener('click',function(){var o=c.classList.toggle('on');clearTimeout(tm);if(!o)return;say(plain(MI[i][1]));
+  if(!G){flip(row,toks(MI[i][1]));return}
+  row.innerHTML='';flip(row,toks(MI[i][0],'x'));tm=setTimeout(function(){flip(row,toks(MI[i][1]))},900)})});
 
 /* ---------- exceptions ---------- */
 var XL={first:[['{v:Gehst} du heute einkaufen?','Ты сегодня идёшь за покупками?'],['{v:Kauf} bitte Milch {v:ein}!','Купи, пожалуйста, молоко!'],['Wann {v:gehst} du einkaufen?','Когда ты идёшь за покупками? С вопросительным словом глагол снова второй.']],
@@ -1372,6 +1429,18 @@ ersatz:[['Ich {v:hätte} heute {v:einkaufen sollen}.','Мне надо было 
 ersneb:[['..., {k:obwohl} ich vormittags {v:hätte} {v:einkaufen sollen}.','…хотя мне надо было закупиться утром.'],['..., {k:weil} ich meine Frau {v:habe} {v:einkaufen lassen}.','…потому что я отправил жену за покупками.']],
 aduso:[['Ich gehe einkaufen, {k:und} meine Frau {v:kocht}.','Я иду за покупками, а жена готовит.'],['Ich kaufe kein Brot, {k:sondern} ich {v:backe} es selbst.','Хлеб я не покупаю, пеку сам. (Один раз пёк, считается.)']]};
 $$('.xl').forEach(function(x){x.innerHTML=XL[x.dataset.x].map(function(e){return ex(e[0],e[1])}).join('')});
+/* each exception: a small before/after scene, loops while visible, click steps it */
+var XS={first:[[['Du|s|du','gehst|v|g','heute||h','einkaufen<span class="pt">.</span>|v2|e'],'Обычная фраза: глагол второй'],[['Gehst|v|g','du|s|du','heute||h','einkaufen<span class="pt">?</span>|v2|e'],'Вопрос без вопросительного слова: глагол выходит вперёд']],
+als:[[['Ich|s|i','habe|v|h','mehr||m','als geplant|k|a','gekauft<span class="pt">.</span>|v2|g'],'als внутри рамки: можно, но тяжело'],[['Ich|s|i','habe|v|h','mehr||m','gekauft|v2|g','als geplant<span class="pt">.</span>|k|a'],'als после рамки: так говорят']],
+ersatz:[[['Ich|s|i','hätte|v|h','heute||t','einkaufen|v2|e','gesollt<span class="pt">.</span>|x|g'],'Partizip gesollt: так не говорят'],[['Ich|s|i','hätte|v|h','heute||t','einkaufen|v2|e','sollen<span class="pt">.</span>|v2|s'],'Два инфинитива в конце']],
+ersneb:[[['…,|p|c','obwohl|k|o','ich|s|i','vormittags||m','einkaufen|v2|e','sollen|v2|s','hätte<span class="pt">.</span>|x|h'],'hätte в самом конце: ошибка'],[['…,|p|c','obwohl|k|o','ich|s|i','vormittags||m','hätte|v|h','einkaufen|v2|e','sollen<span class="pt">.</span>|v2|s'],'hätte перед двумя инфинитивами']],
+aduso:[[['Ich|s|i','habe|v|h','Hunger<span class="pt">.</span>||n'],'Обычная фраза'],[['denn|k|d','ich|s|i','habe|v|h','Hunger<span class="pt">.</span>||n'],'denn встал на нулевое место: порядок тот же'],[['weil|k|w','ich|s|i','Hunger||n','habe<span class="pt">.</span>|v|h'],'Для сравнения weil: глагол уехал в конец']]};
+$$('.xl').forEach(function(x){var S=XS[x.dataset.x];if(!S)return;var box=document.createElement('div');box.className='xs';box.setAttribute('role','button');box.setAttribute('aria-label','Показать следующий шаг');
+  box.innerHTML='<div class="sent" lang="de"></div><span class="xcap"><span class="dots">'+S.map(function(){return '<i></i>'}).join('')+'</span><span class="ct"></span></span>';
+  x.parentNode.insertBefore(box,x);var sent=$('.sent',box),i=0;
+  function show(n){i=n;flip(sent,P(S[n][0]));$('.ct',box).textContent=S[n][1];$$('.dots i',box).forEach(function(d,j){d.classList.toggle('on',j===n)})}
+  show(G?0:S.length-1);var lp=looper(box,function(){show((i+1)%S.length)},2800);
+  box.addEventListener('click',function(){lp.stop();show((i+1)%S.length)})});
 
 /* ---------- summary ---------- */
 var Q3=[['circle-question-mark','Есть слово-начальник: weil, dass, obwohl, wenn, ob?','Да: спрягаемый глагол в самый конец.','..., {k:weil} ich Hunger {v:habe}.'],['columns-3','У глагола две части?','Да: первая на втором месте, вторая в конце.','Ich {v:habe} heute {v:eingekauft}.'],['flag','Ничего такого?','Глагол второй. Кто бы ни стоял первым.','Heute {v:gehe} ich einkaufen.']];
@@ -1379,6 +1448,24 @@ $('#q3').innerHTML=Q3.map(function(q,i){return '<div class="card"><span class="o
 $$('#q3 .ex .r').forEach(function(r){r.remove()});
 var CS=[['unfold-horizontal','Ich {v:kaufe} heute {v:ein}.','приставка уходит в конец'],['flag','Heute {v:kaufe} ich ein.','первое место занято, глагол второй'],['lock','Ich {v:will} heute {v:einkaufen}.','модальный на втором, инфинитив в конце'],['history','Ich {v:habe} heute {v:eingekauft}.','habe на втором, Partizip в конце'],['puzzle','Ich versuche ein[[zu]]kaufen.','zu внутри, слитно'],['corner-down-right','..., {k:weil} ich heute {v:einkaufe}.','weil: глагол в конец, приставка обратно'],['arrow-left-right','..., {k:deshalb} {v:brauche} ich Geld.','deshalb на первом, глагол сразу'],['git-branch','..., {k:denn} ich {v:habe} Hunger.','ADUSO: порядок не меняется'],['repeat','Weil ich Hunger habe, {v:gehe} ich einkaufen.','придаточное первым, глагол следом'],['circle-question-mark','{v:Gehst} du einkaufen?','вопрос без W-слова: глагол первый']];
 $('#cheat').innerHTML=CS.map(function(c){return '<div class="card hov"><span class="obadge sm">'+I(c[0])+'</span><span class="tx"><b lang="de">'+mk(c[1])+'</b><span>'+c[2]+'</span></span>'+sayBtn(c[1])+'</div>'}).join('');
+
+/* live run through the three questions */
+var FL=[{l:'…, weil ich Hunger habe',a:0,s0:['…,|p|c','weil|k|w','ich|s|i','habe|v|h','Hunger<span class="pt">.</span>||n'],s1:['…,|p|c','weil|k|w','ich|s|i','Hunger||n','habe<span class="pt">.</span>|v|h']},
+{l:'Ich habe heute eingekauft',a:1,s0:['Ich|s|i','habe|v|h','eingekauft||e','heute<span class="pt">.</span>||t'],s1:['Ich|s|i','habe|v|h','heute||t','eingekauft<span class="pt">.</span>|v2|e']},
+{l:'Ich will heute einkaufen',a:1,s0:['Ich|s|i','will|v|w','einkaufen||e','heute<span class="pt">.</span>||t'],s1:['Ich|s|i','will|v|w','heute||t','einkaufen<span class="pt">.</span>|v2|e']},
+{l:'Heute kaufe ich Brot',a:2,s0:['Heute||t','ich|s|i','kaufe|v|k','Brot<span class="pt">.</span>||b'],s1:['Heute||t','kaufe|v|k','ich|s|i','Brot<span class="pt">.</span>||b']}];
+(function(){var fl=$('#flow');if(!fl)return;var btns=pills($('#flP'),FL.map(function(f){return f.l}),'gr',0);
+  $('#flS').innerHTML=Q3.map(function(q,j){return '<div class="fstep"><span class="num">'+(j+1)+'</span><span class="fq">'+q[1]+'</span><span class="fa"></span></div>'}).join('');
+  var steps=$$('.fstep',fl),sent=$('#flSent'),rule=$('#flRule'),sayB=$('#flSay'),tm=[],cur=0,started=false;
+  function mark(j,st){steps[j].className='fstep '+st;$('.fa',steps[j]).textContent=st==='no'?'нет':st==='yes'?'да':''}
+  function fin(f){steps.forEach(function(s,j){mark(j,j<f.a?'no':j===f.a?'yes':'skip')});flip(sent,P(f.s1));rule.textContent=Q3[f.a][2]}
+  function run(n){tm.forEach(clearTimeout);tm=[];cur=n;setOn(btns,n);var f=FL[n];sayB.setAttribute('data-say',txt(P(f.s1)));
+    if(!G){fin(f);return}
+    steps.forEach(function(s,j){mark(j,'')});flip(sent,P(f.s0));rule.textContent='Так фраза складывается по-русски. Проверяем вопросы по порядку.';
+    var t=700;for(var j=0;j<=f.a;j++){(function(j,t){tm.push(setTimeout(function(){mark(j,'cur')},t));tm.push(setTimeout(function(){if(j<f.a)mark(j,'no');else fin(f)},t+800))})(j,t);t+=1200}}
+  var lp=looper(fl,function(){run((cur+1)%FL.length)},6500);
+  whenVisible(fl,function(){if(!started){started=true;run(0)}});
+  btns.forEach(function(b){b.addEventListener('click',function(){lp.stop();run(+b.dataset.i)})})})();
 
 /* ---------- exercises ---------- */
 var Q={
@@ -1417,7 +1504,7 @@ $$('.qcard[data-q]').forEach(function(card){var k=card.dataset.q,q=Q[k],n=practi
     $('.btn',card).addEventListener('click',chk);inp.addEventListener('keydown',function(e){if(e.key==='Enter')chk()})}
   if(q.t==='order'){var tgt=$('.ordr',card),src=$('.src',card);card.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b||done[k]||!b.closest('.ordr,.src'))return;(b.parentNode===src?tgt:src).appendChild(b)});
     $('.rst',card).addEventListener('click',function(){if(done[k])return;$$('.opt',tgt).forEach(function(b){src.appendChild(b)})});
-    $('.chk2',card).addEventListener('click',function(){if(done[k]||$$('.opt',src).length)return;var s=$$('.opt',tgt).map(function(b){return b.textContent}).join(' ');var ok=q.a.indexOf(s)>-1;$$('.opt',tgt).forEach(function(b){b.classList.add(ok?'ok':'no')});if(!ok)tgt.insertAdjacentHTML('afterend','<p lang="de" style="margin:0;font-weight:700">'+q.a[0]+'</p>');finish(card,k,ok)})}
+    $('.chk2',card).addEventListener('click',function(){if(done[k]||$$('.opt',src).length)return;var s=$$('.opt',tgt).map(function(b){return b.textContent}).join(' ');var ok=q.a.indexOf(s)>-1;$$('.opt',tgt).forEach(function(b){b.classList.add(ok?'ok':'no')});if(!ok)tgt.insertAdjacentHTML('afterend','<p lang="de" style="margin:0;font-weight:500">'+q.a[0]+'</p>');finish(card,k,ok)})}
   if(q.t==='match'){var sel=null,err=0,left=q.p.length;$$('.opt',card).forEach(function(b){b.addEventListener('click',function(){if(done[k]||b.classList.contains('done'))return;
       if(!sel||sel.classList.contains(b.classList.contains('l')?'l':'r')){if(sel)sel.classList.remove('sel');sel=b;b.classList.add('sel');return}
       var l=sel.classList.contains('l')?sel:b,r=l===sel?b:sel,ok=q.p.some(function(p){return p[0]===l.dataset.v&&p[1]===r.dataset.v});
@@ -1470,6 +1557,20 @@ if(e1){var LW=[[['weil','ich','habe','einen Termin beim Arzt'],['weil','ich','ei
     $('#gBar').style.background=f?'var(--ok)':'var(--no)';$('#gBar').style.transform='scaleX('+(f?1:.4)+')';$('#gLbl').textContent=f?'порядок слов в порядке':'ошибки в порядке слов';
     $('#fixBtn').firstChild.textContent=f?'Показать, как было':'Поставить глаголы на место'};
   $('#e1').style.gap=$('#e2').style.gap='0 .28em';lSet(false);$('#fixBtn').addEventListener('click',function(){lSet(!fixed)})}
+
+/* ---------- story scenes ---------- */
+(function(){var w=$('#stWait');if(!w)return;var ws=$$('.w',w),vb=$('.wv',w),bar=$('#stBar'),lbl=$('#stLbl');
+  if(!G)return;var tl=gsap.timeline({paused:true,repeat:-1,repeatDelay:2.6});
+  tl.set(ws,{opacity:.12}).set(vb,{opacity:0,scale:.3}).set(bar,{scaleX:0}).call(function(){lbl.textContent='Жду глагол'})
+    .to(ws,{opacity:1,duration:.2,stagger:.5}).to(bar,{scaleX:.92,duration:ws.length*.5,ease:'none'},'<')
+    .call(function(){lbl.textContent='Потерялся'},null,5*.5+.2)
+    .to(vb,{opacity:1,scale:1,duration:.55,ease:'back.out(3)'},'+=.9').to(bar,{scaleX:1,duration:.3},'<').call(function(){lbl.textContent='Вот он, в конце'});
+  whenVisible(w,function(){tl.play()},function(){tl.pause()})})();
+(function(){var c=$('#stChat');if(!c||!G)return;var bs=$$('.cb',c);var tl=gsap.timeline({paused:true,repeat:-1,repeatDelay:5});
+  tl.set(bs,{opacity:0,y:14}).to(bs,{opacity:1,y:0,duration:.4,stagger:1,ease:'back.out(2)'});
+  whenVisible(c,function(){tl.play()},function(){tl.pause()})})();
+(function(){var bs=$('#busSent');if(!bs)return;var BUS=[['Morgen||m','bringe|v|b','ich|s|i','das Formular<span class="pt">.</span>||f'],['Ich|s|i','bringe|v|b','das Formular||f','morgen<span class="pt">.</span>||m'],['Das Formular||f','bringe|v|b','ich|s|i','morgen<span class="pt">.</span>||m']],bi=0;
+  flip(bs,P(BUS[0]));looper($('#stBus'),function(){bi=(bi+1)%BUS.length;flip(bs,P(BUS[bi]));if(G)gsap.fromTo('#stBus',{y:0},{y:-4,duration:.18,yoyo:true,repeat:1,ease:'power1.out'})},2600)})();
 
 /* ---------- hero title + reveals ---------- */
 if(G){if(window.SplitText){var st=new SplitText('#h1',{type:'words'});gsap.from(st.words,{y:50,opacity:0,stagger:.06,duration:.8,ease:'power3.out'})}
