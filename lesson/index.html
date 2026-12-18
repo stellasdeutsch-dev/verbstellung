@@ -735,7 +735,7 @@ figure{margin:0}
 <section id="story">
   <div class="wrap">
     <div class="shead">
-      <h2 class="h2"><span class="g">Я полгода</span> ставил глагол куда попало</h2>
+      <h2 class="h2"><span class="g">Я полгода</span> ставила глагол куда попало</h2>
       <p class="lead">Меня понимали. Из вежливости. Расскажу, как это выглядело, чтобы у тебя эти полгода остались.</p>
     </div>
     
@@ -744,7 +744,7 @@ figure{margin:0}
         <span class="num">1</span>
         <p>Первая неделя в Германии. Иду в Bürgeramt. Женщина за стеклом говорит одно длинное предложение. Я жду глагол.</p>
         <div class="wait" id="stWait"><div class="wline" lang="de" id="stLine"><span class="w">Sie</span> <span class="w">müssen</span> <span class="w">das</span> <span class="w">Formular</span> <span class="w">bis</span> <span class="w">Montag</span> <span class="w">vollständig</span> <b class="v-t wv">ausfüllen.</b></div><div class="wbar"><span id="stLbl">Жду глагол</span><i><b id="stBar"></b></i></div></div>
-        <p>Вот он. В самом конце, как десерт. До десерта я не дожил, потерялся на слове Montag.</p>
+        <p>Вот он. В самом конце, как десерт. До десерта я не дожила, потерялась на слове Montag.</p>
       </div>
       <div class="card story">
         <span class="num">2</span>
@@ -784,7 +784,7 @@ figure{margin:0}
       <p class="ru" id="v2Ru"></p>
       <div class="ctl" id="v2Ctl"></div>
       <div class="why"><svg class="ic"><use href="#i-info"/></svg><span id="v2Why"></span></div>
-      <div class="why"><svg class="ic"><use href="#i-layers-2"/></svg><span>Место считается блоками. <b lang="de">heute Morgen</b> одно место. <b lang="de">im Supermarkt</b> одно место. <b lang="de">meine Frau</b> тоже одно место, даже если жена считает иначе.</span></div>
+      <div class="why"><svg class="ic"><use href="#i-layers-2"/></svg><span>Место считается блоками. <b lang="de">heute Morgen</b> одно место. <b lang="de">im Supermarkt</b> одно место. <b lang="de">mein Mann</b> тоже одно место, даже если муж считает иначе.</span></div>
     </div>
     
     <div class="card mini qcard" data-q="m1"></div>
@@ -938,7 +938,7 @@ figure{margin:0}
   <div class="wrap">
     <div class="shead">
       <h2 class="h2"><span class="g">Где ошибаются</span> русскоязычные</h2>
-      <p class="lead">Восемь ошибок, которые я слышу каждую неделю. Половину из них делал сам. Вторую половину тоже, если честно. Нажми на карточку и проверь себя.</p>
+      <p class="lead">Восемь ошибок, которые я слышу каждую неделю. Половину из них делала сама. Вторую половину тоже, если честно. Нажми на карточку и проверь себя.</p>
     </div>
     <div class="mgrid" id="mist"></div>
   </div>
@@ -1134,7 +1134,7 @@ gb.forEach(function(b){b.addEventListener('click',function(){gL.stop();gSet(+b.d
 var K=[[['Ich|s','kaufe|v','heute','ein|v2','.|p'],'Я сегодня закупаюсь.','einkaufen делится. kaufe на втором месте, приставка ein уходит в конец.'],
 [['Ich|s','gehe|v','heute','einkaufen|v2','.|p'],'Я сегодня иду за покупками.','gehen и второй глагол. Второй ждёт в конце в начальной форме.'],
 [['Ich|s','will|v','heute','einkaufen|v2','.|p'],'Я хочу сегодня закупиться.','Модальный глагол (will, kann, muss, möchte) на втором месте. Смысловой в конце.'],
-[['Ich|s','habe|v','heute Morgen','schon','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p'],'Я уже закупился сегодня утром.','Perfekt: habe на втором месте, Partizip в конце. ge сидит внутри, после приставки.'],
+[['Ich|s','habe|v','heute Morgen','schon','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p'],'Я уже закупилась сегодня утром.','Perfekt: habe на втором месте, Partizip в конце. ge сидит внутри, после приставки.'],
 [['Ich|s','werde|v','später','für uns beide','einkaufen|v2','.|p'],'Я потом закуплюсь на нас двоих.','Futur: werde на втором месте, einkaufen в конце.']];
 var kS=$('#kSent'),kB=$('#kBr'),kB2=br2(kS),ki=0,kb=pills($('#kCtl'),['kaufe … ein','gehe … einkaufen','will … einkaufen','habe … eingekauft','werde … einkaufen'],'ol');
 function kSet(i){ki=i;var s=K[i],it=P(s[0]);$$(':scope>[data-key]',kS).forEach(function(e){if(G)gsap.killTweensOf(e);e.remove()});
@@ -1153,8 +1153,8 @@ kb.forEach(function(b){b.addEventListener('click',function(){kL.stop();kSet(+b.d
 addEventListener('resize',function(){placeBr(kS,$('.t.v',kS),$('.t.v2',kS),kB,kB2)});
 
 /* ---------- tense timeline ---------- */
-var TN=[['Präteritum','вчера',['Ich|s','kaufte|v','gestern','ein|v2','.|p|pt'],'Я вчера закупился.','kaufte','ein',8],
-['Perfekt','сегодня утром',['Ich|s','habe|v','heute Morgen','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p|pt'],'Я закупился сегодня утром.','habe','eingekauft',36],
+var TN=[['Präteritum','вчера',['Ich|s','kaufte|v','gestern','ein|v2','.|p|pt'],'Я вчера закупилась.','kaufte','ein',8],
+['Perfekt','сегодня утром',['Ich|s','habe|v','heute Morgen','ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p|pt'],'Я закупилась сегодня утром.','habe','eingekauft',36],
 ['Präsens','сейчас',['Ich|s','kaufe|v','jetzt','ein|v2','.|p|pt'],'Я сейчас закупаюсь.','kaufe','ein',64],
 ['Futur I','завтра',['Ich|s','werde|v','morgen','einkaufen|v2','.|p|pt'],'Я завтра закуплюсь.','werde','einkaufen',92]];
 var tl0=$('#tLine');$('.now',tl0).style.left='64%';
@@ -1167,7 +1167,7 @@ tSet(1);var tL=looper($('#tense'),function(){tSet((ti+1)%TN.length)},3000);
 tbs.forEach(function(b){b.addEventListener('click',function(){tL.stop();tSet(+b.dataset.i)})});
 
 /* ---------- middle field ---------- */
-var MA=['heute Morgen','schon','mit meiner Frau','im Supermarkt','um die Ecke'],MR=['Я закупился.','Я закупился сегодня утром.','Я уже закупился сегодня утром.','Я уже закупился сегодня утром с женой.','Я уже закупился сегодня утром с женой в супермаркете.','Я уже закупился сегодня утром с женой в супермаркете за углом.'];
+var MA=['heute Morgen','schon','mit meinem Mann','im Supermarkt','um die Ecke'],MR=['Я закупилась.','Я закупилась сегодня утром.','Я уже закупилась сегодня утром.','Я уже закупилась сегодня утром с мужем.','Я уже закупилась сегодня утром с мужем в супермаркете.','Я уже закупилась сегодня утром с мужем в супермаркете за углом.'];
 var mn=0;
 function mSet(n){mn=n;var it=P(['Ich|s','habe|v'].concat(MA.slice(0,n)).concat(['ein<span class="cs">ge</span>kauf<span class="cs">t</span>|v2|eingekauft','.|p|pt']));flip($('#midSent'),it);
   $('#midRu').innerHTML=MR[n]+' '+sayBtn(txt(it));$('#midN').textContent=MA.slice(0,n).join(' ').split(' ').filter(Boolean).length;$('#midAdd').disabled=n>=MA.length;$('#midAdd').style.opacity=n>=MA.length?.45:1}
@@ -1176,13 +1176,13 @@ $('#midAdd').addEventListener('click',function(){mL.stop();if(mn<MA.length)mSet(
 $('#midRe').addEventListener('click',function(){mL.stop();mSet(0)});
 
 /* ---------- zu ---------- */
-var ZU=[['Ich versuche heute ein[[zu]]kaufen.','Я пытаюсь сегодня закупиться.'],['Ich brauche heute nicht ein[[zu]]kaufen.','Мне сегодня не нужно закупаться.'],['Ich habe vor, morgen ein[[zu]]kaufen.','Я собираюсь закупиться завтра.'],['Ich bevorzuge es, online ein[[zu]]kaufen.','Я предпочитаю закупаться онлайн. (Никаких очередей.)'],['Ich versuche heute einkaufen [[zu]] gehen.','Я пытаюсь сегодня сходить за покупками. Два глагола: zu перед последним.'],['Ich habe heute Morgen schon versucht ein[[zu]]kaufen.','Я уже пытался закупиться утром.']];
+var ZU=[['Ich versuche heute ein[[zu]]kaufen.','Я пытаюсь сегодня закупиться.'],['Ich brauche heute nicht ein[[zu]]kaufen.','Мне сегодня не нужно закупаться.'],['Ich habe vor, morgen ein[[zu]]kaufen.','Я собираюсь закупиться завтра.'],['Ich bevorzuge es, online ein[[zu]]kaufen.','Я предпочитаю закупаться онлайн. (Никаких очередей.)'],['Ich versuche heute einkaufen [[zu]] gehen.','Я пытаюсь сегодня сходить за покупками. Два глагола: zu перед последним.'],['Ich habe heute Morgen schon versucht ein[[zu]]kaufen.','Я уже пыталась закупиться утром.']];
 $('#zuList').innerHTML=ZU.map(function(z){return ex(z[0],z[1])}).join('');
 if(G){var zz=$('#zuAnim .zz'),zRun=function(){gsap.timeline().fromTo(zz,{y:-90,rotation:-25,scale:.4,opacity:0},{y:0,rotation:0,scale:1,opacity:1,duration:.9,ease:'back.out(2)'}).fromTo('#zuAnim .eq, #zuAnim .eq ~ span',{opacity:0,x:-20},{opacity:1,x:0,duration:.5},'-=.2')};
   var zT=null;whenVisible($('#zuAnim'),function(){if(zT)return;zRun();zT=setInterval(zRun,4200)},function(){clearInterval(zT);zT=null})}
 
 /* ---------- flip cards ---------- */
-var FC=[['Я сегодня закупаюсь.','Ich {v:kaufe} heute {v:ein}.'],['Сегодня я иду за покупками.','Heute {v:gehe} ich einkaufen.'],['Я хочу сегодня закупиться.','Ich {v:will} heute {v:einkaufen}.'],['Я уже закупился утром.','Ich {v:habe} heute Morgen schon {v:eingekauft}.'],['Я пытаюсь сегодня закупиться.','Ich versuche heute ein[[zu]]kaufen.'],['Иду в магазин, потому что голодный.','Ich gehe einkaufen, {k:weil} ich Hunger {v:habe}.'],['Мне надо было сегодня закупиться.','Ich {v:hätte} heute {v:einkaufen sollen}.'],['Я отправил жену за покупками.','Ich {v:habe} meine Frau {v:einkaufen lassen}.']];
+var FC=[['Я сегодня закупаюсь.','Ich {v:kaufe} heute {v:ein}.'],['Сегодня я иду за покупками.','Heute {v:gehe} ich einkaufen.'],['Я хочу сегодня закупиться.','Ich {v:will} heute {v:einkaufen}.'],['Я уже закупилась утром.','Ich {v:habe} heute Morgen schon {v:eingekauft}.'],['Я пытаюсь сегодня закупиться.','Ich versuche heute ein[[zu]]kaufen.'],['Иду в магазин, потому что голодный.','Ich gehe einkaufen, {k:weil} ich Hunger {v:habe}.'],['Мне надо было сегодня закупиться.','Ich {v:hätte} heute {v:einkaufen sollen}.'],['Я отправила мужа за покупками.','Ich {v:habe} meinen Mann {v:einkaufen lassen}.']];
 $('#fGrid').innerHTML=FC.map(function(f){return '<div class="fcard" role="button" tabindex="0" aria-label="'+f[0]+'"><span class="in"><span class="fa"><b>'+f[0]+'</b><small>'+I('rotate-ccw')+'переверни и проверь</small></span><span class="fb"><b lang="de">'+mk(f[1])+'</b><span class="row"><small>скажи вслух ещё раз</small>'+sayBtn(f[1])+'</span></span></span></div>'}).join('');
 $$('.fcard').forEach(function(c){function t(){c.classList.toggle('on')}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
 
@@ -1202,7 +1202,7 @@ nbs.forEach(function(b){b.addEventListener('click',function(){nL.stop();nSet(+b.
 /* ---------- collapse in Nebensatz ---------- */
 var CL=[[['Ich|s|ich','kaufe|v','heute','ein|v2','.|p|pt'],['weil|k','ich|s','heute','ein|v2 gl-l','kaufe|v gl-r','.|p|pt'],'Я сегодня закупаюсь.','…потому что я сегодня закупаюсь. Приставка приклеилась: einkaufe.'],
 [['Ich|s|ich','will|v','heute','einkaufen|v2','.|p|pt'],['weil|k','ich|s','heute','einkaufen|v2','will|v','.|p|pt'],'Я хочу сегодня закупиться.','…потому что я хочу сегодня закупиться. Модальный встал последним.'],
-[['Ich|s|ich','habe|v','heute','eingekauft|v2','.|p|pt'],['weil|k','ich|s','heute','eingekauft|v2','habe|v','.|p|pt'],'Я сегодня закупился.','…потому что я сегодня закупился. habe за Partizip.']];
+[['Ich|s|ich','habe|v','heute','eingekauft|v2','.|p|pt'],['weil|k','ich|s','heute','eingekauft|v2','habe|v','.|p|pt'],'Я сегодня закупилась.','…потому что я сегодня закупилась. habe за Partizip.']];
 var ci=0,cs=0,cbs=pills($('#cCtl'),['приставка','модальный','Perfekt'],'ol');
 function cSet(i,st){ci=i;cs=st;var c=CL[i],it=P(st?c[1]:c[0]);flip($('#cSent'),it);$('#cRu').innerHTML='<span class="place">'+(st?'после weil':'главное')+'</span><span>'+(st?c[3]:c[2])+'</span>'+sayBtn(txt(it).replace(/ein kaufe/,'einkaufe'));setOn(cbs,i)}
 cSet(0,0);var cL=looper($('#collapse'),function(){if(cs)cSet((ci+1)%CL.length,0);else cSet(ci,1)},2400);
@@ -1248,10 +1248,10 @@ $$('.mcard').forEach(function(c,i){var row=$('.mrow',c),tm=null;c.addEventListen
 
 /* ---------- exceptions ---------- */
 var XL={first:[['{v:Gehst} du heute einkaufen?','Ты сегодня идёшь за покупками?'],['{v:Kauf} bitte Milch {v:ein}!','Купи, пожалуйста, молоко!'],['Wann {v:gehst} du einkaufen?','Когда ты идёшь за покупками? С вопросительным словом глагол снова второй.']],
-als:[['Ich {v:kann} besser {v:einkaufen} als sie.','Я закупаюсь лучше, чем она. (Она с этим не согласна.)'],['Ich {v:habe} mehr {v:gekauft} als geplant.','Я купил больше, чем планировал. (Как обычно.)']],
-ersatz:[['Ich {v:hätte} heute {v:einkaufen sollen}.','Мне надо было сегодня закупиться.'],['Ich {v:habe} meine Frau {v:einkaufen lassen}.','Я отправил жену за покупками. (Ловко.)']],
-ersneb:[['..., {k:obwohl} ich vormittags {v:hätte} {v:einkaufen sollen}.','…хотя мне надо было закупиться утром.'],['..., {k:weil} ich meine Frau {v:habe} {v:einkaufen lassen}.','…потому что я отправил жену за покупками.']],
-aduso:[['Ich gehe einkaufen, {k:und} meine Frau {v:kocht}.','Я иду за покупками, а жена готовит.'],['Ich kaufe kein Brot, {k:sondern} ich {v:backe} es selbst.','Хлеб я не покупаю, пеку сам. (Один раз пёк, считается.)']]};
+als:[['Ich {v:kann} besser {v:einkaufen} als sie.','Я закупаюсь лучше, чем она. (Она с этим не согласна.)'],['Ich {v:habe} mehr {v:gekauft} als geplant.','Я купила больше, чем планировала. (Как обычно.)']],
+ersatz:[['Ich {v:hätte} heute {v:einkaufen sollen}.','Мне надо было сегодня закупиться.'],['Ich {v:habe} meinen Mann {v:einkaufen lassen}.','Я отправила мужа за покупками. (Ловко.)']],
+ersneb:[['..., {k:obwohl} ich vormittags {v:hätte} {v:einkaufen sollen}.','…хотя мне надо было закупиться утром.'],['..., {k:weil} ich meinen Mann {v:habe} {v:einkaufen lassen}.','…потому что я отправила мужа за покупками.']],
+aduso:[['Ich gehe einkaufen, {k:und} mein Mann {v:kocht}.','Я иду за покупками, а муж готовит.'],['Ich kaufe kein Brot, {k:sondern} ich {v:backe} es selbst.','Хлеб я не покупаю, пеку сама. (Один раз пекла, считается.)']]};
 $$('.xl').forEach(function(x){x.innerHTML=XL[x.dataset.x].map(function(e){return ex(e[0],e[1])}).join('')});
 /* each exception: a small before/after scene, loops while visible, click steps it */
 var XS={first:[[['Du|s|du','gehst|v|g','heute||h','einkaufen<span class="pt">.</span>|v2|e'],'Обычная фраза: глагол второй'],[['Gehst|v|g','du|s|du','heute||h','einkaufen<span class="pt">?</span>|v2|e'],'Вопрос без вопросительного слова: глагол выходит вперёд']],
@@ -1303,8 +1303,8 @@ var Q={
  p4:{t:'choice',q:'Ich habe kein Geld, ___ gehe ich heute nicht einkaufen.',o:['deshalb','weil','denn'],c:0,x:'После пропуска сразу глагол gehe. Так бывает только после наречия на первом месте. После weil глагол ушёл бы в конец, после denn сначала стояло бы ich. Ровно так решают Sprachbausteine.',say:'Ich habe kein Geld, deshalb gehe ich heute nicht einkaufen.'},
  p5:{t:'tf',q:'После denn глагол уходит в конец предложения.',o:['Правда','Неправда'],c:1,x:'denn из ADUSO, стоит на нулевом месте. Порядок обычный: denn ich habe Hunger.',say:'denn ich habe Hunger'},
  p6:{t:'input',q:'Ich versuche heute ___. (einkaufen с zu)',a:['einzukaufen'],x:'zu встаёт между приставкой и корнем, слитно.',say:'Ich versuche heute einzukaufen.'},
- p7:{t:'order',q:'Собери Perfekt: "Я уже закупился сегодня утром."',w:['Ich','habe','heute Morgen','schon','eingekauft.'],a:['Ich habe heute Morgen schon eingekauft.','Ich habe schon heute Morgen eingekauft.'],x:'habe на втором месте, Partizip eingekauft закрывает рамку. Время и schon внутри.',say:'Ich habe heute Morgen schon eingekauft.'},
- p8:{t:'choice',q:'Найди правильное: "Я отправил жену за покупками."',o:['Ich habe meine Frau einkaufen lassen.','Ich habe meine Frau einkaufen gelassen.','Ich habe einkaufen lassen meine Frau.'],c:0,x:'lassen рядом с другим глаголом: вместо gelassen инфинитив lassen. Оба инфинитива в конце.',say:'Ich habe meine Frau einkaufen lassen.'},
+ p7:{t:'order',q:'Собери Perfekt: "Я уже закупилась сегодня утром."',w:['Ich','habe','heute Morgen','schon','eingekauft.'],a:['Ich habe heute Morgen schon eingekauft.','Ich habe schon heute Morgen eingekauft.'],x:'habe на втором месте, Partizip eingekauft закрывает рамку. Время и schon внутри.',say:'Ich habe heute Morgen schon eingekauft.'},
+ p8:{t:'choice',q:'Найди правильное: "Я отправила мужа за покупками."',o:['Ich habe meinen Mann einkaufen lassen.','Ich habe meinen Mann einkaufen gelassen.','Ich habe einkaufen lassen meinen Mann.'],c:0,x:'lassen рядом с другим глаголом: вместо gelassen инфинитив lassen. Оба инфинитива в конце.',say:'Ich habe meinen Mann einkaufen lassen.'},
  p9:{t:'match',q:'Соедини слово и место глагола.',p:[['aber','нулевое место, глагол второй'],['deswegen','глагол сразу за связкой'],['obwohl','глагол в самом конце'],['Kommst du mit?','вопрос: глагол первый']],x:'Три типа связок плюс вопрос без вопросительного слова.'},
  p10:{t:'input',q:'Weil ich Hunger habe, ___ ich einkaufen. (gehen)',a:['gehe'],x:'Придаточное целиком заняло первое место. Глагол главного сразу после запятой.',say:'Weil ich Hunger habe, gehe ich einkaufen.'}
 };
@@ -1386,7 +1386,7 @@ if(e1){var LW=[[['weil','ich','habe','einen Termin beim Arzt'],['weil','ich','ei
 var PIC={picBuero:[[['Sie|s|s','müssen|v|m','das Formular|q|f','ausfüllen|v2|a','.'],'Коротко: глагол ausfüllen виден сразу.'],[['Sie|s|s','müssen|v|m','das Formular|q|f','bis Montag|q|b','vollständig|q|v','ausfüllen|v2|a','.'],'Середина растёт, ausfüllen ждёт в самом конце.']],
 picMarket:[[['Ich|s|i','gehe|v|g','heute|q|h','einkaufen|v2|e','.'],'Я сегодня иду за покупками.'],[['Heute|q|h','gehe|v|g','ich|s|i','einkaufen|v2|e','.'],'Heute встало первым, gehe осталось на месте 2.']],
 picRain:[[['Es|s|e','regnet|v|r','.'],'Идёт дождь. Глагол на месте 2.'],[['Ich bleibe zu Hause,|q|ib','weil|k|w','es|s|e','regnet|v|r','.'],'weil отправил regnet в самый конец.']],
-picKitchen:[[['Am Wochenende|q|a','ich habe|x|ih','meine Eltern|q|m','besucht|v2|b','.'],'Русский порядок. Пока переставляю, коллега уже у двери.'],[['Am Wochenende|q|a','habe|v|h','ich|s|i','meine Eltern|q|m','besucht|v2|b','.'],'Немецкий порядок. Сказал сразу, коллега ещё тут.']],
+picKitchen:[[['Am Wochenende|q|a','ich habe|x|ih','meine Eltern|q|m','besucht|v2|b','.'],'Русский порядок. Пока переставляю, коллега уже у двери.'],[['Am Wochenende|q|a','habe|v|h','ich|s|i','meine Eltern|q|m','besucht|v2|b','.'],'Немецкий порядок. Сказала сразу, коллега ещё тут.']],
 picExam:[[['weil|k|w','ich|s|i','habe|x|h','einen Termin|q|t','.'],'Смысл понятен, порядок русский: тут уходят баллы.'],[['weil|k|w','ich|s|i','einen Termin|q|t','habe|v|h','.'],'habe ушёл в конец, как требует weil.']]};
 $$('[data-pic]').forEach(function(f){var S=PIC[f.id];if(!S)return;var ov=document.createElement('div');ov.className='pov';ov.innerHTML='<div class="sent" lang="de"></div><small></small>';f.appendChild(ov);
   var sent=$('.sent',ov),cap=$('small',ov),i=0;function show(n){i=n;flip(sent,P(S[n][0]));cap.textContent=S[n][1]}
